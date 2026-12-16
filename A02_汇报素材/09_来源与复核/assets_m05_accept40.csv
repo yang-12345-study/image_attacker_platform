@@ -1,0 +1,51 @@
+﻿figure,path,data,caption,source,simulated
+G02_MNIST_coverage_asr,05_汇总与分析\accept40\G02_覆盖矩阵\G02_MNIST_coverage_asr.png,G02_MNIST_coverage_asr.csv,MNIST 方法 × U/T/R × 5 档完成状态与 ASR,P0-06_config_ledger_405.csv,否
+G02_CIFAR-10_coverage_asr,05_汇总与分析\accept40\G02_覆盖矩阵\G02_CIFAR-10_coverage_asr.png,G02_CIFAR-10_coverage_asr.csv,CIFAR-10 方法 × U/T/R × 5 档完成状态与 ASR,P0-06_config_ledger_405.csv,否
+G02_CIFAR-100_coverage_asr,05_汇总与分析\accept40\G02_覆盖矩阵\G02_CIFAR-100_coverage_asr.png,G02_CIFAR-100_coverage_asr.csv,CIFAR-100 方法 × U/T/R × 5 档完成状态与 ASR,P0-06_config_ledger_405.csv,否
+G03_MNIST_strength,05_汇总与分析\accept40\G03_强度曲线\G03_MNIST_strength.png,G03_MNIST_strength.csv,MNIST 各方法五档 ASR,summary_pooled_models.csv,否
+G03_CIFAR-10_strength,05_汇总与分析\accept40\G03_强度曲线\G03_CIFAR-10_strength.png,G03_CIFAR-10_strength.csv,CIFAR-10 各方法五档 ASR,summary_pooled_models.csv,否
+G03_CIFAR-100_strength,05_汇总与分析\accept40\G03_强度曲线\G03_CIFAR-100_strength.png,G03_CIFAR-100_strength.csv,CIFAR-100 各方法五档 ASR,summary_pooled_models.csv,否
+G04_MNIST_U_outcomes,05_汇总与分析\accept40\G04_决策构成\G04_MNIST_U_outcomes.png,G04_MNIST_U_outcomes.csv,MNIST U 各档决策构成,records.csv,否
+G04_MNIST_T_outcomes,05_汇总与分析\accept40\G04_决策构成\G04_MNIST_T_outcomes.png,G04_MNIST_T_outcomes.csv,MNIST T 各档决策构成,records.csv,否
+G04_MNIST_R_outcomes,05_汇总与分析\accept40\G04_决策构成\G04_MNIST_R_outcomes.png,G04_MNIST_R_outcomes.csv,MNIST R 各档决策构成,records.csv,否
+G04_CIFAR-10_U_outcomes,05_汇总与分析\accept40\G04_决策构成\G04_CIFAR-10_U_outcomes.png,G04_CIFAR-10_U_outcomes.csv,CIFAR-10 U 各档决策构成,records.csv,否
+G04_CIFAR-10_T_outcomes,05_汇总与分析\accept40\G04_决策构成\G04_CIFAR-10_T_outcomes.png,G04_CIFAR-10_T_outcomes.csv,CIFAR-10 T 各档决策构成,records.csv,否
+G04_CIFAR-10_R_outcomes,05_汇总与分析\accept40\G04_决策构成\G04_CIFAR-10_R_outcomes.png,G04_CIFAR-10_R_outcomes.csv,CIFAR-10 R 各档决策构成,records.csv,否
+G04_CIFAR-100_U_outcomes,05_汇总与分析\accept40\G04_决策构成\G04_CIFAR-100_U_outcomes.png,G04_CIFAR-100_U_outcomes.csv,CIFAR-100 U 各档决策构成,records.csv,否
+G04_CIFAR-100_T_outcomes,05_汇总与分析\accept40\G04_决策构成\G04_CIFAR-100_T_outcomes.png,G04_CIFAR-100_T_outcomes.csv,CIFAR-100 T 各档决策构成,records.csv,否
+G04_CIFAR-100_R_outcomes,05_汇总与分析\accept40\G04_决策构成\G04_CIFAR-100_R_outcomes.png,G04_CIFAR-100_R_outcomes.csv,CIFAR-100 R 各档决策构成,records.csv,否
+G05_MNIST_methods_S5,05_汇总与分析\accept40\G05_算法对比\G05_MNIST_methods_S5.png,G05_MNIST_methods_S5.csv,MNIST S5 各模型方法对比,summary.csv,否
+G05_CIFAR-10_methods_S5,05_汇总与分析\accept40\G05_算法对比\G05_CIFAR-10_methods_S5.png,G05_CIFAR-10_methods_S5.csv,CIFAR-10 S5 各模型方法对比,summary.csv,否
+G05_CIFAR-100_methods_S5,05_汇总与分析\accept40\G05_算法对比\G05_CIFAR-100_methods_S5.png,G05_CIFAR-100_methods_S5.csv,CIFAR-100 S5 各模型方法对比,summary.csv,否
+G06_goals_S5_heatmap,05_汇总与分析\accept40\G06_目标对比\G06_goals_S5_heatmap.png,G06_goals_S5_heatmap.csv,三数据集 U/T/R S5 ASR 热力图,summary_pooled_models.csv,否
+G07_U_datasets,05_汇总与分析\accept40\G07_数据集一致性\G07_U_datasets.png,G07_U_datasets.csv,U 三数据集对照,summary.csv,否
+G07_T_datasets,05_汇总与分析\accept40\G07_数据集一致性\G07_T_datasets.png,G07_T_datasets.csv,T 三数据集对照,summary.csv,否
+G07_R_datasets,05_汇总与分析\accept40\G07_数据集一致性\G07_R_datasets.png,G07_R_datasets.csv,R 三数据集对照,summary.csv,否
+G08_cost_vs_asr_U,05_汇总与分析\accept40\G08_CPU成本\G08_cost_vs_asr_U.png,G08_cost_vs_asr_U.csv,U 目标耗时与 ASR,runs.csv,否
+G09_queries,05_汇总与分析\accept40\G09_查询成本\G09_queries.png,G09_queries.csv,黑盒查询成本,runs.csv,否
+G10_MNIST_A02_U_S3,05_汇总与分析\accept40\G10_混淆矩阵\G10_MNIST_A02_U_S3.png,,MNIST PGD 混淆矩阵,records.csv,否
+G10_MNIST_A05_U_S3,05_汇总与分析\accept40\G10_混淆矩阵\G10_MNIST_A05_U_S3.png,,MNIST C&W-L2 混淆矩阵,records.csv,否
+G10_MNIST_A07_U_S3,05_汇总与分析\accept40\G10_混淆矩阵\G10_MNIST_A07_U_S3.png,,MNIST Square Attack 混淆矩阵,records.csv,否
+G10_CIFAR-10_A02_U_S3,05_汇总与分析\accept40\G10_混淆矩阵\G10_CIFAR-10_A02_U_S3.png,,CIFAR-10 PGD 混淆矩阵,records.csv,否
+G10_CIFAR-10_A05_U_S3,05_汇总与分析\accept40\G10_混淆矩阵\G10_CIFAR-10_A05_U_S3.png,,CIFAR-10 C&W-L2 混淆矩阵,records.csv,否
+G10_CIFAR-10_A07_U_S3,05_汇总与分析\accept40\G10_混淆矩阵\G10_CIFAR-10_A07_U_S3.png,,CIFAR-10 Square Attack 混淆矩阵,records.csv,否
+G10_CIFAR-100_A02_U_S3,05_汇总与分析\accept40\G10_混淆矩阵\G10_CIFAR-100_A02_U_S3.png,,CIFAR-100 PGD 混淆矩阵,records.csv,否
+G10_CIFAR-100_A05_U_S3,05_汇总与分析\accept40\G10_混淆矩阵\G10_CIFAR-100_A05_U_S3.png,,CIFAR-100 C&W-L2 混淆矩阵,records.csv,否
+G10_CIFAR-100_A07_U_S3,05_汇总与分析\accept40\G10_混淆矩阵\G10_CIFAR-100_A07_U_S3.png,,CIFAR-100 Square Attack 混淆矩阵,records.csv,否
+G11_MNIST_targeted,05_汇总与分析\accept40\G11_定向成功\G11_MNIST_targeted.png,G11_MNIST_targeted.csv,MNIST 定向成功,records.csv,否
+G11_CIFAR-10_targeted,05_汇总与分析\accept40\G11_定向成功\G11_CIFAR-10_targeted.png,G11_CIFAR-10_targeted.csv,CIFAR-10 定向成功,records.csv,否
+G11_CIFAR-100_targeted,05_汇总与分析\accept40\G11_定向成功\G11_CIFAR-100_targeted.png,G11_CIFAR-100_targeted.csv,CIFAR-100 定向成功,records.csv,否
+G12_MNIST_U_distortion,05_汇总与分析\accept40\G12_实际改动\G12_MNIST_U_distortion.png,G12_MNIST_U_distortion.csv,MNIST 实际改动量,records.csv,否
+G12_CIFAR-10_U_distortion,05_汇总与分析\accept40\G12_实际改动\G12_CIFAR-10_U_distortion.png,G12_CIFAR-10_U_distortion.csv,CIFAR-10 实际改动量,records.csv,否
+G12_CIFAR-100_U_distortion,05_汇总与分析\accept40\G12_实际改动\G12_CIFAR-100_U_distortion.png,G12_CIFAR-100_U_distortion.csv,CIFAR-100 实际改动量,records.csv,否
+G13_MNIST_reasons_S5,05_汇总与分析\accept40\G13_失败原因\G13_MNIST_reasons_S5.png,G13_MNIST_reasons_S5.csv,MNIST 失败原因,records.csv,否
+G13_CIFAR-10_reasons_S5,05_汇总与分析\accept40\G13_失败原因\G13_CIFAR-10_reasons_S5.png,G13_CIFAR-10_reasons_S5.csv,CIFAR-10 失败原因,records.csv,否
+G13_CIFAR-100_reasons_S5,05_汇总与分析\accept40\G13_失败原因\G13_CIFAR-100_reasons_S5.png,G13_CIFAR-100_reasons_S5.csv,CIFAR-100 失败原因,records.csv,否
+G15_MNIST_candidate_rescoring,05_汇总与分析\accept40\G15_阈值敏感性\G15_MNIST_candidate_rescoring.png,G15_MNIST_candidate_rescoring.csv,MNIST 候选重判,records.csv,否
+G15_CIFAR-10_candidate_rescoring,05_汇总与分析\accept40\G15_阈值敏感性\G15_CIFAR-10_candidate_rescoring.png,G15_CIFAR-10_candidate_rescoring.csv,CIFAR-10 候选重判,records.csv,否
+G15_CIFAR-100_candidate_rescoring,05_汇总与分析\accept40\G15_阈值敏感性\G15_CIFAR-100_candidate_rescoring.png,G15_CIFAR-100_candidate_rescoring.csv,CIFAR-100 候选重判,records.csv,否
+G18_MNIST_overlap,05_汇总与分析\accept40\G18_方法互补\G18_MNIST_overlap.png,G18_MNIST_overlap.csv,MNIST 方法互补,records.csv,否
+G18_CIFAR-10_overlap,05_汇总与分析\accept40\G18_方法互补\G18_CIFAR-10_overlap.png,G18_CIFAR-10_overlap.csv,CIFAR-10 方法互补,records.csv,否
+G18_CIFAR-100_overlap,05_汇总与分析\accept40\G18_方法互补\G18_CIFAR-100_overlap.png,G18_CIFAR-100_overlap.csv,CIFAR-100 方法互补,records.csv,否
+P1-03_MNIST_per_class,05_汇总与分析\accept40\P1-03_MNIST_per_class.png,,MNIST 逐类热力图,P1-03_per_class_S5.csv,否
+P1-03_CIFAR-10_per_class,05_汇总与分析\accept40\P1-03_CIFAR-10_per_class.png,,CIFAR-10 逐类热力图,P1-03_per_class_S5.csv,否

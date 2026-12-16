@@ -1,0 +1,106 @@
+{
+  "native_best200": {
+    "compared": 21570,
+    "same_decision_and_success": 21558,
+    "same_candidate_sha256": 21351,
+    "examples": [
+      {
+        "key": "CIFAR-10|resnet18_narrow|A02-T-S3|9092",
+        "published": "4/False",
+        "unified": "6/False"
+      },
+      {
+        "key": "CIFAR-10|resnet18_narrow|A02-R-S4|6756",
+        "published": "3/False",
+        "unified": "-1/True"
+      },
+      {
+        "key": "CIFAR-100|cnn|A02-R-S5|3568",
+        "published": "61/False",
+        "unified": "24/False"
+      },
+      {
+        "key": "CIFAR-100|cnn|A02-R-S5|7360",
+        "published": "1/False",
+        "unified": "26/False"
+      },
+      {
+        "key": "CIFAR-100|resnet18_narrow|A02-T-S4|3868",
+        "published": "14/True",
+        "unified": "-1/False"
+      },
+      {
+        "key": "CIFAR-100|resnet18_narrow|A02-T-S5|5236",
+        "published": "10/False",
+        "unified": "23/True"
+      },
+      {
+        "key": "CIFAR-100|resnet18_narrow|A02-R-S2|4841",
+        "published": "-1/True",
+        "unified": "69/False"
+      },
+      {
+        "key": "CIFAR-100|resnet18_narrow|A02-R-S4|5664",
+        "published": "94/False",
+        "unified": "0/False"
+      },
+      {
+        "key": "CIFAR-100|resnet18_narrow|A02-R-S4|1459",
+        "published": "11/False",
+        "unified": "-1/True"
+      },
+      {
+        "key": "CIFAR-100|resnet18_narrow|A02-R-S4|2794",
+        "published": "-1/True",
+        "unified": "73/False"
+      },
+      {
+        "key": "CIFAR-100|resnet18_narrow|A02-R-S5|1967",
+        "published": "54/False",
+        "unified": "-1/True"
+      },
+      {
+        "key": "CIFAR-100|vit_conv64|A02-R-S5|2219",
+        "published": "24/False",
+        "unified": "61/False"
+      }
+    ]
+  },
+  "ifgsm_best200": {
+    "compared": 10785,
+    "same_decision_and_success": 10779,
+    "same_candidate_sha256": 10587,
+    "examples": [
+      {
+        "key": "CIFAR-100|resnet18_narrow|IFGSM-U-S2|5089",
+        "published": "72/True",
+        "unified": "21/True"
+      },
+      {
+        "key": "CIFAR-100|resnet18_narrow|IFGSM-R-S2|5089",
+        "published": "-1/True",
+        "unified": "3/False"
+      },
+      {
+        "key": "CIFAR-100|resnet18_narrow|IFGSM-R-S3|6563",
+        "published": "60/False",
+        "unified": "23/False"
+      },
+      {
+        "key": "CIFAR-100|resnet18_narrow|IFGSM-R-S4|157",
+        "published": "20/False",
+        "unified": "-1/True"
+      },
+      {
+        "key": "CIFAR-100|resnet18_narrow|IFGSM-R-S4|2964",
+        "published": "34/False",
+        "unified": "-1/True"
+      },
+      {
+        "key": "CIFAR-100|resnet18_narrow|IFGSM-R-S5|136",
+        "published": "17/False",
+        "unified": "60/False"
+      }
+    ]
+  }
+}

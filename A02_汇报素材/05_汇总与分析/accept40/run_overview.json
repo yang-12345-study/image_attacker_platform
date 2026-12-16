@@ -1,0 +1,14 @@
+{
+  "root": "D:\\全部作业\\软件安全\\大作业\\runs_unified\\server_main\\results",
+  "tag": "accept40",
+  "jobs": 126,
+  "planned": 360,
+  "verified": 360,
+  "basic": 210,
+  "extension": 150,
+  "extra_ifgsm": 45,
+  "repeat_mismatches": 0,
+  "records_r1": 112725,
+  "records_r2": 112725,
+  "crosscheck_all_ok": true
+}

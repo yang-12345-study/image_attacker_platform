@@ -1,0 +1,944 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1006.155469pt" height="480.110625pt" viewBox="0 0 1006.155469 480.110625" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T11:45:12.256220</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 480.110625 
+L 1006.155469 480.110625 
+L 1006.155469 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 153.81623 356.979238 
+L 506.91585 356.979238 
+L 506.91585 57.516914 
+L 153.81623 57.516914 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pdfa8244cf2)">
+    <image xlink:href="data:image/png;base64,
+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" id="image37b4466201" transform="scale(1 -1) translate(0 -299.454545)" x="153.818182" y="-57.601534" width="353.127273" height="299.454545"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mc4519fe00d" d="M 0 0 
+L 0 3.5 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc4519fe00d" x="162.223364" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(163.893462 415.552988) rotate(-90)">aquatic_mammals</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="179.037632" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(180.713413 374.128613) rotate(-90)">fish</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="195.851899" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(197.527681 384.693301) rotate(-90)">flowers</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="212.666167" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(214.336265 410.100488) rotate(-90)">food_containers</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="229.480435" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(231.150532 423.031426) rotate(-90)">fruit_and_vegetables</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="246.294702" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(247.9648 446.327363) rotate(-90)">household_electrical_devices</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="263.10897" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(264.779067 421.896113) rotate(-90)">household_furniture</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="279.923237" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(281.599019 383.476426) rotate(-90)">insects</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="296.737505" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(298.407603 410.242988) rotate(-90)">large_carnivores</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="313.551772" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(315.22187 459.083926) rotate(-90)">large_man-made_outdoor_things</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="330.36604" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(332.036138 449.051738) rotate(-90)">large_natural_outdoor_scenes</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="347.180308" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(348.850405 457.438613) rotate(-90)">large_omnivores_and_herbivores</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="363.994575" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(365.664673 418.324238) rotate(-90)">medium_mammals</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="380.808843" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(382.47894 434.878613) rotate(-90)">non-insect_invertebrates</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="397.62311" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(399.298892 383.863613) rotate(-90)">people</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="414.437378" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(416.113159 385.031738) rotate(-90)">reptiles</text>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="431.251646" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(432.921743 409.453613) rotate(-90)">small_mammals</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="448.065913" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(449.741694 378.006113) rotate(-90)">trees</text>
+     </g>
+    </g>
+    <g id="xtick_19">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="464.880181" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(466.550278 392.780176) rotate(-90)">vehicles_1</text>
+     </g>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="481.694448" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(483.364546 392.780176) rotate(-90)">vehicles_2</text>
+     </g>
+    </g>
+    <g id="xtick_21">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="498.508716" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(500.210806 375.979238) rotate(-90)">拒识</text>
+     </g>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #191919" x="330.36604" y="470.629863" transform="rotate(-0 330.36604 470.629863)">最终决策</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_22">
+      <defs>
+       <path id="m7028f62ef2" d="M 0 0 
+L -3.5 0 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="65.003472" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="67.439507" transform="rotate(-0 146.81623 67.439507)">aquatic_mammals（n=150）</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="79.976588" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="82.412624" transform="rotate(-0 146.81623 82.412624)">fish（n=150）</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="94.949705" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="97.38574" transform="rotate(-0 146.81623 97.38574)">flowers（n=150）</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="109.922821" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="112.358856" transform="rotate(-0 146.81623 112.358856)">food_containers（n=150）</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="124.895937" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="127.331972" transform="rotate(-0 146.81623 127.331972)">fruit_and_vegetables（n=150）</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="139.869053" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="142.305088" transform="rotate(-0 146.81623 142.305088)">household_electrical_devices（n=150）</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="154.842169" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="157.278205" transform="rotate(-0 146.81623 157.278205)">household_furniture（n=150）</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="169.815286" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="172.251321" transform="rotate(-0 146.81623 172.251321)">insects（n=150）</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="184.788402" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="187.224437" transform="rotate(-0 146.81623 187.224437)">large_carnivores（n=150）</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="199.761518" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="202.197553" transform="rotate(-0 146.81623 202.197553)">large_man-made_outdoor_things（n=150）</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_32">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="214.734634" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="217.170669" transform="rotate(-0 146.81623 217.170669)">large_natural_outdoor_scenes（n=150）</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_33">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="229.70775" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_34">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="232.143786" transform="rotate(-0 146.81623 232.143786)">large_omnivores_and_herbivores（n=150）</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="244.680867" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_35">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="247.116902" transform="rotate(-0 146.81623 247.116902)">medium_mammals（n=150）</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_35">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="259.653983" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_36">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="262.090018" transform="rotate(-0 146.81623 262.090018)">non-insect_invertebrates（n=150）</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="274.627099" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_37">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="277.063134" transform="rotate(-0 146.81623 277.063134)">people（n=150）</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_37">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="289.600215" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_38">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="292.03625" transform="rotate(-0 146.81623 292.03625)">reptiles（n=150）</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_38">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="304.573332" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_39">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="307.009367" transform="rotate(-0 146.81623 307.009367)">small_mammals（n=150）</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_39">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="319.546448" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_40">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="321.982483" transform="rotate(-0 146.81623 321.982483)">trees（n=150）</text>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_40">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="334.519564" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_41">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="336.955599" transform="rotate(-0 146.81623 336.955599)">vehicles_1（n=150）</text>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_41">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="153.81623" y="349.49268" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_42">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="146.81623" y="351.928715" transform="rotate(-0 146.81623 351.928715)">vehicles_2（n=150）</text>
+     </g>
+    </g>
+    <g id="text_43">
+     <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #191919" x="14.727656" y="207.248076" transform="rotate(-90 14.727656 207.248076)">真实类别（按 20 个粗类汇总，完整 100 类见 CSV）</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 153.81623 356.979238 
+L 153.81623 57.516914 
+" style="fill: none; stroke: #999999; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 153.81623 356.979238 
+L 506.91585 356.979238 
+" style="fill: none; stroke: #999999; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="330.36604" y="51.516914" transform="rotate(-0 330.36604 51.516914)">原图（主报告清单全部样本，三模型合计）</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 645.85585 356.979238 
+L 998.955469 356.979238 
+L 998.955469 57.516914 
+L 645.85585 57.516914 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p0e62403378)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAABDcAAAOTCAYAAACrZ+ihAAAdRklEQVR4nO3aO46kWVqA4ROZkZfKrG6mp6nWqIVAgJBGCA8XAyQkLDw8loCDi4OFkHDwZhesALAYsQEccBiJAUo9jaamuq55iYhEOXaVnfV++TwrOBHnP5f/jdh8+3p/twY5PX7oEfAxN/s5383RZo0xaV7uPT1dY7y5WWNM25v3hzXG8dEa5TDoVjNt3UyyHbRuXl2vMSbdAabdA/7rF4M257XWb3wx52XgfLvGGLQ1AwAAAI+RuAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABA2vbiZI2y268xtsdrlElzc75dY+wPa5Sb3Rpjs+aY9FnuvblZYzy7XKNM2gPeDnrOtsN+TjsadH+etj9P8vnZGuPdzd2a5Ho3Z+VcDHqvGXbUAAAAAI+NuAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABA2ubN1f7uoQfBhx2GzczR5qFHwIdc72Z9LyfHa4xJa2a3X6NcD/o8086ay9M1hj3g07UddNZMuwdM8od//z9rin/+y19bkzw5WWMcDbpv+ucGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGmbn77Y361BLk/XGNf7hx4BH/P52ZzvZnd46BHwGFzv1iijzpphc/Pi/UOPgOnn5jSvrtcYk/bme2fHa4yz7UOPgMfwLuCfGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABA2vbidI3y83drjK8/X6PsDmuMSZ/lu6s1ypcXa4znr9YY0/azSc62a5Qvnqwx9oPOmrc3a5Svnq4xJt1pXr5fo/z699YY0+6b20F/Ebgc1AMGTQsAAADwGIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKRtfvZqf7cGuTxdY7y9WaOcbdcYk+Zm0rzc2w5KtpM+y9VujXI+bN1MsjusMZw1n66//ac3a4q//pOna4rrYWfNpPeaaSadNZMMujoDAAAAj5G4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAEDa5vl3+7s1yNnxGuN4WHp6d/vQI2D6mrl3vV9jvLtZY/zq5UOPgMdif3joEfAh//7tqOvm+r0fbB56CDyC9T/pXWDae8DFyUOPgA8ZtGQAAACAx0jcAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANI2P3u1v1uDvLpeY3x1uUY5DHrSjjZrjEnzMm1uXg/az755s0b54bOHHgEfc3U757uZdKc5P1mjPNmuMW72a4xZbzVrfX62xrgd9Jzx6fLPDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgbbs7rFG+ulxjHA9LT8drjv2gdXO0eegR8Bj2gMvTNcrr6zXGZ2drlBfv1xi/cr7GmLSf3fvmzRrjfLvG+P6Thx4BH7O/m/Xd3O7XGBcna4xhRw0AAADw2IgbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKRtvn29v1uDHA5rjIvTNcqkudkerzHeXK9RzrdrjCP5+ZP105drjB//59Wa5M9///yhh8AHXO1mfS0XJ2uM3X6NMe3cfPl+jfG9J2uUdzdrjKdna4xhWwAAAADw2IgbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKRtN2uWk+M1xtGwydk/9AD4oLPtrC/m9rDGmDQ1m2H72b/+5GpN8Qe/db4mOdytMbaDfoI6GfRZphm0ZMZ5crLGePl+jTLp/nwYtAk4agAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABI2zz/bn+3Bjk7XmOcbdco17s1xvGgLLg/rFEmrZt3t2uM/321RvmdL9cYu2F7wKQ97fmgdXNxukZ5crLG2A6607y+XqN8ebHGmPSc8enymAEAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAadvtsLyxv1tjfHe1Rjk5XmNs1xxnkz7MWut2v8b4j28Pa4offjXssBlk2j1gs+Z4drnGuB60N9+7PFljvBx03zwddNe8dzfovWbS/eze9W6N8fRsjTHsSgMAAAA8NuIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGmbl2/3d2uQ3WGNcTQsPU2am4uTNcaLd2uUH/347Zrir/748qGHwCPZnyeZdNZMeswGTcsv3ezWGBena4xJ63/aHjBtbiY53a4xJq0ZAAAA4BESNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABI27y52t+tQa5u1xizZmatb16vMZ49XWO8eLdGuThZY3zxZI1xtHnoEfAxt/tZ3835oD1g0p1mmknP2aQ94GbQZ7l3vl1jvB22nx0PutecD3rO/HMDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEjbvLna361BXrxbYxwPS0+3+zXG3/zj6zXF3/3pZ2uS480a4/awxjgZtp9tj9cYh1G3gLWOBu0BfLp2g+40k8x6q1nrZNBZM21vtgd8moZdNwEAAIDHRtwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0jav3u/v1iCHwxpj1sys9S8/2a0p/ui3t2uK56/XKF9/tsZ4N2fJrIs5S+aXtscPPQI+5jDo7Jx0p5m0n927HvR5nl2uMd7erFEuT9cYk/bme7f7NcZh0Nz45wYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkCZuAAAAAGniBgAAAJAmbgAAAABp4gYAAACQJm4AAAAAaeIGAAAAkLZ5c7W/W4O8vVlj/MU/vFqT/OjPPl9T/PzdGuPrz9YoR4OS7e1+jXFyvEY52jz0CHgM3t+uMU4G7c3Tzhr72afrMOgt7Xq3RnlyssbYDbpvDtqaAQAAgMdI3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgTdwAAAAA0sQNAAAAIE3cAAAAANLEDQAAACBN3AAAAADSxA0AAAAgbfNvz/d3a5D/e3NYU/zm92e1p4uTNcbRoKk52jz0CHgMjoc9Z9bNp+sw6lYzx7Q1M+k5e3e7xph017x3crzGuNqtUc63Dz0CPmTQKxoAAADwGIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKSJGwAAAECauAEAAACkiRsAAABAmrgBAAAApIkbAAAAQJq4AQAAAKRt//sXuzXJ7/5gu6Z4drlG2e3XGNvjNcbV7RplK9l+kq5mHTXrfM5RM87+sMZ4fbPG+OJ8jTLpOTverDHeDloz956erjnu1ijeaz5NXgMAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAASBM3AAAAgDRxAwAAAEgTNwAAAIA0cQMAAABIEzcAAACANHEDAAAAWGX/Dxbhmp3osUQDAAAAAElFTkSuQmCC" id="imagefc6700c540" transform="scale(1 -1) translate(0 -299.454545)" x="645.709091" y="-57.601534" width="353.127273" height="299.454545"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_22">
+     <g id="line2d_42">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="654.262983" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_45">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(655.933081 415.552988) rotate(-90)">aquatic_mammals</text>
+     </g>
+    </g>
+    <g id="xtick_23">
+     <g id="line2d_43">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="671.077251" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_46">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(672.753032 374.128613) rotate(-90)">fish</text>
+     </g>
+    </g>
+    <g id="xtick_24">
+     <g id="line2d_44">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="687.891519" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_47">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(689.5673 384.693301) rotate(-90)">flowers</text>
+     </g>
+    </g>
+    <g id="xtick_25">
+     <g id="line2d_45">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="704.705786" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_48">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(706.375884 410.100488) rotate(-90)">food_containers</text>
+     </g>
+    </g>
+    <g id="xtick_26">
+     <g id="line2d_46">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="721.520054" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_49">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(723.190151 423.031426) rotate(-90)">fruit_and_vegetables</text>
+     </g>
+    </g>
+    <g id="xtick_27">
+     <g id="line2d_47">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="738.334321" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_50">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(740.004419 446.327363) rotate(-90)">household_electrical_devices</text>
+     </g>
+    </g>
+    <g id="xtick_28">
+     <g id="line2d_48">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="755.148589" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_51">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(756.818687 421.896113) rotate(-90)">household_furniture</text>
+     </g>
+    </g>
+    <g id="xtick_29">
+     <g id="line2d_49">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="771.962856" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_52">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(773.638638 383.476426) rotate(-90)">insects</text>
+     </g>
+    </g>
+    <g id="xtick_30">
+     <g id="line2d_50">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="788.777124" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_53">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(790.447222 410.242988) rotate(-90)">large_carnivores</text>
+     </g>
+    </g>
+    <g id="xtick_31">
+     <g id="line2d_51">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="805.591392" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_54">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(807.261489 459.083926) rotate(-90)">large_man-made_outdoor_things</text>
+     </g>
+    </g>
+    <g id="xtick_32">
+     <g id="line2d_52">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="822.405659" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_55">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(824.075757 449.051738) rotate(-90)">large_natural_outdoor_scenes</text>
+     </g>
+    </g>
+    <g id="xtick_33">
+     <g id="line2d_53">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="839.219927" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_56">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(840.890024 457.438613) rotate(-90)">large_omnivores_and_herbivores</text>
+     </g>
+    </g>
+    <g id="xtick_34">
+     <g id="line2d_54">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="856.034194" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_57">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(857.704292 418.324238) rotate(-90)">medium_mammals</text>
+     </g>
+    </g>
+    <g id="xtick_35">
+     <g id="line2d_55">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="872.848462" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_58">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(874.51856 434.878613) rotate(-90)">non-insect_invertebrates</text>
+     </g>
+    </g>
+    <g id="xtick_36">
+     <g id="line2d_56">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="889.662729" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_59">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(891.338511 383.863613) rotate(-90)">people</text>
+     </g>
+    </g>
+    <g id="xtick_37">
+     <g id="line2d_57">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="906.476997" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_60">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(908.152778 385.031738) rotate(-90)">reptiles</text>
+     </g>
+    </g>
+    <g id="xtick_38">
+     <g id="line2d_58">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="923.291265" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_61">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(924.961362 409.453613) rotate(-90)">small_mammals</text>
+     </g>
+    </g>
+    <g id="xtick_39">
+     <g id="line2d_59">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="940.105532" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_62">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(941.781313 378.006113) rotate(-90)">trees</text>
+     </g>
+    </g>
+    <g id="xtick_40">
+     <g id="line2d_60">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="956.9198" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_63">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(958.589897 392.780176) rotate(-90)">vehicles_1</text>
+     </g>
+    </g>
+    <g id="xtick_41">
+     <g id="line2d_61">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="973.734067" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_64">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(975.404165 392.780176) rotate(-90)">vehicles_2</text>
+     </g>
+    </g>
+    <g id="xtick_42">
+     <g id="line2d_62">
+      <g>
+       <use xlink:href="#mc4519fe00d" x="990.548335" y="356.979238" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_65">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; fill: #666666" transform="translate(992.250425 375.979238) rotate(-90)">拒识</text>
+     </g>
+    </g>
+    <g id="text_66">
+     <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #191919" x="822.405659" y="470.629863" transform="rotate(-0 822.405659 470.629863)">最终决策</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_21">
+     <g id="line2d_63">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="65.003472" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_67">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="67.439507" transform="rotate(-0 638.85585 67.439507)">aquatic_mammals（n=49）</text>
+     </g>
+    </g>
+    <g id="ytick_22">
+     <g id="line2d_64">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="79.976588" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_68">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="82.412624" transform="rotate(-0 638.85585 82.412624)">fish（n=83）</text>
+     </g>
+    </g>
+    <g id="ytick_23">
+     <g id="line2d_65">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="94.949705" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_69">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="97.38574" transform="rotate(-0 638.85585 97.38574)">flowers（n=93）</text>
+     </g>
+    </g>
+    <g id="ytick_24">
+     <g id="line2d_66">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="109.922821" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_70">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="112.358856" transform="rotate(-0 638.85585 112.358856)">food_containers（n=86）</text>
+     </g>
+    </g>
+    <g id="ytick_25">
+     <g id="line2d_67">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="124.895937" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_71">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="127.331972" transform="rotate(-0 638.85585 127.331972)">fruit_and_vegetables（n=92）</text>
+     </g>
+    </g>
+    <g id="ytick_26">
+     <g id="line2d_68">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="139.869053" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_72">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="142.305088" transform="rotate(-0 638.85585 142.305088)">household_electrical_devices（n=75）</text>
+     </g>
+    </g>
+    <g id="ytick_27">
+     <g id="line2d_69">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="154.842169" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_73">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="157.278205" transform="rotate(-0 638.85585 157.278205)">household_furniture（n=102）</text>
+     </g>
+    </g>
+    <g id="ytick_28">
+     <g id="line2d_70">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="169.815286" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_74">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="172.251321" transform="rotate(-0 638.85585 172.251321)">insects（n=83）</text>
+     </g>
+    </g>
+    <g id="ytick_29">
+     <g id="line2d_71">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="184.788402" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_75">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="187.224437" transform="rotate(-0 638.85585 187.224437)">large_carnivores（n=60）</text>
+     </g>
+    </g>
+    <g id="ytick_30">
+     <g id="line2d_72">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="199.761518" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_76">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="202.197553" transform="rotate(-0 638.85585 202.197553)">large_man-made_outdoor_things（n=114）</text>
+     </g>
+    </g>
+    <g id="ytick_31">
+     <g id="line2d_73">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="214.734634" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_77">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="217.170669" transform="rotate(-0 638.85585 217.170669)">large_natural_outdoor_scenes（n=101）</text>
+     </g>
+    </g>
+    <g id="ytick_32">
+     <g id="line2d_74">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="229.70775" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_78">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="232.143786" transform="rotate(-0 638.85585 232.143786)">large_omnivores_and_herbivores（n=77）</text>
+     </g>
+    </g>
+    <g id="ytick_33">
+     <g id="line2d_75">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="244.680867" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_79">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="247.116902" transform="rotate(-0 638.85585 247.116902)">medium_mammals（n=74）</text>
+     </g>
+    </g>
+    <g id="ytick_34">
+     <g id="line2d_76">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="259.653983" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_80">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="262.090018" transform="rotate(-0 638.85585 262.090018)">non-insect_invertebrates（n=59）</text>
+     </g>
+    </g>
+    <g id="ytick_35">
+     <g id="line2d_77">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="274.627099" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_81">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="277.063134" transform="rotate(-0 638.85585 277.063134)">people（n=52）</text>
+     </g>
+    </g>
+    <g id="ytick_36">
+     <g id="line2d_78">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="289.600215" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_82">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="292.03625" transform="rotate(-0 638.85585 292.03625)">reptiles（n=53）</text>
+     </g>
+    </g>
+    <g id="ytick_37">
+     <g id="line2d_79">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="304.573332" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_83">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="307.009367" transform="rotate(-0 638.85585 307.009367)">small_mammals（n=57）</text>
+     </g>
+    </g>
+    <g id="ytick_38">
+     <g id="line2d_80">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="319.546448" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_84">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="321.982483" transform="rotate(-0 638.85585 321.982483)">trees（n=93）</text>
+     </g>
+    </g>
+    <g id="ytick_39">
+     <g id="line2d_81">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="334.519564" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_85">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="336.955599" transform="rotate(-0 638.85585 336.955599)">vehicles_1（n=95）</text>
+     </g>
+    </g>
+    <g id="ytick_40">
+     <g id="line2d_82">
+      <g>
+       <use xlink:href="#m7028f62ef2" x="645.85585" y="349.49268" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_86">
+      <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #666666" x="638.85585" y="351.928715" transform="rotate(-0 638.85585 351.928715)">vehicles_2（n=103）</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_6">
+    <path d="M 645.85585 356.979238 
+L 645.85585 57.516914 
+" style="fill: none; stroke: #999999; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 645.85585 356.979238 
+L 998.955469 356.979238 
+" style="fill: none; stroke: #999999; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="822.405659" y="51.516914" transform="rotate(-0 822.405659 51.516914)">PGD U S3（合格样本，三模型合计）</text>
+   </g>
+  </g>
+  <g id="text_88">
+   <text style="font-size: 10.8px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="504.675469" y="16.2855" transform="rotate(-0 504.675469 16.2855)">G10 CIFAR-100 真实类别 × 最终决策（行归一化色深，格内为计数；末列为拒识）</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pdfa8244cf2">
+   <rect x="153.81623" y="57.516914" width="353.099619" height="299.462324"/>
+  </clipPath>
+  <clipPath id="p0e62403378">
+   <rect x="645.85585" y="57.516914" width="353.099619" height="299.462324"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,61 @@
+{
+  "code": "A05",
+  "name": "C&W-L2",
+  "norm": "l2",
+  "levels": [
+    0.25,
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "unit": "float [0,1] 像素域",
+  "defaults_min_max": {
+    "binary_steps": [
+      5,
+      1,
+      20
+    ],
+    "steps": [
+      100,
+      1,
+      1000
+    ],
+    "lr": [
+      0.01,
+      0.0001,
+      1.0
+    ],
+    "initial_const": [
+      0.1,
+      0.0001,
+      10000.0
+    ],
+    "kappa": [
+      0.0,
+      0.0,
+      50.0
+    ]
+  },
+  "used_at_S5": {
+    "binary_steps": 5,
+    "steps": 100,
+    "lr": 0.01,
+    "initial_const": 0.1,
+    "kappa": 0.0
+  },
+  "seed": 42,
+  "repeats": 2,
+  "threads": 4,
+  "per_image_timeout_s": 60,
+  "max_queries": null,
+  "evaluation_mode": "threshold",
+  "environment": {
+    "torch": "2.6.0+cpu",
+    "numpy": "1.26.4",
+    "python": "3.10.12",
+    "platform": "Linux-5.15.0-113-generic-x86_64-with-glibc2.35",
+    "threads": 4,
+    "device": "cpu"
+  }
+}

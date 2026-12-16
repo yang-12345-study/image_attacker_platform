@@ -1,0 +1,43 @@
+{
+  "code": "A07",
+  "name": "Square Attack",
+  "norm": "linf",
+  "levels": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "unit": "1/255",
+  "defaults_min_max": {
+    "p_init": [
+      0.8,
+      0.001,
+      1.0
+    ],
+    "max_steps": [
+      1000,
+      1,
+      1000
+    ]
+  },
+  "used_at_S5": {
+    "p_init": 0.8,
+    "max_steps": 1000
+  },
+  "seed": 42,
+  "repeats": 2,
+  "threads": 4,
+  "per_image_timeout_s": 60,
+  "max_queries": 1000,
+  "evaluation_mode": "fixed",
+  "environment": {
+    "torch": "2.6.0+cpu",
+    "numpy": "1.26.4",
+    "python": "3.10.12",
+    "platform": "Linux-5.15.0-113-generic-x86_64-with-glibc2.35",
+    "threads": 4,
+    "device": "cpu"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "job_id": "cifar10/resnet18_narrow/A07/s1of2",
+  "dataset": "CIFAR-10",
+  "model": "resnet18_narrow",
+  "checkpoint": "best",
+  "epoch": 195,
+  "weight_sha256": "537ae10a798d2f27c0faa63ab060141757dcd30554e2e3d0b90969752a9fa330",
+  "threshold": 0.5817319750785828,
+  "sample_seed": 42,
+  "sample_source": "stratified class order, ranks 5-8, PCG64 seed 42",
+  "sample_count": 40,
+  "eligible_count": 31,
+  "evaluated_ids": [
+    1189,
+    6157,
+    8643,
+    2614,
+    1457,
+    9113,
+    622,
+    6194,
+    8610,
+    9322,
+    2630,
+    3706,
+    5885,
+    9524,
+    4677,
+    6756
+  ],
+  "shard": "1/2",
+  "clean_correct": 32,
+  "clean_rejected": 4,
+  "methods": [
+    "A07"
+  ],
+  "goals": [
+    "U",
+    "T",
+    "R"
+  ],
+  "params": {
+    "A07": {
+      "p_init": 0.8,
+      "max_steps": 1000
+    }
+  },
+  "repeats": 2,
+  "device": "cpu",
+  "torch": "2.6.0+cpu",
+  "numpy": "1.26.4",
+  "threads": 4,
+  "python": "3.10.12",
+  "platform": "Linux-5.15.0-113-generic-x86_64-with-glibc2.35",
+  "code_sha256": {
+    "unified_eval/data.py": "d5db7135ab9d10e503609ce8675119624f6f06268b27082444a0b7f32a9eee24",
+    "unified_eval/methods.py": "0e8f2efff00e05f5f947437193d542469e9843bd351e0f3e9bdd64cc4b9ac6b7",
+    "unified_eval/__main__.py": "3db55abb2b59a44a4400a703e7b7c2c768c460f71a7977d7f032b31c1e8a6254",
+    "cifar_models/whitebox/common.py": "c06cb1f4ec1212fb64ee2a413922c01f42ddd2a25b49faffdcfe8b01bba02a59",
+    "cifar_models/whitebox/gradient.py": "8c1ffaa0da6bb735a5dde000df95895c01ee2a5ab41b5bf5179564e10724996f",
+    "cifar_models/whitebox/deepfool.py": "d1d3ba3451021fd8771466e39db6fa3d0e742ab7ea8e232c54f95904bf0e4f01",
+    "cifar_models/whitebox/cw.py": "01468cba108f87f6f2040606dd9bfc12f18409affc0f21b81d41c5849c2938ae",
+    "cifar_models/whitebox/sparsefool.py": "3e983dd1c775c1338fe094b744dd730a549cb32f637fa01819cf5a76ea75d06a",
+    "cifar_models/blackbox/common.py": "da6295a15e77019f89c224454e131a1ef3b0c2332dbbc08cc4bcfeefa66f5f3f",
+    "cifar_models/blackbox/A07.py": "ce0ced3e646172441c24771767b826814ce380114dfe0c770efa74b1c29c4eeb",
+    "cifar_models/blackbox/A08.py": "058d3b6e3488b076f3eebe00730ca2b3397778284feac206b630b13ea091d7a3"
+  },
+  "records": 480,
+  "repeat_mismatches": 0,
+  "wall_seconds": 825.9177995100617,
+  "status": "complete"
+}

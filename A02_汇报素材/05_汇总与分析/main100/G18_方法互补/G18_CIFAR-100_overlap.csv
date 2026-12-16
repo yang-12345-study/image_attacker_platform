@@ -1,0 +1,7 @@
+﻿dataset,goal,level,method_a,method_b,both,only_a,only_b,neither,union,n,same_norm
+CIFAR-100,U,S5,PGD,MI-FGSM,1579,21,0,1,1600,1601,True
+CIFAR-100,U,S5,PGD,Square Attack,1600,0,0,1,1600,1601,True
+CIFAR-100,U,S5,PGD,I-FGSM,1598,2,0,1,1600,1601,True
+CIFAR-100,U,S5,DeepFool,C&W-L2,1547,0,53,1,1600,1601,True
+CIFAR-100,U,S5,C&W-L2,HopSkipJump,1482,118,0,1,1600,1601,True
+CIFAR-100,U,S5,DeepFool,HopSkipJump,1430,117,52,2,1599,1601,True

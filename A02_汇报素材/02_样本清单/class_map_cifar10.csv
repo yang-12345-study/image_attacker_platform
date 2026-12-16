@@ -1,0 +1,11 @@
+﻿dataset,class_id,class_name,test_count
+CIFAR-10,0,airplane,1000
+CIFAR-10,1,automobile,1000
+CIFAR-10,2,bird,1000
+CIFAR-10,3,cat,1000
+CIFAR-10,4,deer,1000
+CIFAR-10,5,dog,1000
+CIFAR-10,6,frog,1000
+CIFAR-10,7,horse,1000
+CIFAR-10,8,ship,1000
+CIFAR-10,9,truck,1000

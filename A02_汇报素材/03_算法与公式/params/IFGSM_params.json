@@ -1,0 +1,46 @@
+{
+  "code": "IFGSM",
+  "name": "I-FGSM",
+  "norm": "linf",
+  "levels": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "unit": "1/255",
+  "defaults_min_max": {
+    "steps": [
+      10,
+      1,
+      100
+    ]
+  },
+  "used_at_S5": {
+    "steps": 10,
+    "alpha": 0.006274509803921568,
+    "random_start": false
+  },
+  "seed": 42,
+  "repeats": 2,
+  "threads": 4,
+  "per_image_timeout_s": 60,
+  "max_queries": null,
+  "evaluation_mode": "fixed",
+  "environment": {
+    "torch": "2.6.0+cpu",
+    "numpy": "1.26.4",
+    "python": "3.10.12",
+    "platform": "Linux-5.15.0-113-generic-x86_64-with-glibc2.35",
+    "threads": 4,
+    "device": "cpu"
+  },
+  "alpha_per_level": {
+    "S1": 0.000392156862745098,
+    "S2": 0.000784313725490196,
+    "S3": 0.001568627450980392,
+    "S4": 0.003137254901960784,
+    "S5": 0.006274509803921568
+  }
+}

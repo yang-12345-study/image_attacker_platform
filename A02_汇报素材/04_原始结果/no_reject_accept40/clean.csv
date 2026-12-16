@@ -1,0 +1,10 @@
+﻿dataset,model,images,clean_correct,clean_rejected,eligible
+MNIST,cnn,40,40,0,40
+MNIST,resnet18_narrow,40,40,0,40
+MNIST,vit_conv64,40,40,0,40
+CIFAR-10,cnn,40,34,0,34
+CIFAR-10,resnet18_narrow,40,32,0,32
+CIFAR-10,vit_conv64,40,32,0,32
+CIFAR-100,cnn,400,210,0,210
+CIFAR-100,resnet18_narrow,400,206,0,206
+CIFAR-100,vit_conv64,400,215,0,215

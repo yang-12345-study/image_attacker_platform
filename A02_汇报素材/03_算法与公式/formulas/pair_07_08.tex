@@ -1,0 +1,32 @@
+\documentclass[UTF8,border=8pt,varwidth=24cm]{standalone}
+\usepackage{ctex}\usepackage{amsmath,amssymb,adjustbox}
+\begin{document}
+\begin{minipage}{24cm}
+{\small 共用：}\[d(x)=\begin{cases}\arg\max_k p_k(x) & \max_k p_k(x)\ge\tau\\ -1\ (\text{拒识}) & \text{否则}\end{cases},\qquad
+m_k(x)=z_k-\log\!\sum_{j\ne k}e^{z_j}-\operatorname{logit}(\tau)\]
+\hrule\medskip
+\begin{minipage}[t]{0.48\textwidth}
+{\large\bfseries A07 Square Attack}\par\smallskip
+{\footnotesize 约束：L∞；每档独立运行（fixed）}\par
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle x^{(0)}=\operatorname{clip}(x+\varepsilon\,s),\ s\in\{\pm1\}^{C\times1\times W}\ (\text{竖条初始化})$}}
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle \tilde x=\text{在 } h\times h \text{ 方块内置 } x\pm\varepsilon,\ h=\operatorname{round}\big(W\sqrt{p/2^{k}}\big);\ \ \text{若 } L(\tilde x)>L(x^{(i)})\ \text{则接受}$}}
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle L_U=-(p_y-\max_{j\ne y}p_j),\quad L_T=p_t-\max_{j\ne t}p_j,\quad L_R=-\max_k p_k$}}
+\footnotesize
+\textbf{符号}：p\_init=0.8，k 随查询进度按原文表衰减；每图每档最多 1000 次查询、60 秒。\par
+\textbf{终止}：目标达成（按拒识规则）、查询耗尽或步数用尽。\par
+\textbf{目标}：U、T 基础；R 扩展（square\_linf\_reject\_msp）。\par
+\textbf{出处}：Andriushchenko et al. Square Attack: a query-efficient black-box adversarial attack via random search. ECCV 2020（算法 1，$L_\infty$ 版本）\par
+\end{minipage}\hfill\begin{minipage}[t]{0.48\textwidth}
+{\large\bfseries A08 HopSkipJump}\par\smallskip
+{\footnotesize 约束：L2；一次搜索，五档判分（threshold）}\par
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle \phi(x')=\mathbf{1}[\text{目标 } g \text{ 在决策 } d(x') \text{ 上达成}]$}}
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle \widehat{\nabla S}=\frac1B\sum_{b=1}^{B}\big(\phi(x_t+\delta u_b)-\bar\phi\big)u_b,\quad u_b\sim\mathrm{Unif}(\mathbb S^{d-1})$}}
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle x_{t+1}=\mathrm{BinSearch}\big(x,\ x_t+\xi_t\,\widehat{\nabla S}/\lVert\widehat{\nabla S}\rVert\big),\quad \xi_t=\lVert x_t-x\rVert_2/\sqrt t\ (\text{减半回退})$}}
+\footnotesize
+\textbf{符号}：B=min(32$\sqrt{t}$,128)；$\delta$=$\sqrt{d}\cdot\theta\cdot\|$x\_t$-$x$\|$；$\theta$=$\gamma$/d的1.5次方，$\gamma$=1；初始化最多 64 次（随机噪声/混合/块噪声）；二分 16 步；20 轮；1000 次查询。\par
+\textbf{终止}：轮数用尽、查询耗尽或步长过小。\par
+\textbf{目标}：U、T 基础；R 扩展（hsja\_l2\_reject\_decision：$\phi$ 直接读拒识决策）。\par
+\textbf{出处}：Chen, Jordan, Wainwright. HopSkipJumpAttack: a query-efficient decision-based attack. IEEE S\&P 2020（算法 2，L2 版本）\par
+\end{minipage}
+\end{minipage}
+\end{document}

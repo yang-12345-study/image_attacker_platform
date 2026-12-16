@@ -1,0 +1,30 @@
+\documentclass[UTF8,border=8pt,varwidth=24cm]{standalone}
+\usepackage{ctex}\usepackage{amsmath,amssymb,adjustbox}
+\begin{document}
+\begin{minipage}{24cm}
+{\small 共用：}\[d(x)=\begin{cases}\arg\max_k p_k(x) & \max_k p_k(x)\ge\tau\\ -1\ (\text{拒识}) & \text{否则}\end{cases},\qquad
+m_k(x)=z_k-\log\!\sum_{j\ne k}e^{z_j}-\operatorname{logit}(\tau)\]
+\hrule\medskip
+\begin{minipage}[t]{0.48\textwidth}
+{\large\bfseries A01 FGSM}\par\smallskip
+{\footnotesize 约束：L∞；每档独立运行（fixed）}\par
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle x' = \operatorname{clip}_{[0,1]}\big(x+\varepsilon\,\operatorname{sign}(\nabla_x \ell_g(x))\big)$}}
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle \ell_U=\mathrm{CE}(z(x),y),\quad \ell_T=-\mathrm{CE}(z(x),t),\quad \ell_R=-\max_k\log p_k(x)$}}
+\footnotesize
+\textbf{符号}：$\varepsilon$ 为 $L_\infty$ 预算（1、2、4、8、16 /255）；z 为 logits，p=softmax(z)；t=(y+1) mod K；$\ell$\_g 为目标 g 的待最大化目标。\par
+\textbf{终止}：单步，无迭代。\par
+\textbf{目标}：U、T 基础；R 为扩展（MinMaxProb：压低最大对数概率）。\par
+\textbf{出处}：Goodfellow, Shlens, Szegedy. Explaining and Harnessing Adversarial Examples. ICLR 2015（第 4 节“fast gradient sign method”公式）\par
+\end{minipage}\hfill\begin{minipage}[t]{0.48\textwidth}
+{\large\bfseries A02 PGD}\par\smallskip
+{\footnotesize 约束：L∞；每档独立运行（fixed）}\par
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle x^{(0)}=\operatorname{clip}_{[0,1]}(x+\delta),\ \delta\sim\mathcal U[-\varepsilon,\varepsilon]^{d}$}}
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle x^{(i+1)}=\Pi_{\mathcal B_\infty(x,\varepsilon)\cap[0,1]^d}\big(x^{(i)}+\alpha\,\operatorname{sign}\nabla_x\ell_g(x^{(i)})\big),\quad \alpha=2\varepsilon/K$}}
+\footnotesize
+\textbf{符号}：K=10 步；$\Pi$ 为逐元素裁剪到 $\varepsilon$ 球与像素域的交集；随机起点种子 42。\par
+\textbf{终止}：固定 10 步，取最后一步。\par
+\textbf{目标}：U、T 基础；R 扩展（同 FGSM 的 $\ell$\_R）。\par
+\textbf{出处}：Madry et al. Towards Deep Learning Models Resistant to Adversarial Attacks. ICLR 2018（第 2 节 PGD 迭代式）\par
+\end{minipage}
+\end{minipage}
+\end{document}

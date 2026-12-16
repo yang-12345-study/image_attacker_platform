@@ -1,0 +1,49 @@
+{
+  "code": "A04",
+  "name": "DeepFool",
+  "norm": "l2",
+  "levels": [
+    0.25,
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "unit": "float [0,1] 像素域",
+  "defaults_min_max": {
+    "max_steps": [
+      50,
+      1,
+      100
+    ],
+    "overshoot": [
+      0.02,
+      0.0,
+      0.2
+    ],
+    "seconds": [
+      60.0,
+      0.001,
+      600.0
+    ]
+  },
+  "used_at_S5": {
+    "max_steps": 50,
+    "overshoot": 0.02,
+    "seconds": 60.0
+  },
+  "seed": 42,
+  "repeats": 2,
+  "threads": 4,
+  "per_image_timeout_s": 60,
+  "max_queries": null,
+  "evaluation_mode": "threshold",
+  "environment": {
+    "torch": "2.6.0+cpu",
+    "numpy": "1.26.4",
+    "python": "3.10.12",
+    "platform": "Linux-5.15.0-113-generic-x86_64-with-glibc2.35",
+    "threads": 4,
+    "device": "cpu"
+  }
+}

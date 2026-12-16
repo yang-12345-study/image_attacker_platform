@@ -1,0 +1,406 @@
+﻿dataset,method_code,goal,level,method,access,norm,mode,budget,records,successes,success_pct,accepted_correct,accepted_wrong,rejected,over_budget_or_none,target_top1
+MNIST,A01,R,S1,FGSM,white-box,linf,fixed,1,116,3,2.59,113,0,3,0,
+MNIST,A01,R,S2,FGSM,white-box,linf,fixed,2,116,4,3.45,112,0,4,0,
+MNIST,A01,R,S3,FGSM,white-box,linf,fixed,4,116,13,11.21,103,0,13,0,
+MNIST,A01,R,S4,FGSM,white-box,linf,fixed,8,116,24,20.69,92,0,24,0,
+MNIST,A01,R,S5,FGSM,white-box,linf,fixed,16,116,67,57.76,43,6,67,0,
+MNIST,A01,T,S1,FGSM,white-box,linf,fixed,1,116,0,0.0,115,0,1,0,0
+MNIST,A01,T,S2,FGSM,white-box,linf,fixed,2,116,0,0.0,115,0,1,0,0
+MNIST,A01,T,S3,FGSM,white-box,linf,fixed,4,116,0,0.0,113,0,3,0,0
+MNIST,A01,T,S4,FGSM,white-box,linf,fixed,8,116,0,0.0,100,0,16,0,0
+MNIST,A01,T,S5,FGSM,white-box,linf,fixed,16,116,0,0.0,59,4,53,0,1
+MNIST,A01,U,S1,FGSM,white-box,linf,fixed,1,116,0,0.0,113,0,3,0,
+MNIST,A01,U,S2,FGSM,white-box,linf,fixed,2,116,0,0.0,112,0,4,0,
+MNIST,A01,U,S3,FGSM,white-box,linf,fixed,4,116,0,0.0,103,0,13,0,
+MNIST,A01,U,S4,FGSM,white-box,linf,fixed,8,116,0,0.0,92,0,24,0,
+MNIST,A01,U,S5,FGSM,white-box,linf,fixed,16,116,6,5.17,43,6,67,0,
+MNIST,A02,R,S1,PGD,white-box,linf,fixed,1,116,3,2.59,113,0,3,0,
+MNIST,A02,R,S2,PGD,white-box,linf,fixed,2,116,5,4.31,111,0,5,0,
+MNIST,A02,R,S3,PGD,white-box,linf,fixed,4,116,15,12.93,101,0,15,0,
+MNIST,A02,R,S4,PGD,white-box,linf,fixed,8,116,50,43.1,66,0,50,0,
+MNIST,A02,R,S5,PGD,white-box,linf,fixed,16,116,93,80.17,22,1,93,0,
+MNIST,A02,T,S1,PGD,white-box,linf,fixed,1,116,0,0.0,115,0,1,0,0
+MNIST,A02,T,S2,PGD,white-box,linf,fixed,2,116,0,0.0,115,0,1,0,0
+MNIST,A02,T,S3,PGD,white-box,linf,fixed,4,116,0,0.0,110,0,6,0,0
+MNIST,A02,T,S4,PGD,white-box,linf,fixed,8,116,0,0.0,88,0,28,0,1
+MNIST,A02,T,S5,PGD,white-box,linf,fixed,16,116,4,3.45,21,4,91,0,28
+MNIST,A02,U,S1,PGD,white-box,linf,fixed,1,116,0,0.0,113,0,3,0,
+MNIST,A02,U,S2,PGD,white-box,linf,fixed,2,116,0,0.0,111,0,5,0,
+MNIST,A02,U,S3,PGD,white-box,linf,fixed,4,116,0,0.0,101,0,15,0,
+MNIST,A02,U,S4,PGD,white-box,linf,fixed,8,116,0,0.0,66,0,50,0,
+MNIST,A02,U,S5,PGD,white-box,linf,fixed,16,116,35,30.17,20,35,61,0,
+MNIST,IFGSM,R,S1,I-FGSM,white-box,linf,fixed,1,116,3,2.59,113,0,3,0,
+MNIST,IFGSM,R,S2,I-FGSM,white-box,linf,fixed,2,116,4,3.45,112,0,4,0,
+MNIST,IFGSM,R,S3,I-FGSM,white-box,linf,fixed,4,116,15,12.93,101,0,15,0,
+MNIST,IFGSM,R,S4,I-FGSM,white-box,linf,fixed,8,116,34,29.31,82,0,34,0,
+MNIST,IFGSM,R,S5,I-FGSM,white-box,linf,fixed,16,116,77,66.38,39,0,77,0,
+MNIST,IFGSM,T,S1,I-FGSM,white-box,linf,fixed,1,116,0,0.0,115,0,1,0,0
+MNIST,IFGSM,T,S2,I-FGSM,white-box,linf,fixed,2,116,0,0.0,115,0,1,0,0
+MNIST,IFGSM,T,S3,I-FGSM,white-box,linf,fixed,4,116,0,0.0,113,0,3,0,0
+MNIST,IFGSM,T,S4,I-FGSM,white-box,linf,fixed,8,116,0,0.0,101,0,15,0,1
+MNIST,IFGSM,T,S5,I-FGSM,white-box,linf,fixed,16,116,1,0.86,50,1,65,0,14
+MNIST,IFGSM,U,S1,I-FGSM,white-box,linf,fixed,1,116,0,0.0,113,0,3,0,
+MNIST,IFGSM,U,S2,I-FGSM,white-box,linf,fixed,2,116,0,0.0,112,0,4,0,
+MNIST,IFGSM,U,S3,I-FGSM,white-box,linf,fixed,4,116,0,0.0,101,0,15,0,
+MNIST,IFGSM,U,S4,I-FGSM,white-box,linf,fixed,8,116,0,0.0,82,0,34,0,
+MNIST,IFGSM,U,S5,I-FGSM,white-box,linf,fixed,16,116,12,10.34,39,12,65,0,
+MNIST,A03,R,S1,MI-FGSM,white-box,linf,fixed,1,116,3,2.59,113,0,3,0,
+MNIST,A03,R,S2,MI-FGSM,white-box,linf,fixed,2,116,4,3.45,112,0,4,0,
+MNIST,A03,R,S3,MI-FGSM,white-box,linf,fixed,4,116,15,12.93,101,0,15,0,
+MNIST,A03,R,S4,MI-FGSM,white-box,linf,fixed,8,116,29,25.0,87,0,29,0,
+MNIST,A03,R,S5,MI-FGSM,white-box,linf,fixed,16,116,70,60.34,46,0,70,0,
+MNIST,A03,T,S1,MI-FGSM,white-box,linf,fixed,1,116,0,0.0,115,0,1,0,0
+MNIST,A03,T,S2,MI-FGSM,white-box,linf,fixed,2,116,0,0.0,115,0,1,0,0
+MNIST,A03,T,S3,MI-FGSM,white-box,linf,fixed,4,116,0,0.0,113,0,3,0,0
+MNIST,A03,T,S4,MI-FGSM,white-box,linf,fixed,8,116,0,0.0,101,0,15,0,0
+MNIST,A03,T,S5,MI-FGSM,white-box,linf,fixed,16,116,0,0.0,53,1,62,0,7
+MNIST,A03,U,S1,MI-FGSM,white-box,linf,fixed,1,116,0,0.0,113,0,3,0,
+MNIST,A03,U,S2,MI-FGSM,white-box,linf,fixed,2,116,0,0.0,112,0,4,0,
+MNIST,A03,U,S3,MI-FGSM,white-box,linf,fixed,4,116,0,0.0,101,0,15,0,
+MNIST,A03,U,S4,MI-FGSM,white-box,linf,fixed,8,116,0,0.0,87,0,29,0,
+MNIST,A03,U,S5,MI-FGSM,white-box,linf,fixed,16,116,12,10.34,46,12,58,0,
+MNIST,A04,R,S1,DeepFool,white-box,l2,threshold,0.25,116,13,11.21,0,0,13,103,
+MNIST,A04,R,S2,DeepFool,white-box,l2,threshold,0.5,116,27,23.28,0,0,27,89,
+MNIST,A04,R,S3,DeepFool,white-box,l2,threshold,1.0,116,67,57.76,2,0,67,47,
+MNIST,A04,R,S4,DeepFool,white-box,l2,threshold,1.5,116,89,76.72,2,0,89,25,
+MNIST,A04,R,S5,DeepFool,white-box,l2,threshold,2.0,116,103,88.79,3,0,103,10,
+MNIST,A04,T,S1,DeepFool,white-box,l2,threshold,0.25,116,0,0.0,0,0,0,116,0
+MNIST,A04,T,S2,DeepFool,white-box,l2,threshold,0.5,116,0,0.0,0,0,0,116,0
+MNIST,A04,T,S3,DeepFool,white-box,l2,threshold,1.0,116,0,0.0,0,0,0,116,0
+MNIST,A04,T,S4,DeepFool,white-box,l2,threshold,1.5,116,5,4.31,0,5,2,109,6
+MNIST,A04,T,S5,DeepFool,white-box,l2,threshold,2.0,116,13,11.21,0,13,6,97,17
+MNIST,A04,U,S1,DeepFool,white-box,l2,threshold,0.25,116,0,0.0,0,0,0,116,
+MNIST,A04,U,S2,DeepFool,white-box,l2,threshold,0.5,116,0,0.0,0,0,2,114,
+MNIST,A04,U,S3,DeepFool,white-box,l2,threshold,1.0,116,0,0.0,0,0,24,92,
+MNIST,A04,U,S4,DeepFool,white-box,l2,threshold,1.5,116,0,0.0,0,0,36,80,
+MNIST,A04,U,S5,DeepFool,white-box,l2,threshold,2.0,116,0,0.0,0,0,41,75,
+MNIST,A05,R,S1,C&W-L2,white-box,l2,threshold,0.25,116,4,3.45,0,0,4,112,
+MNIST,A05,R,S2,C&W-L2,white-box,l2,threshold,0.5,116,14,12.07,0,0,14,102,
+MNIST,A05,R,S3,C&W-L2,white-box,l2,threshold,1.0,116,27,23.28,0,0,27,89,
+MNIST,A05,R,S4,C&W-L2,white-box,l2,threshold,1.5,116,47,40.52,0,0,47,69,
+MNIST,A05,R,S5,C&W-L2,white-box,l2,threshold,2.0,116,65,56.03,0,0,65,51,
+MNIST,A05,T,S1,C&W-L2,white-box,l2,threshold,0.25,116,0,0.0,0,0,0,116,0
+MNIST,A05,T,S2,C&W-L2,white-box,l2,threshold,0.5,116,0,0.0,0,0,0,116,0
+MNIST,A05,T,S3,C&W-L2,white-box,l2,threshold,1.0,116,0,0.0,0,0,0,116,0
+MNIST,A05,T,S4,C&W-L2,white-box,l2,threshold,1.5,116,0,0.0,0,0,0,116,0
+MNIST,A05,T,S5,C&W-L2,white-box,l2,threshold,2.0,116,1,0.86,0,1,0,115,1
+MNIST,A05,U,S1,C&W-L2,white-box,l2,threshold,0.25,116,0,0.0,0,0,0,116,
+MNIST,A05,U,S2,C&W-L2,white-box,l2,threshold,0.5,116,0,0.0,0,0,0,116,
+MNIST,A05,U,S3,C&W-L2,white-box,l2,threshold,1.0,116,0,0.0,0,0,0,116,
+MNIST,A05,U,S4,C&W-L2,white-box,l2,threshold,1.5,116,2,1.72,0,2,0,114,
+MNIST,A05,U,S5,C&W-L2,white-box,l2,threshold,2.0,116,4,3.45,0,4,0,112,
+MNIST,A06,R,S1,SparseFool,white-box,l0_pixel,threshold,1,116,4,3.45,0,0,4,112,
+MNIST,A06,R,S2,SparseFool,white-box,l0_pixel,threshold,3,116,14,12.07,0,0,14,102,
+MNIST,A06,R,S3,SparseFool,white-box,l0_pixel,threshold,5,116,38,32.76,0,0,38,78,
+MNIST,A06,R,S4,SparseFool,white-box,l0_pixel,threshold,10,116,75,64.66,0,0,75,41,
+MNIST,A06,R,S5,SparseFool,white-box,l0_pixel,threshold,20,116,99,85.34,0,0,99,17,
+MNIST,A06,T,S1,SparseFool,white-box,l0_pixel,threshold,1,116,0,0.0,0,0,0,116,0
+MNIST,A06,T,S2,SparseFool,white-box,l0_pixel,threshold,3,116,0,0.0,0,0,0,116,0
+MNIST,A06,T,S3,SparseFool,white-box,l0_pixel,threshold,5,116,0,0.0,0,0,0,116,0
+MNIST,A06,T,S4,SparseFool,white-box,l0_pixel,threshold,10,116,0,0.0,0,0,0,116,0
+MNIST,A06,T,S5,SparseFool,white-box,l0_pixel,threshold,20,116,4,3.45,0,4,0,112,4
+MNIST,A06,U,S1,SparseFool,white-box,l0_pixel,threshold,1,116,0,0.0,0,0,0,116,
+MNIST,A06,U,S2,SparseFool,white-box,l0_pixel,threshold,3,116,0,0.0,0,0,0,116,
+MNIST,A06,U,S3,SparseFool,white-box,l0_pixel,threshold,5,116,0,0.0,0,0,0,116,
+MNIST,A06,U,S4,SparseFool,white-box,l0_pixel,threshold,10,116,2,1.72,0,2,0,114,
+MNIST,A06,U,S5,SparseFool,white-box,l0_pixel,threshold,20,116,29,25.0,0,29,0,87,
+MNIST,A07,R,S1,Square Attack,score black-box,linf,fixed,1,116,3,2.59,113,0,3,0,
+MNIST,A07,R,S2,Square Attack,score black-box,linf,fixed,2,116,4,3.45,112,0,4,0,
+MNIST,A07,R,S3,Square Attack,score black-box,linf,fixed,4,116,13,11.21,103,0,13,0,
+MNIST,A07,R,S4,Square Attack,score black-box,linf,fixed,8,116,53,45.69,63,0,53,0,
+MNIST,A07,R,S5,Square Attack,score black-box,linf,fixed,16,116,102,87.93,14,0,102,0,
+MNIST,A07,T,S1,Square Attack,score black-box,linf,fixed,1,116,0,0.0,113,0,3,0,0
+MNIST,A07,T,S2,Square Attack,score black-box,linf,fixed,2,116,0,0.0,112,0,4,0,0
+MNIST,A07,T,S3,Square Attack,score black-box,linf,fixed,4,116,0,0.0,104,0,12,0,0
+MNIST,A07,T,S4,Square Attack,score black-box,linf,fixed,8,116,0,0.0,62,0,54,0,0
+MNIST,A07,T,S5,Square Attack,score black-box,linf,fixed,16,116,7,6.03,14,7,95,0,15
+MNIST,A07,U,S1,Square Attack,score black-box,linf,fixed,1,116,0,0.0,113,0,3,0,
+MNIST,A07,U,S2,Square Attack,score black-box,linf,fixed,2,116,0,0.0,112,0,4,0,
+MNIST,A07,U,S3,Square Attack,score black-box,linf,fixed,4,116,0,0.0,103,0,13,0,
+MNIST,A07,U,S4,Square Attack,score black-box,linf,fixed,8,116,5,4.31,57,5,54,0,
+MNIST,A07,U,S5,Square Attack,score black-box,linf,fixed,16,116,75,64.66,11,75,30,0,
+MNIST,A08,R,S1,HopSkipJump,label black-box,l2,threshold,0.25,116,5,4.31,0,0,5,111,
+MNIST,A08,R,S2,HopSkipJump,label black-box,l2,threshold,0.5,116,17,14.66,0,0,17,99,
+MNIST,A08,R,S3,HopSkipJump,label black-box,l2,threshold,1.0,116,81,69.83,0,0,81,35,
+MNIST,A08,R,S4,HopSkipJump,label black-box,l2,threshold,1.5,116,103,88.79,0,0,103,13,
+MNIST,A08,R,S5,HopSkipJump,label black-box,l2,threshold,2.0,116,109,93.97,0,0,109,7,
+MNIST,A08,T,S1,HopSkipJump,label black-box,l2,threshold,0.25,116,0,0.0,0,0,0,116,0
+MNIST,A08,T,S2,HopSkipJump,label black-box,l2,threshold,0.5,116,0,0.0,0,0,0,116,0
+MNIST,A08,T,S3,HopSkipJump,label black-box,l2,threshold,1.0,116,0,0.0,0,0,0,116,0
+MNIST,A08,T,S4,HopSkipJump,label black-box,l2,threshold,1.5,116,0,0.0,0,0,0,116,0
+MNIST,A08,T,S5,HopSkipJump,label black-box,l2,threshold,2.0,116,1,0.86,0,1,0,115,1
+MNIST,A08,U,S1,HopSkipJump,label black-box,l2,threshold,0.25,116,0,0.0,0,0,0,116,
+MNIST,A08,U,S2,HopSkipJump,label black-box,l2,threshold,0.5,116,0,0.0,0,0,0,116,
+MNIST,A08,U,S3,HopSkipJump,label black-box,l2,threshold,1.0,116,6,5.17,0,6,0,110,
+MNIST,A08,U,S4,HopSkipJump,label black-box,l2,threshold,1.5,116,20,17.24,0,20,0,96,
+MNIST,A08,U,S5,HopSkipJump,label black-box,l2,threshold,2.0,116,38,32.76,0,38,0,78,
+CIFAR-10,A01,R,S1,FGSM,white-box,linf,fixed,1,96,6,6.25,61,29,6,0,
+CIFAR-10,A01,R,S2,FGSM,white-box,linf,fixed,2,96,5,5.21,46,45,5,0,
+CIFAR-10,A01,R,S3,FGSM,white-box,linf,fixed,4,96,6,6.25,31,59,6,0,
+CIFAR-10,A01,R,S4,FGSM,white-box,linf,fixed,8,96,7,7.29,24,65,7,0,
+CIFAR-10,A01,R,S5,FGSM,white-box,linf,fixed,16,96,10,10.42,20,66,10,0,
+CIFAR-10,A01,T,S1,FGSM,white-box,linf,fixed,1,96,6,6.25,74,15,7,0,6
+CIFAR-10,A01,T,S2,FGSM,white-box,linf,fixed,2,96,13,13.54,60,27,9,0,17
+CIFAR-10,A01,T,S3,FGSM,white-box,linf,fixed,4,96,24,25.0,48,40,8,0,27
+CIFAR-10,A01,T,S4,FGSM,white-box,linf,fixed,8,96,26,27.08,33,51,12,0,29
+CIFAR-10,A01,T,S5,FGSM,white-box,linf,fixed,16,96,18,18.75,32,49,15,0,23
+CIFAR-10,A01,U,S1,FGSM,white-box,linf,fixed,1,96,29,30.21,61,29,6,0,
+CIFAR-10,A01,U,S2,FGSM,white-box,linf,fixed,2,96,45,46.88,46,45,5,0,
+CIFAR-10,A01,U,S3,FGSM,white-box,linf,fixed,4,96,59,61.46,31,59,6,0,
+CIFAR-10,A01,U,S4,FGSM,white-box,linf,fixed,8,96,65,67.71,24,65,7,0,
+CIFAR-10,A01,U,S5,FGSM,white-box,linf,fixed,16,96,66,68.75,20,66,10,0,
+CIFAR-10,A02,R,S1,PGD,white-box,linf,fixed,1,96,17,17.71,68,11,17,0,
+CIFAR-10,A02,R,S2,PGD,white-box,linf,fixed,2,96,23,23.96,54,19,23,0,
+CIFAR-10,A02,R,S3,PGD,white-box,linf,fixed,4,96,25,26.04,47,24,25,0,
+CIFAR-10,A02,R,S4,PGD,white-box,linf,fixed,8,96,18,18.75,26,52,18,0,
+CIFAR-10,A02,R,S5,PGD,white-box,linf,fixed,16,96,13,13.54,23,60,13,0,
+CIFAR-10,A02,T,S1,PGD,white-box,linf,fixed,1,96,7,7.29,78,7,11,0,9
+CIFAR-10,A02,T,S2,PGD,white-box,linf,fixed,2,96,30,31.25,51,31,14,0,31
+CIFAR-10,A02,T,S3,PGD,white-box,linf,fixed,4,96,63,65.62,22,64,10,0,66
+CIFAR-10,A02,T,S4,PGD,white-box,linf,fixed,8,96,76,79.17,10,80,6,0,77
+CIFAR-10,A02,T,S5,PGD,white-box,linf,fixed,16,96,79,82.29,6,82,8,0,81
+CIFAR-10,A02,U,S1,PGD,white-box,linf,fixed,1,96,35,36.46,55,35,6,0,
+CIFAR-10,A02,U,S2,PGD,white-box,linf,fixed,2,96,65,67.71,30,65,1,0,
+CIFAR-10,A02,U,S3,PGD,white-box,linf,fixed,4,96,82,85.42,12,82,2,0,
+CIFAR-10,A02,U,S4,PGD,white-box,linf,fixed,8,96,93,96.88,2,93,1,0,
+CIFAR-10,A02,U,S5,PGD,white-box,linf,fixed,16,96,93,96.88,2,93,1,0,
+CIFAR-10,IFGSM,R,S1,I-FGSM,white-box,linf,fixed,1,96,16,16.67,72,8,16,0,
+CIFAR-10,IFGSM,R,S2,I-FGSM,white-box,linf,fixed,2,96,25,26.04,48,23,25,0,
+CIFAR-10,IFGSM,R,S3,I-FGSM,white-box,linf,fixed,4,96,22,22.92,43,31,22,0,
+CIFAR-10,IFGSM,R,S4,I-FGSM,white-box,linf,fixed,8,96,21,21.88,35,40,21,0,
+CIFAR-10,IFGSM,R,S5,I-FGSM,white-box,linf,fixed,16,96,26,27.08,28,42,26,0,
+CIFAR-10,IFGSM,T,S1,I-FGSM,white-box,linf,fixed,1,96,7,7.29,75,9,12,0,9
+CIFAR-10,IFGSM,T,S2,I-FGSM,white-box,linf,fixed,2,96,27,28.12,54,28,14,0,29
+CIFAR-10,IFGSM,T,S3,I-FGSM,white-box,linf,fixed,4,96,55,57.29,26,59,11,0,57
+CIFAR-10,IFGSM,T,S4,I-FGSM,white-box,linf,fixed,8,96,71,73.96,16,75,5,0,73
+CIFAR-10,IFGSM,T,S5,I-FGSM,white-box,linf,fixed,16,96,78,81.25,8,79,9,0,80
+CIFAR-10,IFGSM,U,S1,I-FGSM,white-box,linf,fixed,1,96,32,33.33,59,32,5,0,
+CIFAR-10,IFGSM,U,S2,I-FGSM,white-box,linf,fixed,2,96,59,61.46,36,59,1,0,
+CIFAR-10,IFGSM,U,S3,I-FGSM,white-box,linf,fixed,4,96,78,81.25,18,78,0,0,
+CIFAR-10,IFGSM,U,S4,I-FGSM,white-box,linf,fixed,8,96,85,88.54,9,85,2,0,
+CIFAR-10,IFGSM,U,S5,I-FGSM,white-box,linf,fixed,16,96,92,95.83,4,92,0,0,
+CIFAR-10,A03,R,S1,MI-FGSM,white-box,linf,fixed,1,96,21,21.88,60,15,21,0,
+CIFAR-10,A03,R,S2,MI-FGSM,white-box,linf,fixed,2,96,29,30.21,39,28,29,0,
+CIFAR-10,A03,R,S3,MI-FGSM,white-box,linf,fixed,4,96,40,41.67,28,28,40,0,
+CIFAR-10,A03,R,S4,MI-FGSM,white-box,linf,fixed,8,96,54,56.25,21,21,54,0,
+CIFAR-10,A03,R,S5,MI-FGSM,white-box,linf,fixed,16,96,62,64.58,14,20,62,0,
+CIFAR-10,A03,T,S1,MI-FGSM,white-box,linf,fixed,1,96,7,7.29,75,13,8,0,9
+CIFAR-10,A03,T,S2,MI-FGSM,white-box,linf,fixed,2,96,22,22.92,52,29,15,0,26
+CIFAR-10,A03,T,S3,MI-FGSM,white-box,linf,fixed,4,96,51,53.12,31,54,11,0,53
+CIFAR-10,A03,T,S4,MI-FGSM,white-box,linf,fixed,8,96,66,68.75,17,68,11,0,70
+CIFAR-10,A03,T,S5,MI-FGSM,white-box,linf,fixed,16,96,80,83.33,6,83,7,0,81
+CIFAR-10,A03,U,S1,MI-FGSM,white-box,linf,fixed,1,96,32,33.33,59,32,5,0,
+CIFAR-10,A03,U,S2,MI-FGSM,white-box,linf,fixed,2,96,55,57.29,36,55,5,0,
+CIFAR-10,A03,U,S3,MI-FGSM,white-box,linf,fixed,4,96,73,76.04,21,73,2,0,
+CIFAR-10,A03,U,S4,MI-FGSM,white-box,linf,fixed,8,96,84,87.5,10,84,2,0,
+CIFAR-10,A03,U,S5,MI-FGSM,white-box,linf,fixed,16,96,93,96.88,3,93,0,0,
+CIFAR-10,A04,R,S1,DeepFool,white-box,l2,threshold,0.25,96,25,26.04,6,9,25,56,
+CIFAR-10,A04,R,S2,DeepFool,white-box,l2,threshold,0.5,96,33,34.38,13,12,33,38,
+CIFAR-10,A04,R,S3,DeepFool,white-box,l2,threshold,1.0,96,38,39.58,14,12,38,32,
+CIFAR-10,A04,R,S4,DeepFool,white-box,l2,threshold,1.5,96,44,45.83,14,12,44,26,
+CIFAR-10,A04,R,S5,DeepFool,white-box,l2,threshold,2.0,96,51,53.12,14,12,51,19,
+CIFAR-10,A04,T,S1,DeepFool,white-box,l2,threshold,0.25,96,17,17.71,0,17,0,79,17
+CIFAR-10,A04,T,S2,DeepFool,white-box,l2,threshold,0.5,96,32,33.33,0,32,0,64,32
+CIFAR-10,A04,T,S3,DeepFool,white-box,l2,threshold,1.0,96,55,57.29,0,55,0,41,55
+CIFAR-10,A04,T,S4,DeepFool,white-box,l2,threshold,1.5,96,61,63.54,0,61,0,35,61
+CIFAR-10,A04,T,S5,DeepFool,white-box,l2,threshold,2.0,96,68,70.83,0,68,0,28,68
+CIFAR-10,A04,U,S1,DeepFool,white-box,l2,threshold,0.25,96,29,30.21,0,29,14,53,
+CIFAR-10,A04,U,S2,DeepFool,white-box,l2,threshold,0.5,96,47,48.96,0,47,16,33,
+CIFAR-10,A04,U,S3,DeepFool,white-box,l2,threshold,1.0,96,58,60.42,0,58,18,20,
+CIFAR-10,A04,U,S4,DeepFool,white-box,l2,threshold,1.5,96,62,64.58,0,62,23,11,
+CIFAR-10,A04,U,S5,DeepFool,white-box,l2,threshold,2.0,96,66,68.75,0,66,26,4,
+CIFAR-10,A05,R,S1,C&W-L2,white-box,l2,threshold,0.25,96,53,55.21,0,0,53,43,
+CIFAR-10,A05,R,S2,C&W-L2,white-box,l2,threshold,0.5,96,78,81.25,0,0,78,18,
+CIFAR-10,A05,R,S3,C&W-L2,white-box,l2,threshold,1.0,96,89,92.71,0,0,89,7,
+CIFAR-10,A05,R,S4,C&W-L2,white-box,l2,threshold,1.5,96,92,95.83,0,0,92,4,
+CIFAR-10,A05,R,S5,C&W-L2,white-box,l2,threshold,2.0,96,92,95.83,0,0,92,4,
+CIFAR-10,A05,T,S1,C&W-L2,white-box,l2,threshold,0.25,96,24,25.0,0,24,0,72,24
+CIFAR-10,A05,T,S2,C&W-L2,white-box,l2,threshold,0.5,96,68,70.83,0,68,0,28,68
+CIFAR-10,A05,T,S3,C&W-L2,white-box,l2,threshold,1.0,96,93,96.88,0,93,0,3,93
+CIFAR-10,A05,T,S4,C&W-L2,white-box,l2,threshold,1.5,96,95,98.96,0,95,0,1,95
+CIFAR-10,A05,T,S5,C&W-L2,white-box,l2,threshold,2.0,96,95,98.96,0,95,0,1,95
+CIFAR-10,A05,U,S1,C&W-L2,white-box,l2,threshold,0.25,96,65,67.71,0,65,0,31,
+CIFAR-10,A05,U,S2,C&W-L2,white-box,l2,threshold,0.5,96,88,91.67,0,88,0,8,
+CIFAR-10,A05,U,S3,C&W-L2,white-box,l2,threshold,1.0,96,95,98.96,0,95,0,1,
+CIFAR-10,A05,U,S4,C&W-L2,white-box,l2,threshold,1.5,96,96,100.0,0,96,0,0,
+CIFAR-10,A05,U,S5,C&W-L2,white-box,l2,threshold,2.0,96,96,100.0,0,96,0,0,
+CIFAR-10,A06,R,S1,SparseFool,white-box,l0_pixel,threshold,1,96,3,3.12,0,0,3,93,
+CIFAR-10,A06,R,S2,SparseFool,white-box,l0_pixel,threshold,3,96,10,10.42,0,0,10,86,
+CIFAR-10,A06,R,S3,SparseFool,white-box,l0_pixel,threshold,5,96,13,13.54,0,0,13,83,
+CIFAR-10,A06,R,S4,SparseFool,white-box,l0_pixel,threshold,10,96,17,17.71,0,0,17,79,
+CIFAR-10,A06,R,S5,SparseFool,white-box,l0_pixel,threshold,20,96,30,31.25,0,0,30,66,
+CIFAR-10,A06,T,S1,SparseFool,white-box,l0_pixel,threshold,1,96,0,0.0,0,0,0,96,0
+CIFAR-10,A06,T,S2,SparseFool,white-box,l0_pixel,threshold,3,96,0,0.0,0,0,0,96,0
+CIFAR-10,A06,T,S3,SparseFool,white-box,l0_pixel,threshold,5,96,3,3.12,0,3,0,93,3
+CIFAR-10,A06,T,S4,SparseFool,white-box,l0_pixel,threshold,10,96,7,7.29,0,7,0,89,7
+CIFAR-10,A06,T,S5,SparseFool,white-box,l0_pixel,threshold,20,96,24,25.0,0,24,0,72,24
+CIFAR-10,A06,U,S1,SparseFool,white-box,l0_pixel,threshold,1,96,2,2.08,0,2,0,94,
+CIFAR-10,A06,U,S2,SparseFool,white-box,l0_pixel,threshold,3,96,9,9.38,0,9,0,87,
+CIFAR-10,A06,U,S3,SparseFool,white-box,l0_pixel,threshold,5,96,20,20.83,0,20,0,76,
+CIFAR-10,A06,U,S4,SparseFool,white-box,l0_pixel,threshold,10,96,40,41.67,0,40,0,56,
+CIFAR-10,A06,U,S5,SparseFool,white-box,l0_pixel,threshold,20,96,68,70.83,0,68,0,28,
+CIFAR-10,A07,R,S1,Square Attack,score black-box,linf,fixed,1,96,15,15.62,79,2,15,0,
+CIFAR-10,A07,R,S2,Square Attack,score black-box,linf,fixed,2,96,31,32.29,59,6,31,0,
+CIFAR-10,A07,R,S3,Square Attack,score black-box,linf,fixed,4,96,55,57.29,34,7,55,0,
+CIFAR-10,A07,R,S4,Square Attack,score black-box,linf,fixed,8,96,75,78.12,13,8,75,0,
+CIFAR-10,A07,R,S5,Square Attack,score black-box,linf,fixed,16,96,91,94.79,3,2,91,0,
+CIFAR-10,A07,T,S1,Square Attack,score black-box,linf,fixed,1,96,1,1.04,79,3,14,0,2
+CIFAR-10,A07,T,S2,Square Attack,score black-box,linf,fixed,2,96,6,6.25,63,9,24,0,7
+CIFAR-10,A07,T,S3,Square Attack,score black-box,linf,fixed,4,96,18,18.75,37,23,36,0,20
+CIFAR-10,A07,T,S4,Square Attack,score black-box,linf,fixed,8,96,30,31.25,13,35,48,0,31
+CIFAR-10,A07,T,S5,Square Attack,score black-box,linf,fixed,16,96,52,54.17,2,54,40,0,54
+CIFAR-10,A07,U,S1,Square Attack,score black-box,linf,fixed,1,96,17,17.71,76,17,3,0,
+CIFAR-10,A07,U,S2,Square Attack,score black-box,linf,fixed,2,96,39,40.62,55,39,2,0,
+CIFAR-10,A07,U,S3,Square Attack,score black-box,linf,fixed,4,96,66,68.75,27,66,3,0,
+CIFAR-10,A07,U,S4,Square Attack,score black-box,linf,fixed,8,96,87,90.62,9,87,0,0,
+CIFAR-10,A07,U,S5,Square Attack,score black-box,linf,fixed,16,96,94,97.92,2,94,0,0,
+CIFAR-10,A08,R,S1,HopSkipJump,label black-box,l2,threshold,0.25,96,5,5.21,0,0,5,91,
+CIFAR-10,A08,R,S2,HopSkipJump,label black-box,l2,threshold,0.5,96,6,6.25,0,0,6,90,
+CIFAR-10,A08,R,S3,HopSkipJump,label black-box,l2,threshold,1.0,96,10,10.42,0,0,10,86,
+CIFAR-10,A08,R,S4,HopSkipJump,label black-box,l2,threshold,1.5,96,16,16.67,0,0,16,80,
+CIFAR-10,A08,R,S5,HopSkipJump,label black-box,l2,threshold,2.0,96,21,21.88,0,0,21,75,
+CIFAR-10,A08,T,S1,HopSkipJump,label black-box,l2,threshold,0.25,96,0,0.0,0,0,0,96,0
+CIFAR-10,A08,T,S2,HopSkipJump,label black-box,l2,threshold,0.5,96,5,5.21,0,5,0,91,5
+CIFAR-10,A08,T,S3,HopSkipJump,label black-box,l2,threshold,1.0,96,13,13.54,0,13,0,83,13
+CIFAR-10,A08,T,S4,HopSkipJump,label black-box,l2,threshold,1.5,96,19,19.79,0,19,0,77,19
+CIFAR-10,A08,T,S5,HopSkipJump,label black-box,l2,threshold,2.0,96,24,25.0,0,24,0,72,24
+CIFAR-10,A08,U,S1,HopSkipJump,label black-box,l2,threshold,0.25,96,7,7.29,0,7,0,89,
+CIFAR-10,A08,U,S2,HopSkipJump,label black-box,l2,threshold,0.5,96,21,21.88,0,21,0,75,
+CIFAR-10,A08,U,S3,HopSkipJump,label black-box,l2,threshold,1.0,96,47,48.96,0,47,0,49,
+CIFAR-10,A08,U,S4,HopSkipJump,label black-box,l2,threshold,1.5,96,65,67.71,0,65,0,31,
+CIFAR-10,A08,U,S5,HopSkipJump,label black-box,l2,threshold,2.0,96,79,82.29,0,79,0,17,
+CIFAR-100,A01,R,S1,FGSM,white-box,linf,fixed,1,623,29,4.65,304,290,29,0,
+CIFAR-100,A01,R,S2,FGSM,white-box,linf,fixed,2,623,31,4.98,158,434,31,0,
+CIFAR-100,A01,R,S3,FGSM,white-box,linf,fixed,4,623,28,4.49,72,523,28,0,
+CIFAR-100,A01,R,S4,FGSM,white-box,linf,fixed,8,623,43,6.9,41,539,43,0,
+CIFAR-100,A01,R,S5,FGSM,white-box,linf,fixed,16,623,65,10.43,23,535,65,0,
+CIFAR-100,A01,T,S1,FGSM,white-box,linf,fixed,1,623,9,1.44,479,106,38,0,9
+CIFAR-100,A01,T,S2,FGSM,white-box,linf,fixed,2,623,35,5.62,341,230,52,0,39
+CIFAR-100,A01,T,S3,FGSM,white-box,linf,fixed,4,623,61,9.79,187,370,66,0,65
+CIFAR-100,A01,T,S4,FGSM,white-box,linf,fixed,8,623,70,11.24,86,475,62,0,72
+CIFAR-100,A01,T,S5,FGSM,white-box,linf,fixed,16,623,30,4.82,43,510,70,0,30
+CIFAR-100,A01,U,S1,FGSM,white-box,linf,fixed,1,623,290,46.55,304,290,29,0,
+CIFAR-100,A01,U,S2,FGSM,white-box,linf,fixed,2,623,434,69.66,158,434,31,0,
+CIFAR-100,A01,U,S3,FGSM,white-box,linf,fixed,4,623,523,83.95,72,523,28,0,
+CIFAR-100,A01,U,S4,FGSM,white-box,linf,fixed,8,623,539,86.52,41,539,43,0,
+CIFAR-100,A01,U,S5,FGSM,white-box,linf,fixed,16,623,535,85.87,23,535,65,0,
+CIFAR-100,A02,R,S1,PGD,white-box,linf,fixed,1,623,104,16.69,389,130,104,0,
+CIFAR-100,A02,R,S2,PGD,white-box,linf,fixed,2,623,162,26.0,272,189,162,0,
+CIFAR-100,A02,R,S3,PGD,white-box,linf,fixed,4,623,193,30.98,170,260,193,0,
+CIFAR-100,A02,R,S4,PGD,white-box,linf,fixed,8,623,172,27.61,109,342,172,0,
+CIFAR-100,A02,R,S5,PGD,white-box,linf,fixed,16,623,128,20.55,79,416,128,0,
+CIFAR-100,A02,T,S1,PGD,white-box,linf,fixed,1,623,17,2.73,527,65,31,0,17
+CIFAR-100,A02,T,S2,PGD,white-box,linf,fixed,2,623,104,16.69,403,159,61,0,105
+CIFAR-100,A02,T,S3,PGD,white-box,linf,fixed,4,623,314,50.4,185,367,71,0,328
+CIFAR-100,A02,T,S4,PGD,white-box,linf,fixed,8,623,509,81.7,51,539,33,0,518
+CIFAR-100,A02,T,S5,PGD,white-box,linf,fixed,16,623,582,93.42,12,597,14,0,584
+CIFAR-100,A02,U,S1,PGD,white-box,linf,fixed,1,623,347,55.7,248,347,28,0,
+CIFAR-100,A02,U,S2,PGD,white-box,linf,fixed,2,623,527,84.59,76,527,20,0,
+CIFAR-100,A02,U,S3,PGD,white-box,linf,fixed,4,623,604,96.95,12,604,7,0,
+CIFAR-100,A02,U,S4,PGD,white-box,linf,fixed,8,623,619,99.36,0,619,4,0,
+CIFAR-100,A02,U,S5,PGD,white-box,linf,fixed,16,623,623,100.0,0,623,0,0,
+CIFAR-100,IFGSM,R,S1,I-FGSM,white-box,linf,fixed,1,623,101,16.21,361,161,101,0,
+CIFAR-100,IFGSM,R,S2,I-FGSM,white-box,linf,fixed,2,623,173,27.77,244,206,173,0,
+CIFAR-100,IFGSM,R,S3,I-FGSM,white-box,linf,fixed,4,623,207,33.23,158,258,207,0,
+CIFAR-100,IFGSM,R,S4,I-FGSM,white-box,linf,fixed,8,623,223,35.79,133,267,223,0,
+CIFAR-100,IFGSM,R,S5,I-FGSM,white-box,linf,fixed,16,623,162,26.0,77,384,162,0,
+CIFAR-100,IFGSM,T,S1,I-FGSM,white-box,linf,fixed,1,623,15,2.41,510,81,32,0,15
+CIFAR-100,IFGSM,T,S2,I-FGSM,white-box,linf,fixed,2,623,82,13.16,380,174,69,0,88
+CIFAR-100,IFGSM,T,S3,I-FGSM,white-box,linf,fixed,4,623,277,44.46,179,352,92,0,283
+CIFAR-100,IFGSM,T,S4,I-FGSM,white-box,linf,fixed,8,623,483,77.53,57,511,55,0,493
+CIFAR-100,IFGSM,T,S5,I-FGSM,white-box,linf,fixed,16,623,580,93.1,15,595,13,0,584
+CIFAR-100,IFGSM,U,S1,I-FGSM,white-box,linf,fixed,1,623,329,52.81,264,329,30,0,
+CIFAR-100,IFGSM,U,S2,I-FGSM,white-box,linf,fixed,2,623,498,79.94,98,498,27,0,
+CIFAR-100,IFGSM,U,S3,I-FGSM,white-box,linf,fixed,4,623,598,95.99,17,598,8,0,
+CIFAR-100,IFGSM,U,S4,I-FGSM,white-box,linf,fixed,8,623,615,98.72,3,615,5,0,
+CIFAR-100,IFGSM,U,S5,I-FGSM,white-box,linf,fixed,16,623,622,99.84,0,622,1,0,
+CIFAR-100,A03,R,S1,MI-FGSM,white-box,linf,fixed,1,623,102,16.37,298,223,102,0,
+CIFAR-100,A03,R,S2,MI-FGSM,white-box,linf,fixed,2,623,173,27.77,154,296,173,0,
+CIFAR-100,A03,R,S3,MI-FGSM,white-box,linf,fixed,4,623,271,43.5,73,279,271,0,
+CIFAR-100,A03,R,S4,MI-FGSM,white-box,linf,fixed,8,623,369,59.23,59,195,369,0,
+CIFAR-100,A03,R,S5,MI-FGSM,white-box,linf,fixed,16,623,397,63.72,25,201,397,0,
+CIFAR-100,A03,T,S1,MI-FGSM,white-box,linf,fixed,1,623,13,2.09,483,100,40,0,13
+CIFAR-100,A03,T,S2,MI-FGSM,white-box,linf,fixed,2,623,70,11.24,324,219,80,0,77
+CIFAR-100,A03,T,S3,MI-FGSM,white-box,linf,fixed,4,623,231,37.08,130,391,102,0,243
+CIFAR-100,A03,T,S4,MI-FGSM,white-box,linf,fixed,8,623,440,70.63,45,523,55,0,456
+CIFAR-100,A03,T,S5,MI-FGSM,white-box,linf,fixed,16,623,575,92.3,10,583,30,0,584
+CIFAR-100,A03,U,S1,MI-FGSM,white-box,linf,fixed,1,623,319,51.2,272,319,32,0,
+CIFAR-100,A03,U,S2,MI-FGSM,white-box,linf,fixed,2,623,484,77.69,110,484,29,0,
+CIFAR-100,A03,U,S3,MI-FGSM,white-box,linf,fixed,4,623,580,93.1,20,580,23,0,
+CIFAR-100,A03,U,S4,MI-FGSM,white-box,linf,fixed,8,623,603,96.79,5,603,15,0,
+CIFAR-100,A03,U,S5,MI-FGSM,white-box,linf,fixed,16,623,615,98.72,0,615,8,0,
+CIFAR-100,A04,R,S1,DeepFool,white-box,l2,threshold,0.25,623,258,41.41,26,44,258,295,
+CIFAR-100,A04,R,S2,DeepFool,white-box,l2,threshold,0.5,623,366,58.75,46,109,366,102,
+CIFAR-100,A04,R,S3,DeepFool,white-box,l2,threshold,1.0,623,413,66.29,59,135,413,16,
+CIFAR-100,A04,R,S4,DeepFool,white-box,l2,threshold,1.5,623,418,67.09,61,143,418,1,
+CIFAR-100,A04,R,S5,DeepFool,white-box,l2,threshold,2.0,623,419,67.26,61,143,419,0,
+CIFAR-100,A04,T,S1,DeepFool,white-box,l2,threshold,0.25,623,45,7.22,0,45,0,578,45
+CIFAR-100,A04,T,S2,DeepFool,white-box,l2,threshold,0.5,623,210,33.71,0,210,1,412,211
+CIFAR-100,A04,T,S3,DeepFool,white-box,l2,threshold,1.0,623,466,74.8,0,466,8,149,470
+CIFAR-100,A04,T,S4,DeepFool,white-box,l2,threshold,1.5,623,569,91.33,0,569,17,37,577
+CIFAR-100,A04,T,S5,DeepFool,white-box,l2,threshold,2.0,623,592,95.02,0,592,24,7,602
+CIFAR-100,A04,U,S1,DeepFool,white-box,l2,threshold,0.25,623,469,75.28,0,469,20,134,
+CIFAR-100,A04,U,S2,DeepFool,white-box,l2,threshold,0.5,623,578,92.78,0,578,20,25,
+CIFAR-100,A04,U,S3,DeepFool,white-box,l2,threshold,1.0,623,599,96.15,0,599,21,3,
+CIFAR-100,A04,U,S4,DeepFool,white-box,l2,threshold,1.5,623,602,96.63,0,602,21,0,
+CIFAR-100,A04,U,S5,DeepFool,white-box,l2,threshold,2.0,623,602,96.63,0,602,21,0,
+CIFAR-100,A05,R,S1,C&W-L2,white-box,l2,threshold,0.25,623,368,59.07,0,0,368,255,
+CIFAR-100,A05,R,S2,C&W-L2,white-box,l2,threshold,0.5,623,550,88.28,0,0,550,73,
+CIFAR-100,A05,R,S3,C&W-L2,white-box,l2,threshold,1.0,623,600,96.31,0,0,600,23,
+CIFAR-100,A05,R,S4,C&W-L2,white-box,l2,threshold,1.5,623,607,97.43,0,0,607,16,
+CIFAR-100,A05,R,S5,C&W-L2,white-box,l2,threshold,2.0,623,608,97.59,0,0,608,15,
+CIFAR-100,A05,T,S1,C&W-L2,white-box,l2,threshold,0.25,623,83,13.32,0,83,0,540,83
+CIFAR-100,A05,T,S2,C&W-L2,white-box,l2,threshold,0.5,623,357,57.3,0,357,0,266,357
+CIFAR-100,A05,T,S3,C&W-L2,white-box,l2,threshold,1.0,623,573,91.97,0,573,0,50,573
+CIFAR-100,A05,T,S4,C&W-L2,white-box,l2,threshold,1.5,623,606,97.27,0,606,0,17,606
+CIFAR-100,A05,T,S5,C&W-L2,white-box,l2,threshold,2.0,623,614,98.56,0,614,0,9,614
+CIFAR-100,A05,U,S1,C&W-L2,white-box,l2,threshold,0.25,623,521,83.63,0,521,0,102,
+CIFAR-100,A05,U,S2,C&W-L2,white-box,l2,threshold,0.5,623,612,98.23,0,612,0,11,
+CIFAR-100,A05,U,S3,C&W-L2,white-box,l2,threshold,1.0,623,622,99.84,0,622,0,1,
+CIFAR-100,A05,U,S4,C&W-L2,white-box,l2,threshold,1.5,623,623,100.0,0,623,0,0,
+CIFAR-100,A05,U,S5,C&W-L2,white-box,l2,threshold,2.0,623,623,100.0,0,623,0,0,
+CIFAR-100,A06,R,S1,SparseFool,white-box,l0_pixel,threshold,1,623,9,1.44,0,0,9,614,
+CIFAR-100,A06,R,S2,SparseFool,white-box,l0_pixel,threshold,3,623,31,4.98,0,0,31,592,
+CIFAR-100,A06,R,S3,SparseFool,white-box,l0_pixel,threshold,5,623,57,9.15,0,0,57,566,
+CIFAR-100,A06,R,S4,SparseFool,white-box,l0_pixel,threshold,10,623,120,19.26,0,0,120,503,
+CIFAR-100,A06,R,S5,SparseFool,white-box,l0_pixel,threshold,20,623,201,32.26,0,0,201,422,
+CIFAR-100,A06,T,S1,SparseFool,white-box,l0_pixel,threshold,1,623,0,0.0,0,0,0,623,0
+CIFAR-100,A06,T,S2,SparseFool,white-box,l0_pixel,threshold,3,623,4,0.64,0,4,0,619,4
+CIFAR-100,A06,T,S3,SparseFool,white-box,l0_pixel,threshold,5,623,7,1.12,0,7,0,616,7
+CIFAR-100,A06,T,S4,SparseFool,white-box,l0_pixel,threshold,10,623,22,3.53,0,22,0,601,22
+CIFAR-100,A06,T,S5,SparseFool,white-box,l0_pixel,threshold,20,623,68,10.91,0,68,0,555,68
+CIFAR-100,A06,U,S1,SparseFool,white-box,l0_pixel,threshold,1,623,37,5.94,0,37,0,586,
+CIFAR-100,A06,U,S2,SparseFool,white-box,l0_pixel,threshold,3,623,138,22.15,0,138,0,485,
+CIFAR-100,A06,U,S3,SparseFool,white-box,l0_pixel,threshold,5,623,246,39.49,0,246,0,377,
+CIFAR-100,A06,U,S4,SparseFool,white-box,l0_pixel,threshold,10,623,384,61.64,0,384,0,239,
+CIFAR-100,A06,U,S5,SparseFool,white-box,l0_pixel,threshold,20,623,501,80.42,0,501,0,122,
+CIFAR-100,A07,R,S1,Square Attack,score black-box,linf,fixed,1,623,82,13.16,483,58,82,0,
+CIFAR-100,A07,R,S2,Square Attack,score black-box,linf,fixed,2,623,169,27.13,349,105,169,0,
+CIFAR-100,A07,R,S3,Square Attack,score black-box,linf,fixed,4,623,308,49.44,179,136,308,0,
+CIFAR-100,A07,R,S4,Square Attack,score black-box,linf,fixed,8,623,472,75.76,64,87,472,0,
+CIFAR-100,A07,R,S5,Square Attack,score black-box,linf,fixed,16,623,581,93.26,18,24,581,0,
+CIFAR-100,A07,T,S1,Square Attack,score black-box,linf,fixed,1,623,1,0.16,483,58,82,0,3
+CIFAR-100,A07,T,S2,Square Attack,score black-box,linf,fixed,2,623,11,1.77,337,121,165,0,12
+CIFAR-100,A07,T,S3,Square Attack,score black-box,linf,fixed,4,623,31,4.98,190,150,283,0,33
+CIFAR-100,A07,T,S4,Square Attack,score black-box,linf,fixed,8,623,74,11.88,63,154,406,0,78
+CIFAR-100,A07,T,S5,Square Attack,score black-box,linf,fixed,16,623,160,25.68,15,186,422,0,165
+CIFAR-100,A07,U,S1,Square Attack,score black-box,linf,fixed,1,623,224,35.96,395,224,4,0,
+CIFAR-100,A07,U,S2,Square Attack,score black-box,linf,fixed,2,623,405,65.01,218,405,0,0,
+CIFAR-100,A07,U,S3,Square Attack,score black-box,linf,fixed,4,623,565,90.69,58,565,0,0,
+CIFAR-100,A07,U,S4,Square Attack,score black-box,linf,fixed,8,623,620,99.52,3,620,0,0,
+CIFAR-100,A07,U,S5,Square Attack,score black-box,linf,fixed,16,623,623,100.0,0,623,0,0,
+CIFAR-100,A08,R,S1,HopSkipJump,label black-box,l2,threshold,0.25,623,20,3.21,0,0,20,603,
+CIFAR-100,A08,R,S2,HopSkipJump,label black-box,l2,threshold,0.5,623,37,5.94,0,0,37,586,
+CIFAR-100,A08,R,S3,HopSkipJump,label black-box,l2,threshold,1.0,623,64,10.27,0,0,64,559,
+CIFAR-100,A08,R,S4,HopSkipJump,label black-box,l2,threshold,1.5,623,99,15.89,0,0,99,524,
+CIFAR-100,A08,R,S5,HopSkipJump,label black-box,l2,threshold,2.0,623,153,24.56,0,0,153,470,
+CIFAR-100,A08,T,S1,HopSkipJump,label black-box,l2,threshold,0.25,623,1,0.16,0,1,0,622,1
+CIFAR-100,A08,T,S2,HopSkipJump,label black-box,l2,threshold,0.5,623,1,0.16,0,1,0,622,1
+CIFAR-100,A08,T,S3,HopSkipJump,label black-box,l2,threshold,1.0,623,7,1.12,0,7,0,616,7
+CIFAR-100,A08,T,S4,HopSkipJump,label black-box,l2,threshold,1.5,623,10,1.61,0,10,0,613,10
+CIFAR-100,A08,T,S5,HopSkipJump,label black-box,l2,threshold,2.0,623,21,3.37,0,21,0,602,21
+CIFAR-100,A08,U,S1,HopSkipJump,label black-box,l2,threshold,0.25,623,123,19.74,0,123,0,500,
+CIFAR-100,A08,U,S2,HopSkipJump,label black-box,l2,threshold,0.5,623,244,39.17,0,244,0,379,
+CIFAR-100,A08,U,S3,HopSkipJump,label black-box,l2,threshold,1.0,623,420,67.42,0,420,0,203,
+CIFAR-100,A08,U,S4,HopSkipJump,label black-box,l2,threshold,1.5,623,524,84.11,0,524,0,99,
+CIFAR-100,A08,U,S5,HopSkipJump,label black-box,l2,threshold,2.0,623,571,91.65,0,571,0,52,

@@ -1,0 +1,217 @@
+﻿dataset,goal,method,bar,outcome,count,total
+MNIST,U,FGSM,原图,接受且正确,116,116
+MNIST,U,FGSM,原图,接受但错分,0,116
+MNIST,U,FGSM,原图,拒识,0,116
+MNIST,U,FGSM,原图,无有效候选/越界,0,116
+MNIST,U,FGSM,S1,接受且正确,113,116
+MNIST,U,FGSM,S1,接受但错分,0,116
+MNIST,U,FGSM,S1,拒识,3,116
+MNIST,U,FGSM,S1,无有效候选/越界,0,116
+MNIST,U,FGSM,S2,接受且正确,112,116
+MNIST,U,FGSM,S2,接受但错分,0,116
+MNIST,U,FGSM,S2,拒识,4,116
+MNIST,U,FGSM,S2,无有效候选/越界,0,116
+MNIST,U,FGSM,S3,接受且正确,103,116
+MNIST,U,FGSM,S3,接受但错分,0,116
+MNIST,U,FGSM,S3,拒识,13,116
+MNIST,U,FGSM,S3,无有效候选/越界,0,116
+MNIST,U,FGSM,S4,接受且正确,92,116
+MNIST,U,FGSM,S4,接受但错分,0,116
+MNIST,U,FGSM,S4,拒识,24,116
+MNIST,U,FGSM,S4,无有效候选/越界,0,116
+MNIST,U,FGSM,S5,接受且正确,43,116
+MNIST,U,FGSM,S5,接受但错分,6,116
+MNIST,U,FGSM,S5,拒识,67,116
+MNIST,U,FGSM,S5,无有效候选/越界,0,116
+MNIST,U,PGD,原图,接受且正确,116,116
+MNIST,U,PGD,原图,接受但错分,0,116
+MNIST,U,PGD,原图,拒识,0,116
+MNIST,U,PGD,原图,无有效候选/越界,0,116
+MNIST,U,PGD,S1,接受且正确,113,116
+MNIST,U,PGD,S1,接受但错分,0,116
+MNIST,U,PGD,S1,拒识,3,116
+MNIST,U,PGD,S1,无有效候选/越界,0,116
+MNIST,U,PGD,S2,接受且正确,111,116
+MNIST,U,PGD,S2,接受但错分,0,116
+MNIST,U,PGD,S2,拒识,5,116
+MNIST,U,PGD,S2,无有效候选/越界,0,116
+MNIST,U,PGD,S3,接受且正确,101,116
+MNIST,U,PGD,S3,接受但错分,0,116
+MNIST,U,PGD,S3,拒识,15,116
+MNIST,U,PGD,S3,无有效候选/越界,0,116
+MNIST,U,PGD,S4,接受且正确,66,116
+MNIST,U,PGD,S4,接受但错分,0,116
+MNIST,U,PGD,S4,拒识,50,116
+MNIST,U,PGD,S4,无有效候选/越界,0,116
+MNIST,U,PGD,S5,接受且正确,20,116
+MNIST,U,PGD,S5,接受但错分,35,116
+MNIST,U,PGD,S5,拒识,61,116
+MNIST,U,PGD,S5,无有效候选/越界,0,116
+MNIST,U,I-FGSM,原图,接受且正确,116,116
+MNIST,U,I-FGSM,原图,接受但错分,0,116
+MNIST,U,I-FGSM,原图,拒识,0,116
+MNIST,U,I-FGSM,原图,无有效候选/越界,0,116
+MNIST,U,I-FGSM,S1,接受且正确,113,116
+MNIST,U,I-FGSM,S1,接受但错分,0,116
+MNIST,U,I-FGSM,S1,拒识,3,116
+MNIST,U,I-FGSM,S1,无有效候选/越界,0,116
+MNIST,U,I-FGSM,S2,接受且正确,112,116
+MNIST,U,I-FGSM,S2,接受但错分,0,116
+MNIST,U,I-FGSM,S2,拒识,4,116
+MNIST,U,I-FGSM,S2,无有效候选/越界,0,116
+MNIST,U,I-FGSM,S3,接受且正确,101,116
+MNIST,U,I-FGSM,S3,接受但错分,0,116
+MNIST,U,I-FGSM,S3,拒识,15,116
+MNIST,U,I-FGSM,S3,无有效候选/越界,0,116
+MNIST,U,I-FGSM,S4,接受且正确,82,116
+MNIST,U,I-FGSM,S4,接受但错分,0,116
+MNIST,U,I-FGSM,S4,拒识,34,116
+MNIST,U,I-FGSM,S4,无有效候选/越界,0,116
+MNIST,U,I-FGSM,S5,接受且正确,39,116
+MNIST,U,I-FGSM,S5,接受但错分,12,116
+MNIST,U,I-FGSM,S5,拒识,65,116
+MNIST,U,I-FGSM,S5,无有效候选/越界,0,116
+MNIST,U,MI-FGSM,原图,接受且正确,116,116
+MNIST,U,MI-FGSM,原图,接受但错分,0,116
+MNIST,U,MI-FGSM,原图,拒识,0,116
+MNIST,U,MI-FGSM,原图,无有效候选/越界,0,116
+MNIST,U,MI-FGSM,S1,接受且正确,113,116
+MNIST,U,MI-FGSM,S1,接受但错分,0,116
+MNIST,U,MI-FGSM,S1,拒识,3,116
+MNIST,U,MI-FGSM,S1,无有效候选/越界,0,116
+MNIST,U,MI-FGSM,S2,接受且正确,112,116
+MNIST,U,MI-FGSM,S2,接受但错分,0,116
+MNIST,U,MI-FGSM,S2,拒识,4,116
+MNIST,U,MI-FGSM,S2,无有效候选/越界,0,116
+MNIST,U,MI-FGSM,S3,接受且正确,101,116
+MNIST,U,MI-FGSM,S3,接受但错分,0,116
+MNIST,U,MI-FGSM,S3,拒识,15,116
+MNIST,U,MI-FGSM,S3,无有效候选/越界,0,116
+MNIST,U,MI-FGSM,S4,接受且正确,87,116
+MNIST,U,MI-FGSM,S4,接受但错分,0,116
+MNIST,U,MI-FGSM,S4,拒识,29,116
+MNIST,U,MI-FGSM,S4,无有效候选/越界,0,116
+MNIST,U,MI-FGSM,S5,接受且正确,46,116
+MNIST,U,MI-FGSM,S5,接受但错分,12,116
+MNIST,U,MI-FGSM,S5,拒识,58,116
+MNIST,U,MI-FGSM,S5,无有效候选/越界,0,116
+MNIST,U,DeepFool,原图,接受且正确,116,116
+MNIST,U,DeepFool,原图,接受但错分,0,116
+MNIST,U,DeepFool,原图,拒识,0,116
+MNIST,U,DeepFool,原图,无有效候选/越界,0,116
+MNIST,U,DeepFool,S1,接受且正确,0,116
+MNIST,U,DeepFool,S1,接受但错分,0,116
+MNIST,U,DeepFool,S1,拒识,0,116
+MNIST,U,DeepFool,S1,无有效候选/越界,116,116
+MNIST,U,DeepFool,S2,接受且正确,0,116
+MNIST,U,DeepFool,S2,接受但错分,0,116
+MNIST,U,DeepFool,S2,拒识,2,116
+MNIST,U,DeepFool,S2,无有效候选/越界,114,116
+MNIST,U,DeepFool,S3,接受且正确,0,116
+MNIST,U,DeepFool,S3,接受但错分,0,116
+MNIST,U,DeepFool,S3,拒识,24,116
+MNIST,U,DeepFool,S3,无有效候选/越界,92,116
+MNIST,U,DeepFool,S4,接受且正确,0,116
+MNIST,U,DeepFool,S4,接受但错分,0,116
+MNIST,U,DeepFool,S4,拒识,36,116
+MNIST,U,DeepFool,S4,无有效候选/越界,80,116
+MNIST,U,DeepFool,S5,接受且正确,0,116
+MNIST,U,DeepFool,S5,接受但错分,0,116
+MNIST,U,DeepFool,S5,拒识,41,116
+MNIST,U,DeepFool,S5,无有效候选/越界,75,116
+MNIST,U,C&W-L2,原图,接受且正确,116,116
+MNIST,U,C&W-L2,原图,接受但错分,0,116
+MNIST,U,C&W-L2,原图,拒识,0,116
+MNIST,U,C&W-L2,原图,无有效候选/越界,0,116
+MNIST,U,C&W-L2,S1,接受且正确,0,116
+MNIST,U,C&W-L2,S1,接受但错分,0,116
+MNIST,U,C&W-L2,S1,拒识,0,116
+MNIST,U,C&W-L2,S1,无有效候选/越界,116,116
+MNIST,U,C&W-L2,S2,接受且正确,0,116
+MNIST,U,C&W-L2,S2,接受但错分,0,116
+MNIST,U,C&W-L2,S2,拒识,0,116
+MNIST,U,C&W-L2,S2,无有效候选/越界,116,116
+MNIST,U,C&W-L2,S3,接受且正确,0,116
+MNIST,U,C&W-L2,S3,接受但错分,0,116
+MNIST,U,C&W-L2,S3,拒识,0,116
+MNIST,U,C&W-L2,S3,无有效候选/越界,116,116
+MNIST,U,C&W-L2,S4,接受且正确,0,116
+MNIST,U,C&W-L2,S4,接受但错分,2,116
+MNIST,U,C&W-L2,S4,拒识,0,116
+MNIST,U,C&W-L2,S4,无有效候选/越界,114,116
+MNIST,U,C&W-L2,S5,接受且正确,0,116
+MNIST,U,C&W-L2,S5,接受但错分,4,116
+MNIST,U,C&W-L2,S5,拒识,0,116
+MNIST,U,C&W-L2,S5,无有效候选/越界,112,116
+MNIST,U,SparseFool,原图,接受且正确,116,116
+MNIST,U,SparseFool,原图,接受但错分,0,116
+MNIST,U,SparseFool,原图,拒识,0,116
+MNIST,U,SparseFool,原图,无有效候选/越界,0,116
+MNIST,U,SparseFool,S1,接受且正确,0,116
+MNIST,U,SparseFool,S1,接受但错分,0,116
+MNIST,U,SparseFool,S1,拒识,0,116
+MNIST,U,SparseFool,S1,无有效候选/越界,116,116
+MNIST,U,SparseFool,S2,接受且正确,0,116
+MNIST,U,SparseFool,S2,接受但错分,0,116
+MNIST,U,SparseFool,S2,拒识,0,116
+MNIST,U,SparseFool,S2,无有效候选/越界,116,116
+MNIST,U,SparseFool,S3,接受且正确,0,116
+MNIST,U,SparseFool,S3,接受但错分,0,116
+MNIST,U,SparseFool,S3,拒识,0,116
+MNIST,U,SparseFool,S3,无有效候选/越界,116,116
+MNIST,U,SparseFool,S4,接受且正确,0,116
+MNIST,U,SparseFool,S4,接受但错分,2,116
+MNIST,U,SparseFool,S4,拒识,0,116
+MNIST,U,SparseFool,S4,无有效候选/越界,114,116
+MNIST,U,SparseFool,S5,接受且正确,0,116
+MNIST,U,SparseFool,S5,接受但错分,29,116
+MNIST,U,SparseFool,S5,拒识,0,116
+MNIST,U,SparseFool,S5,无有效候选/越界,87,116
+MNIST,U,Square Attack,原图,接受且正确,116,116
+MNIST,U,Square Attack,原图,接受但错分,0,116
+MNIST,U,Square Attack,原图,拒识,0,116
+MNIST,U,Square Attack,原图,无有效候选/越界,0,116
+MNIST,U,Square Attack,S1,接受且正确,113,116
+MNIST,U,Square Attack,S1,接受但错分,0,116
+MNIST,U,Square Attack,S1,拒识,3,116
+MNIST,U,Square Attack,S1,无有效候选/越界,0,116
+MNIST,U,Square Attack,S2,接受且正确,112,116
+MNIST,U,Square Attack,S2,接受但错分,0,116
+MNIST,U,Square Attack,S2,拒识,4,116
+MNIST,U,Square Attack,S2,无有效候选/越界,0,116
+MNIST,U,Square Attack,S3,接受且正确,103,116
+MNIST,U,Square Attack,S3,接受但错分,0,116
+MNIST,U,Square Attack,S3,拒识,13,116
+MNIST,U,Square Attack,S3,无有效候选/越界,0,116
+MNIST,U,Square Attack,S4,接受且正确,57,116
+MNIST,U,Square Attack,S4,接受但错分,5,116
+MNIST,U,Square Attack,S4,拒识,54,116
+MNIST,U,Square Attack,S4,无有效候选/越界,0,116
+MNIST,U,Square Attack,S5,接受且正确,11,116
+MNIST,U,Square Attack,S5,接受但错分,75,116
+MNIST,U,Square Attack,S5,拒识,30,116
+MNIST,U,Square Attack,S5,无有效候选/越界,0,116
+MNIST,U,HopSkipJump,原图,接受且正确,116,116
+MNIST,U,HopSkipJump,原图,接受但错分,0,116
+MNIST,U,HopSkipJump,原图,拒识,0,116
+MNIST,U,HopSkipJump,原图,无有效候选/越界,0,116
+MNIST,U,HopSkipJump,S1,接受且正确,0,116
+MNIST,U,HopSkipJump,S1,接受但错分,0,116
+MNIST,U,HopSkipJump,S1,拒识,0,116
+MNIST,U,HopSkipJump,S1,无有效候选/越界,116,116
+MNIST,U,HopSkipJump,S2,接受且正确,0,116
+MNIST,U,HopSkipJump,S2,接受但错分,0,116
+MNIST,U,HopSkipJump,S2,拒识,0,116
+MNIST,U,HopSkipJump,S2,无有效候选/越界,116,116
+MNIST,U,HopSkipJump,S3,接受且正确,0,116
+MNIST,U,HopSkipJump,S3,接受但错分,6,116
+MNIST,U,HopSkipJump,S3,拒识,0,116
+MNIST,U,HopSkipJump,S3,无有效候选/越界,110,116
+MNIST,U,HopSkipJump,S4,接受且正确,0,116
+MNIST,U,HopSkipJump,S4,接受但错分,20,116
+MNIST,U,HopSkipJump,S4,拒识,0,116
+MNIST,U,HopSkipJump,S4,无有效候选/越界,96,116
+MNIST,U,HopSkipJump,S5,接受且正确,0,116
+MNIST,U,HopSkipJump,S5,接受但错分,38,116
+MNIST,U,HopSkipJump,S5,拒识,0,116
+MNIST,U,HopSkipJump,S5,无有效候选/越界,78,116

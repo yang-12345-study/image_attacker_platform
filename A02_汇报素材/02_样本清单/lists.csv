@@ -1,0 +1,10 @@
+﻿dataset,list,description,images,per_class,id_sha256,rule
+MNIST,debug10,联调（每类第 1 张）,10,1,ffd9fb8db7c099d3afbe951eb0c18b216dbc9190ce5c021e755bfaffad90bc99,"per class PCG64(42) permutation of test indices, class-major"
+MNIST,accept40,验收（每类第 5–8 张，已发布清单）,40,4,4b5af4b52dc43229405a1af564dad7b60104a049c7eb0a7463bac55760900c1a,"per class PCG64(42) permutation of test indices, class-major"
+MNIST,main100,主报告（每类第 1–10 张）,100,10,6e930bcd116234dacb1534a6965e25dd532d34fd8b095633cf9657d06e01bb74,"per class PCG64(42) permutation of test indices, class-major"
+CIFAR-10,debug10,联调（每类第 1 张）,10,1,375278aecad283867353b54eae02d26449039f82011a4f5b92a5c60960f95026,"per class PCG64(42) permutation of test indices, class-major"
+CIFAR-10,accept40,验收（每类第 5–8 张，已发布清单）,40,4,2fba7a767ad4619b180e0bb0ac6f808e46ac0e6aad9bbdfebbcb28c561f1d4d0,"per class PCG64(42) permutation of test indices, class-major"
+CIFAR-10,main100,主报告（每类第 1–10 张）,100,10,509ea3edf755436da68c99bae6aeb5c08e965731ca2cdc4ad90aee5da4c2516e,"per class PCG64(42) permutation of test indices, class-major"
+CIFAR-100,debug10,联调（每类第 1 张）,100,1,4146da1657afce18f4fd1cac1210385241578832946f970f52006de311e172a0,"per class PCG64(42) permutation of test indices, class-major"
+CIFAR-100,accept40,验收（每类第 5–8 张，已发布清单）,400,4,7fe86284bced63ca0f0a3c9123cc5681c551fb8da7c73d9deee79387d7ed4f0e,"per class PCG64(42) permutation of test indices, class-major"
+CIFAR-100,main100,主报告（每类第 1–10 张）,1000,10,f841322793801666f0cfd858f9b1a88036694771ff3caade188614a2f10333ae,"per class PCG64(42) permutation of test indices, class-major"

@@ -1,0 +1,4 @@
+﻿figure,path,data,caption,source,simulated
+P0-04_architecture,01_环境与模型\P0-04_architecture.png,,系统架构图,materials/m02_diagrams.py,否
+P0-04_sequence,01_环境与模型\P0-04_sequence.png,,任务时序图,materials/m02_diagrams.py,否
+P0-04_data_relations,01_环境与模型\P0-04_data_relations.png,,数据表关系图,materials/m02_diagrams.py,否

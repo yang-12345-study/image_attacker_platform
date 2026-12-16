@@ -1,0 +1,244 @@
+﻿dataset,goal,method,level,reason,count,M
+CIFAR-10,U,FGSM,S5,达成,161,237
+CIFAR-10,U,FGSM,S5,仍被正确接受,51,237
+CIFAR-10,U,FGSM,S5,误入其他类,0,237
+CIFAR-10,U,FGSM,S5,误分但未拒识,0,237
+CIFAR-10,U,FGSM,S5,被拒识,25,237
+CIFAR-10,U,FGSM,S5,最高类为目标但被拒识,0,237
+CIFAR-10,U,FGSM,S5,越界,0,237
+CIFAR-10,U,FGSM,S5,超时无候选,0,237
+CIFAR-10,U,FGSM,S5,无有效候选,0,237
+CIFAR-10,U,PGD,S5,达成,224,237
+CIFAR-10,U,PGD,S5,仍被正确接受,1,237
+CIFAR-10,U,PGD,S5,误入其他类,0,237
+CIFAR-10,U,PGD,S5,误分但未拒识,0,237
+CIFAR-10,U,PGD,S5,被拒识,12,237
+CIFAR-10,U,PGD,S5,最高类为目标但被拒识,0,237
+CIFAR-10,U,PGD,S5,越界,0,237
+CIFAR-10,U,PGD,S5,超时无候选,0,237
+CIFAR-10,U,PGD,S5,无有效候选,0,237
+CIFAR-10,U,I-FGSM,S5,达成,224,237
+CIFAR-10,U,I-FGSM,S5,仍被正确接受,8,237
+CIFAR-10,U,I-FGSM,S5,误入其他类,0,237
+CIFAR-10,U,I-FGSM,S5,误分但未拒识,0,237
+CIFAR-10,U,I-FGSM,S5,被拒识,5,237
+CIFAR-10,U,I-FGSM,S5,最高类为目标但被拒识,0,237
+CIFAR-10,U,I-FGSM,S5,越界,0,237
+CIFAR-10,U,I-FGSM,S5,超时无候选,0,237
+CIFAR-10,U,I-FGSM,S5,无有效候选,0,237
+CIFAR-10,U,MI-FGSM,S5,达成,228,237
+CIFAR-10,U,MI-FGSM,S5,仍被正确接受,4,237
+CIFAR-10,U,MI-FGSM,S5,误入其他类,0,237
+CIFAR-10,U,MI-FGSM,S5,误分但未拒识,0,237
+CIFAR-10,U,MI-FGSM,S5,被拒识,5,237
+CIFAR-10,U,MI-FGSM,S5,最高类为目标但被拒识,0,237
+CIFAR-10,U,MI-FGSM,S5,越界,0,237
+CIFAR-10,U,MI-FGSM,S5,超时无候选,0,237
+CIFAR-10,U,MI-FGSM,S5,无有效候选,0,237
+CIFAR-10,U,DeepFool,S5,达成,165,237
+CIFAR-10,U,DeepFool,S5,仍被正确接受,0,237
+CIFAR-10,U,DeepFool,S5,误入其他类,0,237
+CIFAR-10,U,DeepFool,S5,误分但未拒识,0,237
+CIFAR-10,U,DeepFool,S5,被拒识,60,237
+CIFAR-10,U,DeepFool,S5,最高类为目标但被拒识,0,237
+CIFAR-10,U,DeepFool,S5,越界,12,237
+CIFAR-10,U,DeepFool,S5,超时无候选,0,237
+CIFAR-10,U,DeepFool,S5,无有效候选,0,237
+CIFAR-10,U,C&W-L2,S5,达成,237,237
+CIFAR-10,U,C&W-L2,S5,仍被正确接受,0,237
+CIFAR-10,U,C&W-L2,S5,误入其他类,0,237
+CIFAR-10,U,C&W-L2,S5,误分但未拒识,0,237
+CIFAR-10,U,C&W-L2,S5,被拒识,0,237
+CIFAR-10,U,C&W-L2,S5,最高类为目标但被拒识,0,237
+CIFAR-10,U,C&W-L2,S5,越界,0,237
+CIFAR-10,U,C&W-L2,S5,超时无候选,0,237
+CIFAR-10,U,C&W-L2,S5,无有效候选,0,237
+CIFAR-10,U,SparseFool,S5,达成,168,237
+CIFAR-10,U,SparseFool,S5,仍被正确接受,0,237
+CIFAR-10,U,SparseFool,S5,误入其他类,0,237
+CIFAR-10,U,SparseFool,S5,误分但未拒识,0,237
+CIFAR-10,U,SparseFool,S5,被拒识,0,237
+CIFAR-10,U,SparseFool,S5,最高类为目标但被拒识,0,237
+CIFAR-10,U,SparseFool,S5,越界,36,237
+CIFAR-10,U,SparseFool,S5,超时无候选,0,237
+CIFAR-10,U,SparseFool,S5,无有效候选,33,237
+CIFAR-10,U,Square Attack,S5,达成,231,237
+CIFAR-10,U,Square Attack,S5,仍被正确接受,5,237
+CIFAR-10,U,Square Attack,S5,误入其他类,0,237
+CIFAR-10,U,Square Attack,S5,误分但未拒识,0,237
+CIFAR-10,U,Square Attack,S5,被拒识,1,237
+CIFAR-10,U,Square Attack,S5,最高类为目标但被拒识,0,237
+CIFAR-10,U,Square Attack,S5,越界,0,237
+CIFAR-10,U,Square Attack,S5,超时无候选,0,237
+CIFAR-10,U,Square Attack,S5,无有效候选,0,237
+CIFAR-10,U,HopSkipJump,S5,达成,197,237
+CIFAR-10,U,HopSkipJump,S5,仍被正确接受,0,237
+CIFAR-10,U,HopSkipJump,S5,误入其他类,0,237
+CIFAR-10,U,HopSkipJump,S5,误分但未拒识,0,237
+CIFAR-10,U,HopSkipJump,S5,被拒识,0,237
+CIFAR-10,U,HopSkipJump,S5,最高类为目标但被拒识,0,237
+CIFAR-10,U,HopSkipJump,S5,越界,40,237
+CIFAR-10,U,HopSkipJump,S5,超时无候选,0,237
+CIFAR-10,U,HopSkipJump,S5,无有效候选,0,237
+CIFAR-10,T,FGSM,S5,达成,58,237
+CIFAR-10,T,FGSM,S5,仍被正确接受,72,237
+CIFAR-10,T,FGSM,S5,误入其他类,77,237
+CIFAR-10,T,FGSM,S5,误分但未拒识,0,237
+CIFAR-10,T,FGSM,S5,被拒识,24,237
+CIFAR-10,T,FGSM,S5,最高类为目标但被拒识,6,237
+CIFAR-10,T,FGSM,S5,越界,0,237
+CIFAR-10,T,FGSM,S5,超时无候选,0,237
+CIFAR-10,T,FGSM,S5,无有效候选,0,237
+CIFAR-10,T,PGD,S5,达成,201,237
+CIFAR-10,T,PGD,S5,仍被正确接受,15,237
+CIFAR-10,T,PGD,S5,误入其他类,4,237
+CIFAR-10,T,PGD,S5,误分但未拒识,0,237
+CIFAR-10,T,PGD,S5,被拒识,12,237
+CIFAR-10,T,PGD,S5,最高类为目标但被拒识,5,237
+CIFAR-10,T,PGD,S5,越界,0,237
+CIFAR-10,T,PGD,S5,超时无候选,0,237
+CIFAR-10,T,PGD,S5,无有效候选,0,237
+CIFAR-10,T,I-FGSM,S5,达成,200,237
+CIFAR-10,T,I-FGSM,S5,仍被正确接受,17,237
+CIFAR-10,T,I-FGSM,S5,误入其他类,1,237
+CIFAR-10,T,I-FGSM,S5,误分但未拒识,0,237
+CIFAR-10,T,I-FGSM,S5,被拒识,14,237
+CIFAR-10,T,I-FGSM,S5,最高类为目标但被拒识,5,237
+CIFAR-10,T,I-FGSM,S5,越界,0,237
+CIFAR-10,T,I-FGSM,S5,超时无候选,0,237
+CIFAR-10,T,I-FGSM,S5,无有效候选,0,237
+CIFAR-10,T,MI-FGSM,S5,达成,198,237
+CIFAR-10,T,MI-FGSM,S5,仍被正确接受,15,237
+CIFAR-10,T,MI-FGSM,S5,误入其他类,4,237
+CIFAR-10,T,MI-FGSM,S5,误分但未拒识,0,237
+CIFAR-10,T,MI-FGSM,S5,被拒识,14,237
+CIFAR-10,T,MI-FGSM,S5,最高类为目标但被拒识,6,237
+CIFAR-10,T,MI-FGSM,S5,越界,0,237
+CIFAR-10,T,MI-FGSM,S5,超时无候选,0,237
+CIFAR-10,T,MI-FGSM,S5,无有效候选,0,237
+CIFAR-10,T,DeepFool,S5,达成,175,237
+CIFAR-10,T,DeepFool,S5,仍被正确接受,0,237
+CIFAR-10,T,DeepFool,S5,误入其他类,0,237
+CIFAR-10,T,DeepFool,S5,误分但未拒识,0,237
+CIFAR-10,T,DeepFool,S5,被拒识,3,237
+CIFAR-10,T,DeepFool,S5,最高类为目标但被拒识,1,237
+CIFAR-10,T,DeepFool,S5,越界,58,237
+CIFAR-10,T,DeepFool,S5,超时无候选,0,237
+CIFAR-10,T,DeepFool,S5,无有效候选,0,237
+CIFAR-10,T,C&W-L2,S5,达成,232,237
+CIFAR-10,T,C&W-L2,S5,仍被正确接受,0,237
+CIFAR-10,T,C&W-L2,S5,误入其他类,0,237
+CIFAR-10,T,C&W-L2,S5,误分但未拒识,0,237
+CIFAR-10,T,C&W-L2,S5,被拒识,0,237
+CIFAR-10,T,C&W-L2,S5,最高类为目标但被拒识,0,237
+CIFAR-10,T,C&W-L2,S5,越界,4,237
+CIFAR-10,T,C&W-L2,S5,超时无候选,0,237
+CIFAR-10,T,C&W-L2,S5,无有效候选,1,237
+CIFAR-10,T,SparseFool,S5,达成,63,237
+CIFAR-10,T,SparseFool,S5,仍被正确接受,0,237
+CIFAR-10,T,SparseFool,S5,误入其他类,0,237
+CIFAR-10,T,SparseFool,S5,误分但未拒识,0,237
+CIFAR-10,T,SparseFool,S5,被拒识,0,237
+CIFAR-10,T,SparseFool,S5,最高类为目标但被拒识,0,237
+CIFAR-10,T,SparseFool,S5,越界,50,237
+CIFAR-10,T,SparseFool,S5,超时无候选,0,237
+CIFAR-10,T,SparseFool,S5,无有效候选,124,237
+CIFAR-10,T,Square Attack,S5,达成,122,237
+CIFAR-10,T,Square Attack,S5,仍被正确接受,9,237
+CIFAR-10,T,Square Attack,S5,误入其他类,5,237
+CIFAR-10,T,Square Attack,S5,误分但未拒识,0,237
+CIFAR-10,T,Square Attack,S5,被拒识,98,237
+CIFAR-10,T,Square Attack,S5,最高类为目标但被拒识,3,237
+CIFAR-10,T,Square Attack,S5,越界,0,237
+CIFAR-10,T,Square Attack,S5,超时无候选,0,237
+CIFAR-10,T,Square Attack,S5,无有效候选,0,237
+CIFAR-10,T,HopSkipJump,S5,达成,69,237
+CIFAR-10,T,HopSkipJump,S5,仍被正确接受,0,237
+CIFAR-10,T,HopSkipJump,S5,误入其他类,0,237
+CIFAR-10,T,HopSkipJump,S5,误分但未拒识,0,237
+CIFAR-10,T,HopSkipJump,S5,被拒识,0,237
+CIFAR-10,T,HopSkipJump,S5,最高类为目标但被拒识,0,237
+CIFAR-10,T,HopSkipJump,S5,越界,74,237
+CIFAR-10,T,HopSkipJump,S5,超时无候选,0,237
+CIFAR-10,T,HopSkipJump,S5,无有效候选,94,237
+CIFAR-10,R,FGSM,S5,达成,25,237
+CIFAR-10,R,FGSM,S5,仍被正确接受,51,237
+CIFAR-10,R,FGSM,S5,误入其他类,0,237
+CIFAR-10,R,FGSM,S5,误分但未拒识,161,237
+CIFAR-10,R,FGSM,S5,被拒识,0,237
+CIFAR-10,R,FGSM,S5,最高类为目标但被拒识,0,237
+CIFAR-10,R,FGSM,S5,越界,0,237
+CIFAR-10,R,FGSM,S5,超时无候选,0,237
+CIFAR-10,R,FGSM,S5,无有效候选,0,237
+CIFAR-10,R,PGD,S5,达成,29,237
+CIFAR-10,R,PGD,S5,仍被正确接受,61,237
+CIFAR-10,R,PGD,S5,误入其他类,0,237
+CIFAR-10,R,PGD,S5,误分但未拒识,147,237
+CIFAR-10,R,PGD,S5,被拒识,0,237
+CIFAR-10,R,PGD,S5,最高类为目标但被拒识,0,237
+CIFAR-10,R,PGD,S5,越界,0,237
+CIFAR-10,R,PGD,S5,超时无候选,0,237
+CIFAR-10,R,PGD,S5,无有效候选,0,237
+CIFAR-10,R,I-FGSM,S5,达成,64,237
+CIFAR-10,R,I-FGSM,S5,仍被正确接受,68,237
+CIFAR-10,R,I-FGSM,S5,误入其他类,0,237
+CIFAR-10,R,I-FGSM,S5,误分但未拒识,105,237
+CIFAR-10,R,I-FGSM,S5,被拒识,0,237
+CIFAR-10,R,I-FGSM,S5,最高类为目标但被拒识,0,237
+CIFAR-10,R,I-FGSM,S5,越界,0,237
+CIFAR-10,R,I-FGSM,S5,超时无候选,0,237
+CIFAR-10,R,I-FGSM,S5,无有效候选,0,237
+CIFAR-10,R,MI-FGSM,S5,达成,158,237
+CIFAR-10,R,MI-FGSM,S5,仍被正确接受,25,237
+CIFAR-10,R,MI-FGSM,S5,误入其他类,0,237
+CIFAR-10,R,MI-FGSM,S5,误分但未拒识,54,237
+CIFAR-10,R,MI-FGSM,S5,被拒识,0,237
+CIFAR-10,R,MI-FGSM,S5,最高类为目标但被拒识,0,237
+CIFAR-10,R,MI-FGSM,S5,越界,0,237
+CIFAR-10,R,MI-FGSM,S5,超时无候选,0,237
+CIFAR-10,R,MI-FGSM,S5,无有效候选,0,237
+CIFAR-10,R,DeepFool,S5,达成,142,237
+CIFAR-10,R,DeepFool,S5,仍被正确接受,31,237
+CIFAR-10,R,DeepFool,S5,误入其他类,0,237
+CIFAR-10,R,DeepFool,S5,误分但未拒识,29,237
+CIFAR-10,R,DeepFool,S5,被拒识,0,237
+CIFAR-10,R,DeepFool,S5,最高类为目标但被拒识,0,237
+CIFAR-10,R,DeepFool,S5,越界,35,237
+CIFAR-10,R,DeepFool,S5,超时无候选,0,237
+CIFAR-10,R,DeepFool,S5,无有效候选,0,237
+CIFAR-10,R,C&W-L2,S5,达成,228,237
+CIFAR-10,R,C&W-L2,S5,仍被正确接受,0,237
+CIFAR-10,R,C&W-L2,S5,误入其他类,0,237
+CIFAR-10,R,C&W-L2,S5,误分但未拒识,0,237
+CIFAR-10,R,C&W-L2,S5,被拒识,0,237
+CIFAR-10,R,C&W-L2,S5,最高类为目标但被拒识,0,237
+CIFAR-10,R,C&W-L2,S5,越界,0,237
+CIFAR-10,R,C&W-L2,S5,超时无候选,0,237
+CIFAR-10,R,C&W-L2,S5,无有效候选,9,237
+CIFAR-10,R,SparseFool,S5,达成,73,237
+CIFAR-10,R,SparseFool,S5,仍被正确接受,0,237
+CIFAR-10,R,SparseFool,S5,误入其他类,0,237
+CIFAR-10,R,SparseFool,S5,误分但未拒识,0,237
+CIFAR-10,R,SparseFool,S5,被拒识,0,237
+CIFAR-10,R,SparseFool,S5,最高类为目标但被拒识,0,237
+CIFAR-10,R,SparseFool,S5,越界,17,237
+CIFAR-10,R,SparseFool,S5,超时无候选,0,237
+CIFAR-10,R,SparseFool,S5,无有效候选,147,237
+CIFAR-10,R,Square Attack,S5,达成,221,237
+CIFAR-10,R,Square Attack,S5,仍被正确接受,11,237
+CIFAR-10,R,Square Attack,S5,误入其他类,0,237
+CIFAR-10,R,Square Attack,S5,误分但未拒识,5,237
+CIFAR-10,R,Square Attack,S5,被拒识,0,237
+CIFAR-10,R,Square Attack,S5,最高类为目标但被拒识,0,237
+CIFAR-10,R,Square Attack,S5,越界,0,237
+CIFAR-10,R,Square Attack,S5,超时无候选,0,237
+CIFAR-10,R,Square Attack,S5,无有效候选,0,237
+CIFAR-10,R,HopSkipJump,S5,达成,46,237
+CIFAR-10,R,HopSkipJump,S5,仍被正确接受,0,237
+CIFAR-10,R,HopSkipJump,S5,误入其他类,0,237
+CIFAR-10,R,HopSkipJump,S5,误分但未拒识,0,237
+CIFAR-10,R,HopSkipJump,S5,被拒识,0,237
+CIFAR-10,R,HopSkipJump,S5,最高类为目标但被拒识,0,237
+CIFAR-10,R,HopSkipJump,S5,越界,191,237
+CIFAR-10,R,HopSkipJump,S5,超时无候选,0,237
+CIFAR-10,R,HopSkipJump,S5,无有效候选,0,237

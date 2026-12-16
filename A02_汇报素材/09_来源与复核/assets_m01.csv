@@ -1,0 +1,13 @@
+﻿figure,path,data,caption,source,simulated
+MNIST_mosaic_per_class,02_样本清单\MNIST_mosaic_per_class.png,,,,否
+MNIST_mosaic_main100,02_样本清单\MNIST_mosaic_main100.png,,,,否
+G15_MNIST_clean_threshold,05_汇总与分析\G15_阈值敏感性\G15_MNIST_clean_threshold.png,G15_MNIST_clean_threshold.csv,MNIST 三个模型在完整测试集上的阈值曲线,clean_scores_*.npz,否
+CIFAR-10_mosaic_per_class,02_样本清单\CIFAR-10_mosaic_per_class.png,,,,否
+CIFAR-10_mosaic_main100,02_样本清单\CIFAR-10_mosaic_main100.png,,,,否
+G15_CIFAR-10_clean_threshold,05_汇总与分析\G15_阈值敏感性\G15_CIFAR-10_clean_threshold.png,G15_CIFAR-10_clean_threshold.csv,CIFAR-10 三个模型在完整测试集上的阈值曲线,clean_scores_*.npz,否
+CIFAR-100_mosaic_all_classes,02_样本清单\CIFAR-100_mosaic_all_classes.png,,,,否
+CIFAR-100_mosaic_excerpt,02_样本清单\CIFAR-100_mosaic_excerpt.png,,,,否
+G15_CIFAR-100_clean_threshold,05_汇总与分析\G15_阈值敏感性\G15_CIFAR-100_clean_threshold.png,G15_CIFAR-100_clean_threshold.csv,CIFAR-100 三个模型在完整测试集上的阈值曲线,clean_scores_*.npz,否
+MNIST_training_curves,01_环境与模型\MNIST_training_curves.png,MNIST_training_curves.csv,MNIST 三模型训练曲线,history.json,否
+CIFAR-10_training_curves,01_环境与模型\CIFAR-10_training_curves.png,CIFAR-10_training_curves.csv,CIFAR-10 三模型训练曲线,history.json,否
+CIFAR-100_training_curves,01_环境与模型\CIFAR-100_training_curves.png,CIFAR-100_training_curves.csv,CIFAR-100 三模型训练曲线,history.json,否

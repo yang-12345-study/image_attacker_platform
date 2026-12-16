@@ -1,0 +1,41 @@
+﻿dataset,method,true,target,S,M
+CIFAR-10,PGD,airplane,automobile,21,25
+CIFAR-10,PGD,automobile,bird,26,29
+CIFAR-10,PGD,bird,cat,17,18
+CIFAR-10,PGD,cat,deer,10,11
+CIFAR-10,PGD,deer,dog,22,28
+CIFAR-10,PGD,dog,frog,20,22
+CIFAR-10,PGD,frog,horse,16,26
+CIFAR-10,PGD,horse,ship,22,27
+CIFAR-10,PGD,ship,truck,19,22
+CIFAR-10,PGD,truck,airplane,28,29
+CIFAR-10,C&W-L2,airplane,automobile,25,25
+CIFAR-10,C&W-L2,automobile,bird,29,29
+CIFAR-10,C&W-L2,bird,cat,18,18
+CIFAR-10,C&W-L2,cat,deer,11,11
+CIFAR-10,C&W-L2,deer,dog,25,28
+CIFAR-10,C&W-L2,dog,frog,22,22
+CIFAR-10,C&W-L2,frog,horse,25,26
+CIFAR-10,C&W-L2,horse,ship,27,27
+CIFAR-10,C&W-L2,ship,truck,21,22
+CIFAR-10,C&W-L2,truck,airplane,29,29
+CIFAR-10,Square Attack,airplane,automobile,9,25
+CIFAR-10,Square Attack,automobile,bird,6,29
+CIFAR-10,Square Attack,bird,cat,15,18
+CIFAR-10,Square Attack,cat,deer,6,11
+CIFAR-10,Square Attack,deer,dog,20,28
+CIFAR-10,Square Attack,dog,frog,15,22
+CIFAR-10,Square Attack,frog,horse,12,26
+CIFAR-10,Square Attack,horse,ship,6,27
+CIFAR-10,Square Attack,ship,truck,14,22
+CIFAR-10,Square Attack,truck,airplane,19,29
+CIFAR-10,HopSkipJump,airplane,automobile,3,25
+CIFAR-10,HopSkipJump,automobile,bird,7,29
+CIFAR-10,HopSkipJump,bird,cat,11,18
+CIFAR-10,HopSkipJump,cat,deer,4,11
+CIFAR-10,HopSkipJump,deer,dog,3,28
+CIFAR-10,HopSkipJump,dog,frog,16,22
+CIFAR-10,HopSkipJump,frog,horse,0,26
+CIFAR-10,HopSkipJump,horse,ship,0,27
+CIFAR-10,HopSkipJump,ship,truck,14,22
+CIFAR-10,HopSkipJump,truck,airplane,11,29

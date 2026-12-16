@@ -1,0 +1,32 @@
+\documentclass[UTF8,border=8pt,varwidth=24cm]{standalone}
+\usepackage{ctex}\usepackage{amsmath,amssymb,adjustbox}
+\begin{document}
+\begin{minipage}{24cm}
+{\small 共用：}\[d(x)=\begin{cases}\arg\max_k p_k(x) & \max_k p_k(x)\ge\tau\\ -1\ (\text{拒识}) & \text{否则}\end{cases},\qquad
+m_k(x)=z_k-\log\!\sum_{j\ne k}e^{z_j}-\operatorname{logit}(\tau)\]
+\hrule\medskip
+\begin{minipage}[t]{0.48\textwidth}
+{\large\bfseries A05 C\&W-L2}\par\smallskip
+{\footnotesize 约束：L2；一次搜索，五档判分（threshold）}\par
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle x'=\tfrac12(\tanh w+1),\qquad \min_w\ \lVert x'-x\rVert_2^2+c\cdot\max\big(h_g(x'),-\kappa\big)$}}
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle h_U=\max\big(z_y-\max_{j\ne y}z_j,\,-m_{r}\big),\qquad h_R=m_{\arg\max_k z_k}$}}
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle h_T=\max\big(\max_{j\ne t}z_j-z_t,\,-m_t\big)$}}
+\footnotesize
+\textbf{符号}：c 每图二分 5 轮（初值 0.1，未成功则 ×10）；Adam 学习率 0.01、每轮 100 步；$\kappa$=0；r 为最强非真值类。\par
+\textbf{终止}：保留满足目标（按精确拒识规则判定）的最小 L2 迭代点；无则无候选。\par
+\textbf{目标}：U、T 基础；R 扩展（CW-L2-reject-msp）。\par
+\textbf{出处}：Carlini, Wagner. Towards Evaluating the Robustness of Neural Networks. IEEE S\&P 2017（第 V-A 节 L2 攻击，tanh 变量替换与 f6 目标）\par
+\end{minipage}\hfill\begin{minipage}[t]{0.48\textwidth}
+{\large\bfseries A06 SparseFool}\par\smallskip
+{\footnotesize 约束：像素 L0；一次搜索，五档判分（threshold）}\par
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle x_B=x_0+\lambda\,(x_{DF}-x_0),\qquad w=\nabla_x h(x_B)$}}
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle \text{LinearSolver: 按 } \lVert w_{:,u,v}\rVert_2 \text{ 从大到小逐个改动空间像素 } (u,v)$}}
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle \text{直到 } w^\top(x-x_B)\ \text{越过线性化边界，再乘 } (1+\eta)$}}
+\footnotesize
+\textbf{符号}：$\lambda$=1.0；$\eta$=0.02；外层最多 20 轮，内层 DeepFool 50 步，候选类 10 个，60 秒限时；像素=全部通道一起计 1 个。\par
+\textbf{终止}：候选满足目标、达到轮数或超时。\par
+\textbf{目标}：U 基础；T、R 扩展（SparseFool-T-margin、-R-msp）。\par
+\textbf{出处}：Modas, Moosavi-Dezfooli, Frossard. SparseFool: a few pixels make a big difference. CVPR 2019（算法 1 与 LinearSolver）\par
+\end{minipage}
+\end{minipage}
+\end{document}

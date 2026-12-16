@@ -1,0 +1,11 @@
+{
+  "planned": 360,
+  "verified": 360,
+  "basic": 210,
+  "extension": 150,
+  "extra_ifgsm": 45,
+  "repeat_mismatches": 0,
+  "records_r1": 112725,
+  "records_r2": 112725,
+  "crosscheck_all_ok": true
+}

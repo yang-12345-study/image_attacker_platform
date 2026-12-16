@@ -1,0 +1,217 @@
+﻿dataset,goal,method,bar,outcome,count,total
+CIFAR-10,U,FGSM,原图,接受且正确,96,96
+CIFAR-10,U,FGSM,原图,接受但错分,0,96
+CIFAR-10,U,FGSM,原图,拒识,0,96
+CIFAR-10,U,FGSM,原图,无有效候选/越界,0,96
+CIFAR-10,U,FGSM,S1,接受且正确,61,96
+CIFAR-10,U,FGSM,S1,接受但错分,29,96
+CIFAR-10,U,FGSM,S1,拒识,6,96
+CIFAR-10,U,FGSM,S1,无有效候选/越界,0,96
+CIFAR-10,U,FGSM,S2,接受且正确,46,96
+CIFAR-10,U,FGSM,S2,接受但错分,45,96
+CIFAR-10,U,FGSM,S2,拒识,5,96
+CIFAR-10,U,FGSM,S2,无有效候选/越界,0,96
+CIFAR-10,U,FGSM,S3,接受且正确,31,96
+CIFAR-10,U,FGSM,S3,接受但错分,59,96
+CIFAR-10,U,FGSM,S3,拒识,6,96
+CIFAR-10,U,FGSM,S3,无有效候选/越界,0,96
+CIFAR-10,U,FGSM,S4,接受且正确,24,96
+CIFAR-10,U,FGSM,S4,接受但错分,65,96
+CIFAR-10,U,FGSM,S4,拒识,7,96
+CIFAR-10,U,FGSM,S4,无有效候选/越界,0,96
+CIFAR-10,U,FGSM,S5,接受且正确,20,96
+CIFAR-10,U,FGSM,S5,接受但错分,66,96
+CIFAR-10,U,FGSM,S5,拒识,10,96
+CIFAR-10,U,FGSM,S5,无有效候选/越界,0,96
+CIFAR-10,U,PGD,原图,接受且正确,96,96
+CIFAR-10,U,PGD,原图,接受但错分,0,96
+CIFAR-10,U,PGD,原图,拒识,0,96
+CIFAR-10,U,PGD,原图,无有效候选/越界,0,96
+CIFAR-10,U,PGD,S1,接受且正确,55,96
+CIFAR-10,U,PGD,S1,接受但错分,35,96
+CIFAR-10,U,PGD,S1,拒识,6,96
+CIFAR-10,U,PGD,S1,无有效候选/越界,0,96
+CIFAR-10,U,PGD,S2,接受且正确,30,96
+CIFAR-10,U,PGD,S2,接受但错分,65,96
+CIFAR-10,U,PGD,S2,拒识,1,96
+CIFAR-10,U,PGD,S2,无有效候选/越界,0,96
+CIFAR-10,U,PGD,S3,接受且正确,12,96
+CIFAR-10,U,PGD,S3,接受但错分,82,96
+CIFAR-10,U,PGD,S3,拒识,2,96
+CIFAR-10,U,PGD,S3,无有效候选/越界,0,96
+CIFAR-10,U,PGD,S4,接受且正确,2,96
+CIFAR-10,U,PGD,S4,接受但错分,93,96
+CIFAR-10,U,PGD,S4,拒识,1,96
+CIFAR-10,U,PGD,S4,无有效候选/越界,0,96
+CIFAR-10,U,PGD,S5,接受且正确,2,96
+CIFAR-10,U,PGD,S5,接受但错分,93,96
+CIFAR-10,U,PGD,S5,拒识,1,96
+CIFAR-10,U,PGD,S5,无有效候选/越界,0,96
+CIFAR-10,U,I-FGSM,原图,接受且正确,96,96
+CIFAR-10,U,I-FGSM,原图,接受但错分,0,96
+CIFAR-10,U,I-FGSM,原图,拒识,0,96
+CIFAR-10,U,I-FGSM,原图,无有效候选/越界,0,96
+CIFAR-10,U,I-FGSM,S1,接受且正确,59,96
+CIFAR-10,U,I-FGSM,S1,接受但错分,32,96
+CIFAR-10,U,I-FGSM,S1,拒识,5,96
+CIFAR-10,U,I-FGSM,S1,无有效候选/越界,0,96
+CIFAR-10,U,I-FGSM,S2,接受且正确,36,96
+CIFAR-10,U,I-FGSM,S2,接受但错分,59,96
+CIFAR-10,U,I-FGSM,S2,拒识,1,96
+CIFAR-10,U,I-FGSM,S2,无有效候选/越界,0,96
+CIFAR-10,U,I-FGSM,S3,接受且正确,18,96
+CIFAR-10,U,I-FGSM,S3,接受但错分,78,96
+CIFAR-10,U,I-FGSM,S3,拒识,0,96
+CIFAR-10,U,I-FGSM,S3,无有效候选/越界,0,96
+CIFAR-10,U,I-FGSM,S4,接受且正确,9,96
+CIFAR-10,U,I-FGSM,S4,接受但错分,85,96
+CIFAR-10,U,I-FGSM,S4,拒识,2,96
+CIFAR-10,U,I-FGSM,S4,无有效候选/越界,0,96
+CIFAR-10,U,I-FGSM,S5,接受且正确,4,96
+CIFAR-10,U,I-FGSM,S5,接受但错分,92,96
+CIFAR-10,U,I-FGSM,S5,拒识,0,96
+CIFAR-10,U,I-FGSM,S5,无有效候选/越界,0,96
+CIFAR-10,U,MI-FGSM,原图,接受且正确,96,96
+CIFAR-10,U,MI-FGSM,原图,接受但错分,0,96
+CIFAR-10,U,MI-FGSM,原图,拒识,0,96
+CIFAR-10,U,MI-FGSM,原图,无有效候选/越界,0,96
+CIFAR-10,U,MI-FGSM,S1,接受且正确,59,96
+CIFAR-10,U,MI-FGSM,S1,接受但错分,32,96
+CIFAR-10,U,MI-FGSM,S1,拒识,5,96
+CIFAR-10,U,MI-FGSM,S1,无有效候选/越界,0,96
+CIFAR-10,U,MI-FGSM,S2,接受且正确,36,96
+CIFAR-10,U,MI-FGSM,S2,接受但错分,55,96
+CIFAR-10,U,MI-FGSM,S2,拒识,5,96
+CIFAR-10,U,MI-FGSM,S2,无有效候选/越界,0,96
+CIFAR-10,U,MI-FGSM,S3,接受且正确,21,96
+CIFAR-10,U,MI-FGSM,S3,接受但错分,73,96
+CIFAR-10,U,MI-FGSM,S3,拒识,2,96
+CIFAR-10,U,MI-FGSM,S3,无有效候选/越界,0,96
+CIFAR-10,U,MI-FGSM,S4,接受且正确,10,96
+CIFAR-10,U,MI-FGSM,S4,接受但错分,84,96
+CIFAR-10,U,MI-FGSM,S4,拒识,2,96
+CIFAR-10,U,MI-FGSM,S4,无有效候选/越界,0,96
+CIFAR-10,U,MI-FGSM,S5,接受且正确,3,96
+CIFAR-10,U,MI-FGSM,S5,接受但错分,93,96
+CIFAR-10,U,MI-FGSM,S5,拒识,0,96
+CIFAR-10,U,MI-FGSM,S5,无有效候选/越界,0,96
+CIFAR-10,U,DeepFool,原图,接受且正确,96,96
+CIFAR-10,U,DeepFool,原图,接受但错分,0,96
+CIFAR-10,U,DeepFool,原图,拒识,0,96
+CIFAR-10,U,DeepFool,原图,无有效候选/越界,0,96
+CIFAR-10,U,DeepFool,S1,接受且正确,0,96
+CIFAR-10,U,DeepFool,S1,接受但错分,29,96
+CIFAR-10,U,DeepFool,S1,拒识,14,96
+CIFAR-10,U,DeepFool,S1,无有效候选/越界,53,96
+CIFAR-10,U,DeepFool,S2,接受且正确,0,96
+CIFAR-10,U,DeepFool,S2,接受但错分,47,96
+CIFAR-10,U,DeepFool,S2,拒识,16,96
+CIFAR-10,U,DeepFool,S2,无有效候选/越界,33,96
+CIFAR-10,U,DeepFool,S3,接受且正确,0,96
+CIFAR-10,U,DeepFool,S3,接受但错分,58,96
+CIFAR-10,U,DeepFool,S3,拒识,18,96
+CIFAR-10,U,DeepFool,S3,无有效候选/越界,20,96
+CIFAR-10,U,DeepFool,S4,接受且正确,0,96
+CIFAR-10,U,DeepFool,S4,接受但错分,62,96
+CIFAR-10,U,DeepFool,S4,拒识,23,96
+CIFAR-10,U,DeepFool,S4,无有效候选/越界,11,96
+CIFAR-10,U,DeepFool,S5,接受且正确,0,96
+CIFAR-10,U,DeepFool,S5,接受但错分,66,96
+CIFAR-10,U,DeepFool,S5,拒识,26,96
+CIFAR-10,U,DeepFool,S5,无有效候选/越界,4,96
+CIFAR-10,U,C&W-L2,原图,接受且正确,96,96
+CIFAR-10,U,C&W-L2,原图,接受但错分,0,96
+CIFAR-10,U,C&W-L2,原图,拒识,0,96
+CIFAR-10,U,C&W-L2,原图,无有效候选/越界,0,96
+CIFAR-10,U,C&W-L2,S1,接受且正确,0,96
+CIFAR-10,U,C&W-L2,S1,接受但错分,65,96
+CIFAR-10,U,C&W-L2,S1,拒识,0,96
+CIFAR-10,U,C&W-L2,S1,无有效候选/越界,31,96
+CIFAR-10,U,C&W-L2,S2,接受且正确,0,96
+CIFAR-10,U,C&W-L2,S2,接受但错分,88,96
+CIFAR-10,U,C&W-L2,S2,拒识,0,96
+CIFAR-10,U,C&W-L2,S2,无有效候选/越界,8,96
+CIFAR-10,U,C&W-L2,S3,接受且正确,0,96
+CIFAR-10,U,C&W-L2,S3,接受但错分,95,96
+CIFAR-10,U,C&W-L2,S3,拒识,0,96
+CIFAR-10,U,C&W-L2,S3,无有效候选/越界,1,96
+CIFAR-10,U,C&W-L2,S4,接受且正确,0,96
+CIFAR-10,U,C&W-L2,S4,接受但错分,96,96
+CIFAR-10,U,C&W-L2,S4,拒识,0,96
+CIFAR-10,U,C&W-L2,S4,无有效候选/越界,0,96
+CIFAR-10,U,C&W-L2,S5,接受且正确,0,96
+CIFAR-10,U,C&W-L2,S5,接受但错分,96,96
+CIFAR-10,U,C&W-L2,S5,拒识,0,96
+CIFAR-10,U,C&W-L2,S5,无有效候选/越界,0,96
+CIFAR-10,U,SparseFool,原图,接受且正确,96,96
+CIFAR-10,U,SparseFool,原图,接受但错分,0,96
+CIFAR-10,U,SparseFool,原图,拒识,0,96
+CIFAR-10,U,SparseFool,原图,无有效候选/越界,0,96
+CIFAR-10,U,SparseFool,S1,接受且正确,0,96
+CIFAR-10,U,SparseFool,S1,接受但错分,2,96
+CIFAR-10,U,SparseFool,S1,拒识,0,96
+CIFAR-10,U,SparseFool,S1,无有效候选/越界,94,96
+CIFAR-10,U,SparseFool,S2,接受且正确,0,96
+CIFAR-10,U,SparseFool,S2,接受但错分,9,96
+CIFAR-10,U,SparseFool,S2,拒识,0,96
+CIFAR-10,U,SparseFool,S2,无有效候选/越界,87,96
+CIFAR-10,U,SparseFool,S3,接受且正确,0,96
+CIFAR-10,U,SparseFool,S3,接受但错分,20,96
+CIFAR-10,U,SparseFool,S3,拒识,0,96
+CIFAR-10,U,SparseFool,S3,无有效候选/越界,76,96
+CIFAR-10,U,SparseFool,S4,接受且正确,0,96
+CIFAR-10,U,SparseFool,S4,接受但错分,40,96
+CIFAR-10,U,SparseFool,S4,拒识,0,96
+CIFAR-10,U,SparseFool,S4,无有效候选/越界,56,96
+CIFAR-10,U,SparseFool,S5,接受且正确,0,96
+CIFAR-10,U,SparseFool,S5,接受但错分,68,96
+CIFAR-10,U,SparseFool,S5,拒识,0,96
+CIFAR-10,U,SparseFool,S5,无有效候选/越界,28,96
+CIFAR-10,U,Square Attack,原图,接受且正确,96,96
+CIFAR-10,U,Square Attack,原图,接受但错分,0,96
+CIFAR-10,U,Square Attack,原图,拒识,0,96
+CIFAR-10,U,Square Attack,原图,无有效候选/越界,0,96
+CIFAR-10,U,Square Attack,S1,接受且正确,76,96
+CIFAR-10,U,Square Attack,S1,接受但错分,17,96
+CIFAR-10,U,Square Attack,S1,拒识,3,96
+CIFAR-10,U,Square Attack,S1,无有效候选/越界,0,96
+CIFAR-10,U,Square Attack,S2,接受且正确,55,96
+CIFAR-10,U,Square Attack,S2,接受但错分,39,96
+CIFAR-10,U,Square Attack,S2,拒识,2,96
+CIFAR-10,U,Square Attack,S2,无有效候选/越界,0,96
+CIFAR-10,U,Square Attack,S3,接受且正确,27,96
+CIFAR-10,U,Square Attack,S3,接受但错分,66,96
+CIFAR-10,U,Square Attack,S3,拒识,3,96
+CIFAR-10,U,Square Attack,S3,无有效候选/越界,0,96
+CIFAR-10,U,Square Attack,S4,接受且正确,9,96
+CIFAR-10,U,Square Attack,S4,接受但错分,87,96
+CIFAR-10,U,Square Attack,S4,拒识,0,96
+CIFAR-10,U,Square Attack,S4,无有效候选/越界,0,96
+CIFAR-10,U,Square Attack,S5,接受且正确,2,96
+CIFAR-10,U,Square Attack,S5,接受但错分,94,96
+CIFAR-10,U,Square Attack,S5,拒识,0,96
+CIFAR-10,U,Square Attack,S5,无有效候选/越界,0,96
+CIFAR-10,U,HopSkipJump,原图,接受且正确,96,96
+CIFAR-10,U,HopSkipJump,原图,接受但错分,0,96
+CIFAR-10,U,HopSkipJump,原图,拒识,0,96
+CIFAR-10,U,HopSkipJump,原图,无有效候选/越界,0,96
+CIFAR-10,U,HopSkipJump,S1,接受且正确,0,96
+CIFAR-10,U,HopSkipJump,S1,接受但错分,7,96
+CIFAR-10,U,HopSkipJump,S1,拒识,0,96
+CIFAR-10,U,HopSkipJump,S1,无有效候选/越界,89,96
+CIFAR-10,U,HopSkipJump,S2,接受且正确,0,96
+CIFAR-10,U,HopSkipJump,S2,接受但错分,21,96
+CIFAR-10,U,HopSkipJump,S2,拒识,0,96
+CIFAR-10,U,HopSkipJump,S2,无有效候选/越界,75,96
+CIFAR-10,U,HopSkipJump,S3,接受且正确,0,96
+CIFAR-10,U,HopSkipJump,S3,接受但错分,47,96
+CIFAR-10,U,HopSkipJump,S3,拒识,0,96
+CIFAR-10,U,HopSkipJump,S3,无有效候选/越界,49,96
+CIFAR-10,U,HopSkipJump,S4,接受且正确,0,96
+CIFAR-10,U,HopSkipJump,S4,接受但错分,65,96
+CIFAR-10,U,HopSkipJump,S4,拒识,0,96
+CIFAR-10,U,HopSkipJump,S4,无有效候选/越界,31,96
+CIFAR-10,U,HopSkipJump,S5,接受且正确,0,96
+CIFAR-10,U,HopSkipJump,S5,接受但错分,79,96
+CIFAR-10,U,HopSkipJump,S5,拒识,0,96
+CIFAR-10,U,HopSkipJump,S5,无有效候选/越界,17,96

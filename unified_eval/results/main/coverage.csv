@@ -1,0 +1,406 @@
+﻿dataset,method_code,method,goal,level,state,models
+MNIST,A01,FGSM,U,S1,complete,3
+MNIST,A01,FGSM,U,S2,complete,3
+MNIST,A01,FGSM,U,S3,complete,3
+MNIST,A01,FGSM,U,S4,complete,3
+MNIST,A01,FGSM,U,S5,complete,3
+MNIST,A01,FGSM,T,S1,complete,3
+MNIST,A01,FGSM,T,S2,complete,3
+MNIST,A01,FGSM,T,S3,complete,3
+MNIST,A01,FGSM,T,S4,complete,3
+MNIST,A01,FGSM,T,S5,complete,3
+MNIST,A01,FGSM,R,S1,complete,3
+MNIST,A01,FGSM,R,S2,complete,3
+MNIST,A01,FGSM,R,S3,complete,3
+MNIST,A01,FGSM,R,S4,complete,3
+MNIST,A01,FGSM,R,S5,complete,3
+MNIST,A02,PGD,U,S1,complete,3
+MNIST,A02,PGD,U,S2,complete,3
+MNIST,A02,PGD,U,S3,complete,3
+MNIST,A02,PGD,U,S4,complete,3
+MNIST,A02,PGD,U,S5,complete,3
+MNIST,A02,PGD,T,S1,complete,3
+MNIST,A02,PGD,T,S2,complete,3
+MNIST,A02,PGD,T,S3,complete,3
+MNIST,A02,PGD,T,S4,complete,3
+MNIST,A02,PGD,T,S5,complete,3
+MNIST,A02,PGD,R,S1,complete,3
+MNIST,A02,PGD,R,S2,complete,3
+MNIST,A02,PGD,R,S3,complete,3
+MNIST,A02,PGD,R,S4,complete,3
+MNIST,A02,PGD,R,S5,complete,3
+MNIST,IFGSM,I-FGSM,U,S1,complete,3
+MNIST,IFGSM,I-FGSM,U,S2,complete,3
+MNIST,IFGSM,I-FGSM,U,S3,complete,3
+MNIST,IFGSM,I-FGSM,U,S4,complete,3
+MNIST,IFGSM,I-FGSM,U,S5,complete,3
+MNIST,IFGSM,I-FGSM,T,S1,complete,3
+MNIST,IFGSM,I-FGSM,T,S2,complete,3
+MNIST,IFGSM,I-FGSM,T,S3,complete,3
+MNIST,IFGSM,I-FGSM,T,S4,complete,3
+MNIST,IFGSM,I-FGSM,T,S5,complete,3
+MNIST,IFGSM,I-FGSM,R,S1,complete,3
+MNIST,IFGSM,I-FGSM,R,S2,complete,3
+MNIST,IFGSM,I-FGSM,R,S3,complete,3
+MNIST,IFGSM,I-FGSM,R,S4,complete,3
+MNIST,IFGSM,I-FGSM,R,S5,complete,3
+MNIST,A03,MI-FGSM,U,S1,complete,3
+MNIST,A03,MI-FGSM,U,S2,complete,3
+MNIST,A03,MI-FGSM,U,S3,complete,3
+MNIST,A03,MI-FGSM,U,S4,complete,3
+MNIST,A03,MI-FGSM,U,S5,complete,3
+MNIST,A03,MI-FGSM,T,S1,complete,3
+MNIST,A03,MI-FGSM,T,S2,complete,3
+MNIST,A03,MI-FGSM,T,S3,complete,3
+MNIST,A03,MI-FGSM,T,S4,complete,3
+MNIST,A03,MI-FGSM,T,S5,complete,3
+MNIST,A03,MI-FGSM,R,S1,complete,3
+MNIST,A03,MI-FGSM,R,S2,complete,3
+MNIST,A03,MI-FGSM,R,S3,complete,3
+MNIST,A03,MI-FGSM,R,S4,complete,3
+MNIST,A03,MI-FGSM,R,S5,complete,3
+MNIST,A04,DeepFool,U,S1,complete,3
+MNIST,A04,DeepFool,U,S2,complete,3
+MNIST,A04,DeepFool,U,S3,complete,3
+MNIST,A04,DeepFool,U,S4,complete,3
+MNIST,A04,DeepFool,U,S5,complete,3
+MNIST,A04,DeepFool,T,S1,complete,3
+MNIST,A04,DeepFool,T,S2,complete,3
+MNIST,A04,DeepFool,T,S3,complete,3
+MNIST,A04,DeepFool,T,S4,complete,3
+MNIST,A04,DeepFool,T,S5,complete,3
+MNIST,A04,DeepFool,R,S1,complete,3
+MNIST,A04,DeepFool,R,S2,complete,3
+MNIST,A04,DeepFool,R,S3,complete,3
+MNIST,A04,DeepFool,R,S4,complete,3
+MNIST,A04,DeepFool,R,S5,complete,3
+MNIST,A05,C&W-L2,U,S1,complete,3
+MNIST,A05,C&W-L2,U,S2,complete,3
+MNIST,A05,C&W-L2,U,S3,complete,3
+MNIST,A05,C&W-L2,U,S4,complete,3
+MNIST,A05,C&W-L2,U,S5,complete,3
+MNIST,A05,C&W-L2,T,S1,complete,3
+MNIST,A05,C&W-L2,T,S2,complete,3
+MNIST,A05,C&W-L2,T,S3,complete,3
+MNIST,A05,C&W-L2,T,S4,complete,3
+MNIST,A05,C&W-L2,T,S5,complete,3
+MNIST,A05,C&W-L2,R,S1,complete,3
+MNIST,A05,C&W-L2,R,S2,complete,3
+MNIST,A05,C&W-L2,R,S3,complete,3
+MNIST,A05,C&W-L2,R,S4,complete,3
+MNIST,A05,C&W-L2,R,S5,complete,3
+MNIST,A06,SparseFool,U,S1,complete,3
+MNIST,A06,SparseFool,U,S2,complete,3
+MNIST,A06,SparseFool,U,S3,complete,3
+MNIST,A06,SparseFool,U,S4,complete,3
+MNIST,A06,SparseFool,U,S5,complete,3
+MNIST,A06,SparseFool,T,S1,complete,3
+MNIST,A06,SparseFool,T,S2,complete,3
+MNIST,A06,SparseFool,T,S3,complete,3
+MNIST,A06,SparseFool,T,S4,complete,3
+MNIST,A06,SparseFool,T,S5,complete,3
+MNIST,A06,SparseFool,R,S1,complete,3
+MNIST,A06,SparseFool,R,S2,complete,3
+MNIST,A06,SparseFool,R,S3,complete,3
+MNIST,A06,SparseFool,R,S4,complete,3
+MNIST,A06,SparseFool,R,S5,complete,3
+MNIST,A07,Square Attack,U,S1,complete,3
+MNIST,A07,Square Attack,U,S2,complete,3
+MNIST,A07,Square Attack,U,S3,complete,3
+MNIST,A07,Square Attack,U,S4,complete,3
+MNIST,A07,Square Attack,U,S5,complete,3
+MNIST,A07,Square Attack,T,S1,complete,3
+MNIST,A07,Square Attack,T,S2,complete,3
+MNIST,A07,Square Attack,T,S3,complete,3
+MNIST,A07,Square Attack,T,S4,complete,3
+MNIST,A07,Square Attack,T,S5,complete,3
+MNIST,A07,Square Attack,R,S1,complete,3
+MNIST,A07,Square Attack,R,S2,complete,3
+MNIST,A07,Square Attack,R,S3,complete,3
+MNIST,A07,Square Attack,R,S4,complete,3
+MNIST,A07,Square Attack,R,S5,complete,3
+MNIST,A08,HopSkipJump,U,S1,complete,3
+MNIST,A08,HopSkipJump,U,S2,complete,3
+MNIST,A08,HopSkipJump,U,S3,complete,3
+MNIST,A08,HopSkipJump,U,S4,complete,3
+MNIST,A08,HopSkipJump,U,S5,complete,3
+MNIST,A08,HopSkipJump,T,S1,complete,3
+MNIST,A08,HopSkipJump,T,S2,complete,3
+MNIST,A08,HopSkipJump,T,S3,complete,3
+MNIST,A08,HopSkipJump,T,S4,complete,3
+MNIST,A08,HopSkipJump,T,S5,complete,3
+MNIST,A08,HopSkipJump,R,S1,complete,3
+MNIST,A08,HopSkipJump,R,S2,complete,3
+MNIST,A08,HopSkipJump,R,S3,complete,3
+MNIST,A08,HopSkipJump,R,S4,complete,3
+MNIST,A08,HopSkipJump,R,S5,complete,3
+CIFAR-10,A01,FGSM,U,S1,complete,3
+CIFAR-10,A01,FGSM,U,S2,complete,3
+CIFAR-10,A01,FGSM,U,S3,complete,3
+CIFAR-10,A01,FGSM,U,S4,complete,3
+CIFAR-10,A01,FGSM,U,S5,complete,3
+CIFAR-10,A01,FGSM,T,S1,complete,3
+CIFAR-10,A01,FGSM,T,S2,complete,3
+CIFAR-10,A01,FGSM,T,S3,complete,3
+CIFAR-10,A01,FGSM,T,S4,complete,3
+CIFAR-10,A01,FGSM,T,S5,complete,3
+CIFAR-10,A01,FGSM,R,S1,complete,3
+CIFAR-10,A01,FGSM,R,S2,complete,3
+CIFAR-10,A01,FGSM,R,S3,complete,3
+CIFAR-10,A01,FGSM,R,S4,complete,3
+CIFAR-10,A01,FGSM,R,S5,complete,3
+CIFAR-10,A02,PGD,U,S1,complete,3
+CIFAR-10,A02,PGD,U,S2,complete,3
+CIFAR-10,A02,PGD,U,S3,complete,3
+CIFAR-10,A02,PGD,U,S4,complete,3
+CIFAR-10,A02,PGD,U,S5,complete,3
+CIFAR-10,A02,PGD,T,S1,complete,3
+CIFAR-10,A02,PGD,T,S2,complete,3
+CIFAR-10,A02,PGD,T,S3,complete,3
+CIFAR-10,A02,PGD,T,S4,complete,3
+CIFAR-10,A02,PGD,T,S5,complete,3
+CIFAR-10,A02,PGD,R,S1,complete,3
+CIFAR-10,A02,PGD,R,S2,complete,3
+CIFAR-10,A02,PGD,R,S3,complete,3
+CIFAR-10,A02,PGD,R,S4,complete,3
+CIFAR-10,A02,PGD,R,S5,complete,3
+CIFAR-10,IFGSM,I-FGSM,U,S1,complete,3
+CIFAR-10,IFGSM,I-FGSM,U,S2,complete,3
+CIFAR-10,IFGSM,I-FGSM,U,S3,complete,3
+CIFAR-10,IFGSM,I-FGSM,U,S4,complete,3
+CIFAR-10,IFGSM,I-FGSM,U,S5,complete,3
+CIFAR-10,IFGSM,I-FGSM,T,S1,complete,3
+CIFAR-10,IFGSM,I-FGSM,T,S2,complete,3
+CIFAR-10,IFGSM,I-FGSM,T,S3,complete,3
+CIFAR-10,IFGSM,I-FGSM,T,S4,complete,3
+CIFAR-10,IFGSM,I-FGSM,T,S5,complete,3
+CIFAR-10,IFGSM,I-FGSM,R,S1,complete,3
+CIFAR-10,IFGSM,I-FGSM,R,S2,complete,3
+CIFAR-10,IFGSM,I-FGSM,R,S3,complete,3
+CIFAR-10,IFGSM,I-FGSM,R,S4,complete,3
+CIFAR-10,IFGSM,I-FGSM,R,S5,complete,3
+CIFAR-10,A03,MI-FGSM,U,S1,complete,3
+CIFAR-10,A03,MI-FGSM,U,S2,complete,3
+CIFAR-10,A03,MI-FGSM,U,S3,complete,3
+CIFAR-10,A03,MI-FGSM,U,S4,complete,3
+CIFAR-10,A03,MI-FGSM,U,S5,complete,3
+CIFAR-10,A03,MI-FGSM,T,S1,complete,3
+CIFAR-10,A03,MI-FGSM,T,S2,complete,3
+CIFAR-10,A03,MI-FGSM,T,S3,complete,3
+CIFAR-10,A03,MI-FGSM,T,S4,complete,3
+CIFAR-10,A03,MI-FGSM,T,S5,complete,3
+CIFAR-10,A03,MI-FGSM,R,S1,complete,3
+CIFAR-10,A03,MI-FGSM,R,S2,complete,3
+CIFAR-10,A03,MI-FGSM,R,S3,complete,3
+CIFAR-10,A03,MI-FGSM,R,S4,complete,3
+CIFAR-10,A03,MI-FGSM,R,S5,complete,3
+CIFAR-10,A04,DeepFool,U,S1,complete,3
+CIFAR-10,A04,DeepFool,U,S2,complete,3
+CIFAR-10,A04,DeepFool,U,S3,complete,3
+CIFAR-10,A04,DeepFool,U,S4,complete,3
+CIFAR-10,A04,DeepFool,U,S5,complete,3
+CIFAR-10,A04,DeepFool,T,S1,complete,3
+CIFAR-10,A04,DeepFool,T,S2,complete,3
+CIFAR-10,A04,DeepFool,T,S3,complete,3
+CIFAR-10,A04,DeepFool,T,S4,complete,3
+CIFAR-10,A04,DeepFool,T,S5,complete,3
+CIFAR-10,A04,DeepFool,R,S1,complete,3
+CIFAR-10,A04,DeepFool,R,S2,complete,3
+CIFAR-10,A04,DeepFool,R,S3,complete,3
+CIFAR-10,A04,DeepFool,R,S4,complete,3
+CIFAR-10,A04,DeepFool,R,S5,complete,3
+CIFAR-10,A05,C&W-L2,U,S1,complete,3
+CIFAR-10,A05,C&W-L2,U,S2,complete,3
+CIFAR-10,A05,C&W-L2,U,S3,complete,3
+CIFAR-10,A05,C&W-L2,U,S4,complete,3
+CIFAR-10,A05,C&W-L2,U,S5,complete,3
+CIFAR-10,A05,C&W-L2,T,S1,complete,3
+CIFAR-10,A05,C&W-L2,T,S2,complete,3
+CIFAR-10,A05,C&W-L2,T,S3,complete,3
+CIFAR-10,A05,C&W-L2,T,S4,complete,3
+CIFAR-10,A05,C&W-L2,T,S5,complete,3
+CIFAR-10,A05,C&W-L2,R,S1,complete,3
+CIFAR-10,A05,C&W-L2,R,S2,complete,3
+CIFAR-10,A05,C&W-L2,R,S3,complete,3
+CIFAR-10,A05,C&W-L2,R,S4,complete,3
+CIFAR-10,A05,C&W-L2,R,S5,complete,3
+CIFAR-10,A06,SparseFool,U,S1,complete,3
+CIFAR-10,A06,SparseFool,U,S2,complete,3
+CIFAR-10,A06,SparseFool,U,S3,complete,3
+CIFAR-10,A06,SparseFool,U,S4,complete,3
+CIFAR-10,A06,SparseFool,U,S5,complete,3
+CIFAR-10,A06,SparseFool,T,S1,complete,3
+CIFAR-10,A06,SparseFool,T,S2,complete,3
+CIFAR-10,A06,SparseFool,T,S3,complete,3
+CIFAR-10,A06,SparseFool,T,S4,complete,3
+CIFAR-10,A06,SparseFool,T,S5,complete,3
+CIFAR-10,A06,SparseFool,R,S1,complete,3
+CIFAR-10,A06,SparseFool,R,S2,complete,3
+CIFAR-10,A06,SparseFool,R,S3,complete,3
+CIFAR-10,A06,SparseFool,R,S4,complete,3
+CIFAR-10,A06,SparseFool,R,S5,complete,3
+CIFAR-10,A07,Square Attack,U,S1,complete,3
+CIFAR-10,A07,Square Attack,U,S2,complete,3
+CIFAR-10,A07,Square Attack,U,S3,complete,3
+CIFAR-10,A07,Square Attack,U,S4,complete,3
+CIFAR-10,A07,Square Attack,U,S5,complete,3
+CIFAR-10,A07,Square Attack,T,S1,complete,3
+CIFAR-10,A07,Square Attack,T,S2,complete,3
+CIFAR-10,A07,Square Attack,T,S3,complete,3
+CIFAR-10,A07,Square Attack,T,S4,complete,3
+CIFAR-10,A07,Square Attack,T,S5,complete,3
+CIFAR-10,A07,Square Attack,R,S1,complete,3
+CIFAR-10,A07,Square Attack,R,S2,complete,3
+CIFAR-10,A07,Square Attack,R,S3,complete,3
+CIFAR-10,A07,Square Attack,R,S4,complete,3
+CIFAR-10,A07,Square Attack,R,S5,complete,3
+CIFAR-10,A08,HopSkipJump,U,S1,complete,3
+CIFAR-10,A08,HopSkipJump,U,S2,complete,3
+CIFAR-10,A08,HopSkipJump,U,S3,complete,3
+CIFAR-10,A08,HopSkipJump,U,S4,complete,3
+CIFAR-10,A08,HopSkipJump,U,S5,complete,3
+CIFAR-10,A08,HopSkipJump,T,S1,complete,3
+CIFAR-10,A08,HopSkipJump,T,S2,complete,3
+CIFAR-10,A08,HopSkipJump,T,S3,complete,3
+CIFAR-10,A08,HopSkipJump,T,S4,complete,3
+CIFAR-10,A08,HopSkipJump,T,S5,complete,3
+CIFAR-10,A08,HopSkipJump,R,S1,complete,3
+CIFAR-10,A08,HopSkipJump,R,S2,complete,3
+CIFAR-10,A08,HopSkipJump,R,S3,complete,3
+CIFAR-10,A08,HopSkipJump,R,S4,complete,3
+CIFAR-10,A08,HopSkipJump,R,S5,complete,3
+CIFAR-100,A01,FGSM,U,S1,complete,3
+CIFAR-100,A01,FGSM,U,S2,complete,3
+CIFAR-100,A01,FGSM,U,S3,complete,3
+CIFAR-100,A01,FGSM,U,S4,complete,3
+CIFAR-100,A01,FGSM,U,S5,complete,3
+CIFAR-100,A01,FGSM,T,S1,complete,3
+CIFAR-100,A01,FGSM,T,S2,complete,3
+CIFAR-100,A01,FGSM,T,S3,complete,3
+CIFAR-100,A01,FGSM,T,S4,complete,3
+CIFAR-100,A01,FGSM,T,S5,complete,3
+CIFAR-100,A01,FGSM,R,S1,complete,3
+CIFAR-100,A01,FGSM,R,S2,complete,3
+CIFAR-100,A01,FGSM,R,S3,complete,3
+CIFAR-100,A01,FGSM,R,S4,complete,3
+CIFAR-100,A01,FGSM,R,S5,complete,3
+CIFAR-100,A02,PGD,U,S1,complete,3
+CIFAR-100,A02,PGD,U,S2,complete,3
+CIFAR-100,A02,PGD,U,S3,complete,3
+CIFAR-100,A02,PGD,U,S4,complete,3
+CIFAR-100,A02,PGD,U,S5,complete,3
+CIFAR-100,A02,PGD,T,S1,complete,3
+CIFAR-100,A02,PGD,T,S2,complete,3
+CIFAR-100,A02,PGD,T,S3,complete,3
+CIFAR-100,A02,PGD,T,S4,complete,3
+CIFAR-100,A02,PGD,T,S5,complete,3
+CIFAR-100,A02,PGD,R,S1,complete,3
+CIFAR-100,A02,PGD,R,S2,complete,3
+CIFAR-100,A02,PGD,R,S3,complete,3
+CIFAR-100,A02,PGD,R,S4,complete,3
+CIFAR-100,A02,PGD,R,S5,complete,3
+CIFAR-100,IFGSM,I-FGSM,U,S1,complete,3
+CIFAR-100,IFGSM,I-FGSM,U,S2,complete,3
+CIFAR-100,IFGSM,I-FGSM,U,S3,complete,3
+CIFAR-100,IFGSM,I-FGSM,U,S4,complete,3
+CIFAR-100,IFGSM,I-FGSM,U,S5,complete,3
+CIFAR-100,IFGSM,I-FGSM,T,S1,complete,3
+CIFAR-100,IFGSM,I-FGSM,T,S2,complete,3
+CIFAR-100,IFGSM,I-FGSM,T,S3,complete,3
+CIFAR-100,IFGSM,I-FGSM,T,S4,complete,3
+CIFAR-100,IFGSM,I-FGSM,T,S5,complete,3
+CIFAR-100,IFGSM,I-FGSM,R,S1,complete,3
+CIFAR-100,IFGSM,I-FGSM,R,S2,complete,3
+CIFAR-100,IFGSM,I-FGSM,R,S3,complete,3
+CIFAR-100,IFGSM,I-FGSM,R,S4,complete,3
+CIFAR-100,IFGSM,I-FGSM,R,S5,complete,3
+CIFAR-100,A03,MI-FGSM,U,S1,complete,3
+CIFAR-100,A03,MI-FGSM,U,S2,complete,3
+CIFAR-100,A03,MI-FGSM,U,S3,complete,3
+CIFAR-100,A03,MI-FGSM,U,S4,complete,3
+CIFAR-100,A03,MI-FGSM,U,S5,complete,3
+CIFAR-100,A03,MI-FGSM,T,S1,complete,3
+CIFAR-100,A03,MI-FGSM,T,S2,complete,3
+CIFAR-100,A03,MI-FGSM,T,S3,complete,3
+CIFAR-100,A03,MI-FGSM,T,S4,complete,3
+CIFAR-100,A03,MI-FGSM,T,S5,complete,3
+CIFAR-100,A03,MI-FGSM,R,S1,complete,3
+CIFAR-100,A03,MI-FGSM,R,S2,complete,3
+CIFAR-100,A03,MI-FGSM,R,S3,complete,3
+CIFAR-100,A03,MI-FGSM,R,S4,complete,3
+CIFAR-100,A03,MI-FGSM,R,S5,complete,3
+CIFAR-100,A04,DeepFool,U,S1,complete,3
+CIFAR-100,A04,DeepFool,U,S2,complete,3
+CIFAR-100,A04,DeepFool,U,S3,complete,3
+CIFAR-100,A04,DeepFool,U,S4,complete,3
+CIFAR-100,A04,DeepFool,U,S5,complete,3
+CIFAR-100,A04,DeepFool,T,S1,complete,3
+CIFAR-100,A04,DeepFool,T,S2,complete,3
+CIFAR-100,A04,DeepFool,T,S3,complete,3
+CIFAR-100,A04,DeepFool,T,S4,complete,3
+CIFAR-100,A04,DeepFool,T,S5,complete,3
+CIFAR-100,A04,DeepFool,R,S1,complete,3
+CIFAR-100,A04,DeepFool,R,S2,complete,3
+CIFAR-100,A04,DeepFool,R,S3,complete,3
+CIFAR-100,A04,DeepFool,R,S4,complete,3
+CIFAR-100,A04,DeepFool,R,S5,complete,3
+CIFAR-100,A05,C&W-L2,U,S1,complete,3
+CIFAR-100,A05,C&W-L2,U,S2,complete,3
+CIFAR-100,A05,C&W-L2,U,S3,complete,3
+CIFAR-100,A05,C&W-L2,U,S4,complete,3
+CIFAR-100,A05,C&W-L2,U,S5,complete,3
+CIFAR-100,A05,C&W-L2,T,S1,complete,3
+CIFAR-100,A05,C&W-L2,T,S2,complete,3
+CIFAR-100,A05,C&W-L2,T,S3,complete,3
+CIFAR-100,A05,C&W-L2,T,S4,complete,3
+CIFAR-100,A05,C&W-L2,T,S5,complete,3
+CIFAR-100,A05,C&W-L2,R,S1,complete,3
+CIFAR-100,A05,C&W-L2,R,S2,complete,3
+CIFAR-100,A05,C&W-L2,R,S3,complete,3
+CIFAR-100,A05,C&W-L2,R,S4,complete,3
+CIFAR-100,A05,C&W-L2,R,S5,complete,3
+CIFAR-100,A06,SparseFool,U,S1,complete,3
+CIFAR-100,A06,SparseFool,U,S2,complete,3
+CIFAR-100,A06,SparseFool,U,S3,complete,3
+CIFAR-100,A06,SparseFool,U,S4,complete,3
+CIFAR-100,A06,SparseFool,U,S5,complete,3
+CIFAR-100,A06,SparseFool,T,S1,complete,3
+CIFAR-100,A06,SparseFool,T,S2,complete,3
+CIFAR-100,A06,SparseFool,T,S3,complete,3
+CIFAR-100,A06,SparseFool,T,S4,complete,3
+CIFAR-100,A06,SparseFool,T,S5,complete,3
+CIFAR-100,A06,SparseFool,R,S1,complete,3
+CIFAR-100,A06,SparseFool,R,S2,complete,3
+CIFAR-100,A06,SparseFool,R,S3,complete,3
+CIFAR-100,A06,SparseFool,R,S4,complete,3
+CIFAR-100,A06,SparseFool,R,S5,complete,3
+CIFAR-100,A07,Square Attack,U,S1,complete,3
+CIFAR-100,A07,Square Attack,U,S2,complete,3
+CIFAR-100,A07,Square Attack,U,S3,complete,3
+CIFAR-100,A07,Square Attack,U,S4,complete,3
+CIFAR-100,A07,Square Attack,U,S5,complete,3
+CIFAR-100,A07,Square Attack,T,S1,complete,3
+CIFAR-100,A07,Square Attack,T,S2,complete,3
+CIFAR-100,A07,Square Attack,T,S3,complete,3
+CIFAR-100,A07,Square Attack,T,S4,complete,3
+CIFAR-100,A07,Square Attack,T,S5,complete,3
+CIFAR-100,A07,Square Attack,R,S1,complete,3
+CIFAR-100,A07,Square Attack,R,S2,complete,3
+CIFAR-100,A07,Square Attack,R,S3,complete,3
+CIFAR-100,A07,Square Attack,R,S4,complete,3
+CIFAR-100,A07,Square Attack,R,S5,complete,3
+CIFAR-100,A08,HopSkipJump,U,S1,complete,3
+CIFAR-100,A08,HopSkipJump,U,S2,complete,3
+CIFAR-100,A08,HopSkipJump,U,S3,complete,3
+CIFAR-100,A08,HopSkipJump,U,S4,complete,3
+CIFAR-100,A08,HopSkipJump,U,S5,complete,3
+CIFAR-100,A08,HopSkipJump,T,S1,complete,3
+CIFAR-100,A08,HopSkipJump,T,S2,complete,3
+CIFAR-100,A08,HopSkipJump,T,S3,complete,3
+CIFAR-100,A08,HopSkipJump,T,S4,complete,3
+CIFAR-100,A08,HopSkipJump,T,S5,complete,3
+CIFAR-100,A08,HopSkipJump,R,S1,complete,3
+CIFAR-100,A08,HopSkipJump,R,S2,complete,3
+CIFAR-100,A08,HopSkipJump,R,S3,complete,3
+CIFAR-100,A08,HopSkipJump,R,S4,complete,3
+CIFAR-100,A08,HopSkipJump,R,S5,complete,3

@@ -1,0 +1,55 @@
+﻿dataset,method_code,goal,method,access,norm,mode,records,successes,success_pct,accepted_correct,accepted_wrong,rejected,over_budget_or_none,target_top1
+MNIST,A01,T,FGSM,white-box,linf,fixed,600,2,0.33,574,26,0,0,2
+MNIST,A01,U,FGSM,white-box,linf,fixed,600,36,6.0,564,36,0,0,
+MNIST,A02,T,PGD,white-box,linf,fixed,600,34,5.67,549,51,0,0,34
+MNIST,A02,U,PGD,white-box,linf,fixed,600,97,16.17,503,97,0,0,
+MNIST,IFGSM,T,I-FGSM,white-box,linf,fixed,600,18,3.0,573,27,0,0,18
+MNIST,IFGSM,U,I-FGSM,white-box,linf,fixed,600,55,9.17,545,55,0,0,
+MNIST,A03,T,MI-FGSM,white-box,linf,fixed,600,10,1.67,571,29,0,0,10
+MNIST,A03,U,MI-FGSM,white-box,linf,fixed,600,50,8.33,550,50,0,0,
+MNIST,A04,T,DeepFool,white-box,l2,threshold,600,49,8.17,2,52,0,546,49
+MNIST,A04,U,DeepFool,white-box,l2,threshold,600,119,19.83,0,119,0,481,
+MNIST,A05,T,C&W-L2,white-box,l2,threshold,600,14,2.33,0,14,0,586,14
+MNIST,A05,U,C&W-L2,white-box,l2,threshold,600,63,10.5,0,63,0,537,
+MNIST,A06,T,SparseFool,white-box,l0_pixel,threshold,600,17,2.83,0,17,0,583,17
+MNIST,A06,U,SparseFool,white-box,l0_pixel,threshold,600,81,13.5,0,81,0,519,
+MNIST,A07,T,Square Attack,score black-box,linf,fixed,600,16,2.67,521,79,0,0,16
+MNIST,A07,U,Square Attack,score black-box,linf,fixed,600,120,20.0,480,120,0,0,
+MNIST,A08,T,HopSkipJump,label black-box,l2,threshold,600,24,4.0,0,24,0,576,24
+MNIST,A08,U,HopSkipJump,label black-box,l2,threshold,600,246,41.0,0,246,0,354,
+CIFAR-10,A01,T,FGSM,white-box,linf,fixed,490,108,22.04,260,230,0,0,108
+CIFAR-10,A01,U,FGSM,white-box,linf,fixed,490,302,61.63,188,302,0,0,
+CIFAR-10,A02,T,PGD,white-box,linf,fixed,490,273,55.71,184,306,0,0,273
+CIFAR-10,A02,U,PGD,white-box,linf,fixed,490,383,78.16,107,383,0,0,
+CIFAR-10,IFGSM,T,I-FGSM,white-box,linf,fixed,490,256,52.24,199,291,0,0,256
+CIFAR-10,IFGSM,U,I-FGSM,white-box,linf,fixed,490,363,74.08,127,363,0,0,
+CIFAR-10,A03,T,MI-FGSM,white-box,linf,fixed,490,247,50.41,200,290,0,0,247
+CIFAR-10,A03,U,MI-FGSM,white-box,linf,fixed,490,360,73.47,130,360,0,0,
+CIFAR-10,A04,T,DeepFool,white-box,l2,threshold,490,246,50.2,0,246,0,244,246
+CIFAR-10,A04,U,DeepFool,white-box,l2,threshold,490,369,75.31,0,369,0,121,
+CIFAR-10,A05,T,C&W-L2,white-box,l2,threshold,490,391,79.8,0,391,0,99,391
+CIFAR-10,A05,U,C&W-L2,white-box,l2,threshold,490,452,92.24,0,452,0,38,
+CIFAR-10,A06,T,SparseFool,white-box,l0_pixel,threshold,490,41,8.37,0,41,0,449,41
+CIFAR-10,A06,U,SparseFool,white-box,l0_pixel,threshold,490,153,31.22,0,153,0,337,
+CIFAR-10,A07,T,Square Attack,score black-box,linf,fixed,490,119,24.29,259,231,0,0,119
+CIFAR-10,A07,U,Square Attack,score black-box,linf,fixed,490,316,64.49,174,316,0,0,
+CIFAR-10,A08,T,HopSkipJump,label black-box,l2,threshold,490,69,14.08,0,69,0,421,69
+CIFAR-10,A08,U,HopSkipJump,label black-box,l2,threshold,490,273,55.71,0,273,0,217,
+CIFAR-100,A01,T,FGSM,white-box,linf,fixed,3155,220,6.97,1184,1971,0,0,220
+CIFAR-100,A01,U,FGSM,white-box,linf,fixed,3155,2542,80.57,613,2542,0,0,
+CIFAR-100,A02,T,PGD,white-box,linf,fixed,3155,1579,50.05,1246,1909,0,0,1579
+CIFAR-100,A02,U,PGD,white-box,linf,fixed,3155,2812,89.13,343,2812,0,0,
+CIFAR-100,IFGSM,T,I-FGSM,white-box,linf,fixed,3155,1487,47.13,1223,1932,0,0,1487
+CIFAR-100,IFGSM,U,I-FGSM,white-box,linf,fixed,3155,2762,87.54,393,2762,0,0,
+CIFAR-100,A03,T,MI-FGSM,white-box,linf,fixed,3155,1395,44.22,1065,2090,0,0,1395
+CIFAR-100,A03,U,MI-FGSM,white-box,linf,fixed,3155,2736,86.72,419,2736,0,0,
+CIFAR-100,A04,T,DeepFool,white-box,l2,threshold,3155,1997,63.3,1,2021,0,1133,1997
+CIFAR-100,A04,U,DeepFool,white-box,l2,threshold,3155,2993,94.87,0,2993,0,162,
+CIFAR-100,A05,T,C&W-L2,white-box,l2,threshold,3155,2312,73.28,0,2312,0,843,2312
+CIFAR-100,A05,U,C&W-L2,white-box,l2,threshold,3155,3043,96.45,0,3043,0,112,
+CIFAR-100,A06,T,SparseFool,white-box,l0_pixel,threshold,3155,109,3.45,0,109,0,3046,109
+CIFAR-100,A06,U,SparseFool,white-box,l0_pixel,threshold,3155,1368,43.36,0,1368,0,1787,
+CIFAR-100,A07,T,Square Attack,score black-box,linf,fixed,3155,294,9.32,1405,1750,0,0,294
+CIFAR-100,A07,U,Square Attack,score black-box,linf,fixed,3155,2480,78.61,675,2480,0,0,
+CIFAR-100,A08,T,HopSkipJump,label black-box,l2,threshold,3155,43,1.36,0,43,0,3112,43
+CIFAR-100,A08,U,HopSkipJump,label black-box,l2,threshold,3155,2092,66.31,0,2092,0,1063,

@@ -1,0 +1,244 @@
+﻿dataset,goal,method,level,reason,count,M
+MNIST,U,FGSM,S5,达成,13,284
+MNIST,U,FGSM,S5,仍被正确接受,118,284
+MNIST,U,FGSM,S5,误入其他类,0,284
+MNIST,U,FGSM,S5,误分但未拒识,0,284
+MNIST,U,FGSM,S5,被拒识,153,284
+MNIST,U,FGSM,S5,最高类为目标但被拒识,0,284
+MNIST,U,FGSM,S5,越界,0,284
+MNIST,U,FGSM,S5,超时无候选,0,284
+MNIST,U,FGSM,S5,无有效候选,0,284
+MNIST,U,PGD,S5,达成,87,284
+MNIST,U,PGD,S5,仍被正确接受,48,284
+MNIST,U,PGD,S5,误入其他类,0,284
+MNIST,U,PGD,S5,误分但未拒识,0,284
+MNIST,U,PGD,S5,被拒识,149,284
+MNIST,U,PGD,S5,最高类为目标但被拒识,0,284
+MNIST,U,PGD,S5,越界,0,284
+MNIST,U,PGD,S5,超时无候选,0,284
+MNIST,U,PGD,S5,无有效候选,0,284
+MNIST,U,I-FGSM,S5,达成,29,284
+MNIST,U,I-FGSM,S5,仍被正确接受,101,284
+MNIST,U,I-FGSM,S5,误入其他类,0,284
+MNIST,U,I-FGSM,S5,误分但未拒识,0,284
+MNIST,U,I-FGSM,S5,被拒识,154,284
+MNIST,U,I-FGSM,S5,最高类为目标但被拒识,0,284
+MNIST,U,I-FGSM,S5,越界,0,284
+MNIST,U,I-FGSM,S5,超时无候选,0,284
+MNIST,U,I-FGSM,S5,无有效候选,0,284
+MNIST,U,MI-FGSM,S5,达成,24,284
+MNIST,U,MI-FGSM,S5,仍被正确接受,116,284
+MNIST,U,MI-FGSM,S5,误入其他类,0,284
+MNIST,U,MI-FGSM,S5,误分但未拒识,0,284
+MNIST,U,MI-FGSM,S5,被拒识,144,284
+MNIST,U,MI-FGSM,S5,最高类为目标但被拒识,0,284
+MNIST,U,MI-FGSM,S5,越界,0,284
+MNIST,U,MI-FGSM,S5,超时无候选,0,284
+MNIST,U,MI-FGSM,S5,无有效候选,0,284
+MNIST,U,DeepFool,S5,达成,3,284
+MNIST,U,DeepFool,S5,仍被正确接受,0,284
+MNIST,U,DeepFool,S5,误入其他类,0,284
+MNIST,U,DeepFool,S5,误分但未拒识,0,284
+MNIST,U,DeepFool,S5,被拒识,97,284
+MNIST,U,DeepFool,S5,最高类为目标但被拒识,0,284
+MNIST,U,DeepFool,S5,越界,184,284
+MNIST,U,DeepFool,S5,超时无候选,0,284
+MNIST,U,DeepFool,S5,无有效候选,0,284
+MNIST,U,C&W-L2,S5,达成,18,284
+MNIST,U,C&W-L2,S5,仍被正确接受,0,284
+MNIST,U,C&W-L2,S5,误入其他类,0,284
+MNIST,U,C&W-L2,S5,误分但未拒识,0,284
+MNIST,U,C&W-L2,S5,被拒识,0,284
+MNIST,U,C&W-L2,S5,最高类为目标但被拒识,0,284
+MNIST,U,C&W-L2,S5,越界,25,284
+MNIST,U,C&W-L2,S5,超时无候选,0,284
+MNIST,U,C&W-L2,S5,无有效候选,241,284
+MNIST,U,SparseFool,S5,达成,83,284
+MNIST,U,SparseFool,S5,仍被正确接受,0,284
+MNIST,U,SparseFool,S5,误入其他类,0,284
+MNIST,U,SparseFool,S5,误分但未拒识,0,284
+MNIST,U,SparseFool,S5,被拒识,0,284
+MNIST,U,SparseFool,S5,最高类为目标但被拒识,0,284
+MNIST,U,SparseFool,S5,越界,145,284
+MNIST,U,SparseFool,S5,超时无候选,0,284
+MNIST,U,SparseFool,S5,无有效候选,56,284
+MNIST,U,Square Attack,S5,达成,187,284
+MNIST,U,Square Attack,S5,仍被正确接受,26,284
+MNIST,U,Square Attack,S5,误入其他类,0,284
+MNIST,U,Square Attack,S5,误分但未拒识,0,284
+MNIST,U,Square Attack,S5,被拒识,71,284
+MNIST,U,Square Attack,S5,最高类为目标但被拒识,0,284
+MNIST,U,Square Attack,S5,越界,0,284
+MNIST,U,Square Attack,S5,超时无候选,0,284
+MNIST,U,Square Attack,S5,无有效候选,0,284
+MNIST,U,HopSkipJump,S5,达成,84,284
+MNIST,U,HopSkipJump,S5,仍被正确接受,0,284
+MNIST,U,HopSkipJump,S5,误入其他类,0,284
+MNIST,U,HopSkipJump,S5,误分但未拒识,0,284
+MNIST,U,HopSkipJump,S5,被拒识,0,284
+MNIST,U,HopSkipJump,S5,最高类为目标但被拒识,0,284
+MNIST,U,HopSkipJump,S5,越界,43,284
+MNIST,U,HopSkipJump,S5,超时无候选,0,284
+MNIST,U,HopSkipJump,S5,无有效候选,157,284
+MNIST,T,FGSM,S5,达成,0,284
+MNIST,T,FGSM,S5,仍被正确接受,140,284
+MNIST,T,FGSM,S5,误入其他类,11,284
+MNIST,T,FGSM,S5,误分但未拒识,0,284
+MNIST,T,FGSM,S5,被拒识,130,284
+MNIST,T,FGSM,S5,最高类为目标但被拒识,3,284
+MNIST,T,FGSM,S5,越界,0,284
+MNIST,T,FGSM,S5,超时无候选,0,284
+MNIST,T,FGSM,S5,无有效候选,0,284
+MNIST,T,PGD,S5,达成,18,284
+MNIST,T,PGD,S5,仍被正确接受,53,284
+MNIST,T,PGD,S5,误入其他类,1,284
+MNIST,T,PGD,S5,误分但未拒识,0,284
+MNIST,T,PGD,S5,被拒识,159,284
+MNIST,T,PGD,S5,最高类为目标但被拒识,53,284
+MNIST,T,PGD,S5,越界,0,284
+MNIST,T,PGD,S5,超时无候选,0,284
+MNIST,T,PGD,S5,无有效候选,0,284
+MNIST,T,I-FGSM,S5,达成,7,284
+MNIST,T,I-FGSM,S5,仍被正确接受,112,284
+MNIST,T,I-FGSM,S5,误入其他类,1,284
+MNIST,T,I-FGSM,S5,误分但未拒识,0,284
+MNIST,T,I-FGSM,S5,被拒识,140,284
+MNIST,T,I-FGSM,S5,最高类为目标但被拒识,24,284
+MNIST,T,I-FGSM,S5,越界,0,284
+MNIST,T,I-FGSM,S5,超时无候选,0,284
+MNIST,T,I-FGSM,S5,无有效候选,0,284
+MNIST,T,MI-FGSM,S5,达成,1,284
+MNIST,T,MI-FGSM,S5,仍被正确接受,120,284
+MNIST,T,MI-FGSM,S5,误入其他类,2,284
+MNIST,T,MI-FGSM,S5,误分但未拒识,0,284
+MNIST,T,MI-FGSM,S5,被拒识,143,284
+MNIST,T,MI-FGSM,S5,最高类为目标但被拒识,18,284
+MNIST,T,MI-FGSM,S5,越界,0,284
+MNIST,T,MI-FGSM,S5,超时无候选,0,284
+MNIST,T,MI-FGSM,S5,无有效候选,0,284
+MNIST,T,DeepFool,S5,达成,32,284
+MNIST,T,DeepFool,S5,仍被正确接受,0,284
+MNIST,T,DeepFool,S5,误入其他类,0,284
+MNIST,T,DeepFool,S5,误分但未拒识,0,284
+MNIST,T,DeepFool,S5,被拒识,2,284
+MNIST,T,DeepFool,S5,最高类为目标但被拒识,14,284
+MNIST,T,DeepFool,S5,越界,236,284
+MNIST,T,DeepFool,S5,超时无候选,0,284
+MNIST,T,DeepFool,S5,无有效候选,0,284
+MNIST,T,C&W-L2,S5,达成,2,284
+MNIST,T,C&W-L2,S5,仍被正确接受,0,284
+MNIST,T,C&W-L2,S5,误入其他类,0,284
+MNIST,T,C&W-L2,S5,误分但未拒识,0,284
+MNIST,T,C&W-L2,S5,被拒识,0,284
+MNIST,T,C&W-L2,S5,最高类为目标但被拒识,0,284
+MNIST,T,C&W-L2,S5,越界,7,284
+MNIST,T,C&W-L2,S5,超时无候选,0,284
+MNIST,T,C&W-L2,S5,无有效候选,275,284
+MNIST,T,SparseFool,S5,达成,11,284
+MNIST,T,SparseFool,S5,仍被正确接受,0,284
+MNIST,T,SparseFool,S5,误入其他类,0,284
+MNIST,T,SparseFool,S5,误分但未拒识,0,284
+MNIST,T,SparseFool,S5,被拒识,0,284
+MNIST,T,SparseFool,S5,最高类为目标但被拒识,0,284
+MNIST,T,SparseFool,S5,越界,145,284
+MNIST,T,SparseFool,S5,超时无候选,0,284
+MNIST,T,SparseFool,S5,无有效候选,128,284
+MNIST,T,Square Attack,S5,达成,22,284
+MNIST,T,Square Attack,S5,仍被正确接受,31,284
+MNIST,T,Square Attack,S5,误入其他类,0,284
+MNIST,T,Square Attack,S5,误分但未拒识,0,284
+MNIST,T,Square Attack,S5,被拒识,210,284
+MNIST,T,Square Attack,S5,最高类为目标但被拒识,21,284
+MNIST,T,Square Attack,S5,越界,0,284
+MNIST,T,Square Attack,S5,超时无候选,0,284
+MNIST,T,Square Attack,S5,无有效候选,0,284
+MNIST,T,HopSkipJump,S5,达成,2,284
+MNIST,T,HopSkipJump,S5,仍被正确接受,0,284
+MNIST,T,HopSkipJump,S5,误入其他类,0,284
+MNIST,T,HopSkipJump,S5,误分但未拒识,0,284
+MNIST,T,HopSkipJump,S5,被拒识,0,284
+MNIST,T,HopSkipJump,S5,最高类为目标但被拒识,0,284
+MNIST,T,HopSkipJump,S5,越界,8,284
+MNIST,T,HopSkipJump,S5,超时无候选,0,284
+MNIST,T,HopSkipJump,S5,无有效候选,274,284
+MNIST,R,FGSM,S5,达成,153,284
+MNIST,R,FGSM,S5,仍被正确接受,118,284
+MNIST,R,FGSM,S5,误入其他类,0,284
+MNIST,R,FGSM,S5,误分但未拒识,13,284
+MNIST,R,FGSM,S5,被拒识,0,284
+MNIST,R,FGSM,S5,最高类为目标但被拒识,0,284
+MNIST,R,FGSM,S5,越界,0,284
+MNIST,R,FGSM,S5,超时无候选,0,284
+MNIST,R,FGSM,S5,无有效候选,0,284
+MNIST,R,PGD,S5,达成,224,284
+MNIST,R,PGD,S5,仍被正确接受,55,284
+MNIST,R,PGD,S5,误入其他类,0,284
+MNIST,R,PGD,S5,误分但未拒识,5,284
+MNIST,R,PGD,S5,被拒识,0,284
+MNIST,R,PGD,S5,最高类为目标但被拒识,0,284
+MNIST,R,PGD,S5,越界,0,284
+MNIST,R,PGD,S5,超时无候选,0,284
+MNIST,R,PGD,S5,无有效候选,0,284
+MNIST,R,I-FGSM,S5,达成,182,284
+MNIST,R,I-FGSM,S5,仍被正确接受,101,284
+MNIST,R,I-FGSM,S5,误入其他类,0,284
+MNIST,R,I-FGSM,S5,误分但未拒识,1,284
+MNIST,R,I-FGSM,S5,被拒识,0,284
+MNIST,R,I-FGSM,S5,最高类为目标但被拒识,0,284
+MNIST,R,I-FGSM,S5,越界,0,284
+MNIST,R,I-FGSM,S5,超时无候选,0,284
+MNIST,R,I-FGSM,S5,无有效候选,0,284
+MNIST,R,MI-FGSM,S5,达成,169,284
+MNIST,R,MI-FGSM,S5,仍被正确接受,115,284
+MNIST,R,MI-FGSM,S5,误入其他类,0,284
+MNIST,R,MI-FGSM,S5,误分但未拒识,0,284
+MNIST,R,MI-FGSM,S5,被拒识,0,284
+MNIST,R,MI-FGSM,S5,最高类为目标但被拒识,0,284
+MNIST,R,MI-FGSM,S5,越界,0,284
+MNIST,R,MI-FGSM,S5,超时无候选,0,284
+MNIST,R,MI-FGSM,S5,无有效候选,0,284
+MNIST,R,DeepFool,S5,达成,252,284
+MNIST,R,DeepFool,S5,仍被正确接受,8,284
+MNIST,R,DeepFool,S5,误入其他类,0,284
+MNIST,R,DeepFool,S5,误分但未拒识,0,284
+MNIST,R,DeepFool,S5,被拒识,0,284
+MNIST,R,DeepFool,S5,最高类为目标但被拒识,0,284
+MNIST,R,DeepFool,S5,越界,24,284
+MNIST,R,DeepFool,S5,超时无候选,0,284
+MNIST,R,DeepFool,S5,无有效候选,0,284
+MNIST,R,C&W-L2,S5,达成,151,284
+MNIST,R,C&W-L2,S5,仍被正确接受,0,284
+MNIST,R,C&W-L2,S5,误入其他类,0,284
+MNIST,R,C&W-L2,S5,误分但未拒识,0,284
+MNIST,R,C&W-L2,S5,被拒识,0,284
+MNIST,R,C&W-L2,S5,最高类为目标但被拒识,0,284
+MNIST,R,C&W-L2,S5,越界,20,284
+MNIST,R,C&W-L2,S5,超时无候选,0,284
+MNIST,R,C&W-L2,S5,无有效候选,113,284
+MNIST,R,SparseFool,S5,达成,238,284
+MNIST,R,SparseFool,S5,仍被正确接受,0,284
+MNIST,R,SparseFool,S5,误入其他类,0,284
+MNIST,R,SparseFool,S5,误分但未拒识,0,284
+MNIST,R,SparseFool,S5,被拒识,0,284
+MNIST,R,SparseFool,S5,最高类为目标但被拒识,0,284
+MNIST,R,SparseFool,S5,越界,13,284
+MNIST,R,SparseFool,S5,超时无候选,0,284
+MNIST,R,SparseFool,S5,无有效候选,33,284
+MNIST,R,Square Attack,S5,达成,253,284
+MNIST,R,Square Attack,S5,仍被正确接受,31,284
+MNIST,R,Square Attack,S5,误入其他类,0,284
+MNIST,R,Square Attack,S5,误分但未拒识,0,284
+MNIST,R,Square Attack,S5,被拒识,0,284
+MNIST,R,Square Attack,S5,最高类为目标但被拒识,0,284
+MNIST,R,Square Attack,S5,越界,0,284
+MNIST,R,Square Attack,S5,超时无候选,0,284
+MNIST,R,Square Attack,S5,无有效候选,0,284
+MNIST,R,HopSkipJump,S5,达成,271,284
+MNIST,R,HopSkipJump,S5,仍被正确接受,0,284
+MNIST,R,HopSkipJump,S5,误入其他类,0,284
+MNIST,R,HopSkipJump,S5,误分但未拒识,0,284
+MNIST,R,HopSkipJump,S5,被拒识,0,284
+MNIST,R,HopSkipJump,S5,最高类为目标但被拒识,0,284
+MNIST,R,HopSkipJump,S5,越界,13,284
+MNIST,R,HopSkipJump,S5,超时无候选,0,284
+MNIST,R,HopSkipJump,S5,无有效候选,0,284

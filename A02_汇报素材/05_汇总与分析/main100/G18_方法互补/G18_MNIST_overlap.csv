@@ -1,0 +1,7 @@
+﻿dataset,goal,level,method_a,method_b,both,only_a,only_b,neither,union,n,same_norm
+MNIST,U,S5,PGD,MI-FGSM,18,69,6,191,93,284,True
+MNIST,U,S5,PGD,Square Attack,84,3,103,94,190,284,True
+MNIST,U,S5,PGD,I-FGSM,23,64,6,191,93,284,True
+MNIST,U,S5,DeepFool,C&W-L2,2,1,16,265,19,284,True
+MNIST,U,S5,C&W-L2,HopSkipJump,5,13,79,187,97,284,True
+MNIST,U,S5,DeepFool,HopSkipJump,1,2,83,198,86,284,True

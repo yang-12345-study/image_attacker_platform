@@ -1,0 +1,160 @@
+﻿figure_no,figure,path,data,caption,source,simulated
+1,MNIST_mosaic_per_class,02_样本清单\MNIST_mosaic_per_class.png,,,,否
+2,MNIST_mosaic_main100,02_样本清单\MNIST_mosaic_main100.png,,,,否
+3,G15_MNIST_clean_threshold,05_汇总与分析\G15_阈值敏感性\G15_MNIST_clean_threshold.png,G15_MNIST_clean_threshold.csv,MNIST 三个模型在完整测试集上的阈值曲线,clean_scores_*.npz,否
+4,CIFAR-10_mosaic_per_class,02_样本清单\CIFAR-10_mosaic_per_class.png,,,,否
+5,CIFAR-10_mosaic_main100,02_样本清单\CIFAR-10_mosaic_main100.png,,,,否
+6,G15_CIFAR-10_clean_threshold,05_汇总与分析\G15_阈值敏感性\G15_CIFAR-10_clean_threshold.png,G15_CIFAR-10_clean_threshold.csv,CIFAR-10 三个模型在完整测试集上的阈值曲线,clean_scores_*.npz,否
+7,CIFAR-100_mosaic_all_classes,02_样本清单\CIFAR-100_mosaic_all_classes.png,,,,否
+8,CIFAR-100_mosaic_excerpt,02_样本清单\CIFAR-100_mosaic_excerpt.png,,,,否
+9,G15_CIFAR-100_clean_threshold,05_汇总与分析\G15_阈值敏感性\G15_CIFAR-100_clean_threshold.png,G15_CIFAR-100_clean_threshold.csv,CIFAR-100 三个模型在完整测试集上的阈值曲线,clean_scores_*.npz,否
+10,MNIST_training_curves,01_环境与模型\MNIST_training_curves.png,MNIST_training_curves.csv,MNIST 三模型训练曲线,history.json,否
+11,CIFAR-10_training_curves,01_环境与模型\CIFAR-10_training_curves.png,CIFAR-10_training_curves.csv,CIFAR-10 三模型训练曲线,history.json,否
+12,CIFAR-100_training_curves,01_环境与模型\CIFAR-100_training_curves.png,CIFAR-100_training_curves.csv,CIFAR-100 三模型训练曲线,history.json,否
+13,P0-04_architecture,01_环境与模型\P0-04_architecture.png,,系统架构图,materials/m02_diagrams.py,否
+14,P0-04_sequence,01_环境与模型\P0-04_sequence.png,,任务时序图,materials/m02_diagrams.py,否
+15,P0-04_data_relations,01_环境与模型\P0-04_data_relations.png,,数据表关系图,materials/m02_diagrams.py,否
+16,G14_noise_vs_attacks,05_汇总与分析\main100\G14_噪声对照\G14_noise_vs_attacks.png,G14_noise_vs_attacks.csv,随机噪声对照,G14_noise_raw.csv,否
+17,G19_ablation,05_汇总与分析\main100\G19_过程与消融\G19_ablation.png,G19_ablation.csv,迭代、动量、C&W 步数消融,G19_ablation_raw.csv,否
+18,G02_MNIST_coverage_asr,05_汇总与分析\accept40\G02_覆盖矩阵\G02_MNIST_coverage_asr.png,G02_MNIST_coverage_asr.csv,MNIST 方法 × U/T/R × 5 档完成状态与 ASR,P0-06_config_ledger_405.csv,否
+19,G02_CIFAR-10_coverage_asr,05_汇总与分析\accept40\G02_覆盖矩阵\G02_CIFAR-10_coverage_asr.png,G02_CIFAR-10_coverage_asr.csv,CIFAR-10 方法 × U/T/R × 5 档完成状态与 ASR,P0-06_config_ledger_405.csv,否
+20,G02_CIFAR-100_coverage_asr,05_汇总与分析\accept40\G02_覆盖矩阵\G02_CIFAR-100_coverage_asr.png,G02_CIFAR-100_coverage_asr.csv,CIFAR-100 方法 × U/T/R × 5 档完成状态与 ASR,P0-06_config_ledger_405.csv,否
+21,G03_MNIST_strength,05_汇总与分析\accept40\G03_强度曲线\G03_MNIST_strength.png,G03_MNIST_strength.csv,MNIST 各方法五档 ASR,summary_pooled_models.csv,否
+22,G03_CIFAR-10_strength,05_汇总与分析\accept40\G03_强度曲线\G03_CIFAR-10_strength.png,G03_CIFAR-10_strength.csv,CIFAR-10 各方法五档 ASR,summary_pooled_models.csv,否
+23,G03_CIFAR-100_strength,05_汇总与分析\accept40\G03_强度曲线\G03_CIFAR-100_strength.png,G03_CIFAR-100_strength.csv,CIFAR-100 各方法五档 ASR,summary_pooled_models.csv,否
+24,G04_MNIST_U_outcomes,05_汇总与分析\accept40\G04_决策构成\G04_MNIST_U_outcomes.png,G04_MNIST_U_outcomes.csv,MNIST U 各档决策构成,records.csv,否
+25,G04_MNIST_T_outcomes,05_汇总与分析\accept40\G04_决策构成\G04_MNIST_T_outcomes.png,G04_MNIST_T_outcomes.csv,MNIST T 各档决策构成,records.csv,否
+26,G04_MNIST_R_outcomes,05_汇总与分析\accept40\G04_决策构成\G04_MNIST_R_outcomes.png,G04_MNIST_R_outcomes.csv,MNIST R 各档决策构成,records.csv,否
+27,G04_CIFAR-10_U_outcomes,05_汇总与分析\accept40\G04_决策构成\G04_CIFAR-10_U_outcomes.png,G04_CIFAR-10_U_outcomes.csv,CIFAR-10 U 各档决策构成,records.csv,否
+28,G04_CIFAR-10_T_outcomes,05_汇总与分析\accept40\G04_决策构成\G04_CIFAR-10_T_outcomes.png,G04_CIFAR-10_T_outcomes.csv,CIFAR-10 T 各档决策构成,records.csv,否
+29,G04_CIFAR-10_R_outcomes,05_汇总与分析\accept40\G04_决策构成\G04_CIFAR-10_R_outcomes.png,G04_CIFAR-10_R_outcomes.csv,CIFAR-10 R 各档决策构成,records.csv,否
+30,G04_CIFAR-100_U_outcomes,05_汇总与分析\accept40\G04_决策构成\G04_CIFAR-100_U_outcomes.png,G04_CIFAR-100_U_outcomes.csv,CIFAR-100 U 各档决策构成,records.csv,否
+31,G04_CIFAR-100_T_outcomes,05_汇总与分析\accept40\G04_决策构成\G04_CIFAR-100_T_outcomes.png,G04_CIFAR-100_T_outcomes.csv,CIFAR-100 T 各档决策构成,records.csv,否
+32,G04_CIFAR-100_R_outcomes,05_汇总与分析\accept40\G04_决策构成\G04_CIFAR-100_R_outcomes.png,G04_CIFAR-100_R_outcomes.csv,CIFAR-100 R 各档决策构成,records.csv,否
+33,G05_MNIST_methods_S5,05_汇总与分析\accept40\G05_算法对比\G05_MNIST_methods_S5.png,G05_MNIST_methods_S5.csv,MNIST S5 各模型方法对比,summary.csv,否
+34,G05_CIFAR-10_methods_S5,05_汇总与分析\accept40\G05_算法对比\G05_CIFAR-10_methods_S5.png,G05_CIFAR-10_methods_S5.csv,CIFAR-10 S5 各模型方法对比,summary.csv,否
+35,G05_CIFAR-100_methods_S5,05_汇总与分析\accept40\G05_算法对比\G05_CIFAR-100_methods_S5.png,G05_CIFAR-100_methods_S5.csv,CIFAR-100 S5 各模型方法对比,summary.csv,否
+36,G06_goals_S5_heatmap,05_汇总与分析\accept40\G06_目标对比\G06_goals_S5_heatmap.png,G06_goals_S5_heatmap.csv,三数据集 U/T/R S5 ASR 热力图,summary_pooled_models.csv,否
+37,G07_U_datasets,05_汇总与分析\accept40\G07_数据集一致性\G07_U_datasets.png,G07_U_datasets.csv,U 三数据集对照,summary.csv,否
+38,G07_T_datasets,05_汇总与分析\accept40\G07_数据集一致性\G07_T_datasets.png,G07_T_datasets.csv,T 三数据集对照,summary.csv,否
+39,G07_R_datasets,05_汇总与分析\accept40\G07_数据集一致性\G07_R_datasets.png,G07_R_datasets.csv,R 三数据集对照,summary.csv,否
+40,G08_cost_vs_asr_U,05_汇总与分析\accept40\G08_CPU成本\G08_cost_vs_asr_U.png,G08_cost_vs_asr_U.csv,U 目标耗时与 ASR,runs.csv,否
+41,G09_queries,05_汇总与分析\accept40\G09_查询成本\G09_queries.png,G09_queries.csv,黑盒查询成本,runs.csv,否
+42,G10_MNIST_A02_U_S3,05_汇总与分析\accept40\G10_混淆矩阵\G10_MNIST_A02_U_S3.png,,MNIST PGD 混淆矩阵,records.csv,否
+43,G10_MNIST_A05_U_S3,05_汇总与分析\accept40\G10_混淆矩阵\G10_MNIST_A05_U_S3.png,,MNIST C&W-L2 混淆矩阵,records.csv,否
+44,G10_MNIST_A07_U_S3,05_汇总与分析\accept40\G10_混淆矩阵\G10_MNIST_A07_U_S3.png,,MNIST Square Attack 混淆矩阵,records.csv,否
+45,G10_CIFAR-10_A02_U_S3,05_汇总与分析\accept40\G10_混淆矩阵\G10_CIFAR-10_A02_U_S3.png,,CIFAR-10 PGD 混淆矩阵,records.csv,否
+46,G10_CIFAR-10_A05_U_S3,05_汇总与分析\accept40\G10_混淆矩阵\G10_CIFAR-10_A05_U_S3.png,,CIFAR-10 C&W-L2 混淆矩阵,records.csv,否
+47,G10_CIFAR-10_A07_U_S3,05_汇总与分析\accept40\G10_混淆矩阵\G10_CIFAR-10_A07_U_S3.png,,CIFAR-10 Square Attack 混淆矩阵,records.csv,否
+48,G10_CIFAR-100_A02_U_S3,05_汇总与分析\accept40\G10_混淆矩阵\G10_CIFAR-100_A02_U_S3.png,,CIFAR-100 PGD 混淆矩阵,records.csv,否
+49,G10_CIFAR-100_A05_U_S3,05_汇总与分析\accept40\G10_混淆矩阵\G10_CIFAR-100_A05_U_S3.png,,CIFAR-100 C&W-L2 混淆矩阵,records.csv,否
+50,G10_CIFAR-100_A07_U_S3,05_汇总与分析\accept40\G10_混淆矩阵\G10_CIFAR-100_A07_U_S3.png,,CIFAR-100 Square Attack 混淆矩阵,records.csv,否
+51,G11_MNIST_targeted,05_汇总与分析\accept40\G11_定向成功\G11_MNIST_targeted.png,G11_MNIST_targeted.csv,MNIST 定向成功,records.csv,否
+52,G11_CIFAR-10_targeted,05_汇总与分析\accept40\G11_定向成功\G11_CIFAR-10_targeted.png,G11_CIFAR-10_targeted.csv,CIFAR-10 定向成功,records.csv,否
+53,G11_CIFAR-100_targeted,05_汇总与分析\accept40\G11_定向成功\G11_CIFAR-100_targeted.png,G11_CIFAR-100_targeted.csv,CIFAR-100 定向成功,records.csv,否
+54,G12_MNIST_U_distortion,05_汇总与分析\accept40\G12_实际改动\G12_MNIST_U_distortion.png,G12_MNIST_U_distortion.csv,MNIST 实际改动量,records.csv,否
+55,G12_CIFAR-10_U_distortion,05_汇总与分析\accept40\G12_实际改动\G12_CIFAR-10_U_distortion.png,G12_CIFAR-10_U_distortion.csv,CIFAR-10 实际改动量,records.csv,否
+56,G12_CIFAR-100_U_distortion,05_汇总与分析\accept40\G12_实际改动\G12_CIFAR-100_U_distortion.png,G12_CIFAR-100_U_distortion.csv,CIFAR-100 实际改动量,records.csv,否
+57,G13_MNIST_reasons_S5,05_汇总与分析\accept40\G13_失败原因\G13_MNIST_reasons_S5.png,G13_MNIST_reasons_S5.csv,MNIST 失败原因,records.csv,否
+58,G13_CIFAR-10_reasons_S5,05_汇总与分析\accept40\G13_失败原因\G13_CIFAR-10_reasons_S5.png,G13_CIFAR-10_reasons_S5.csv,CIFAR-10 失败原因,records.csv,否
+59,G13_CIFAR-100_reasons_S5,05_汇总与分析\accept40\G13_失败原因\G13_CIFAR-100_reasons_S5.png,G13_CIFAR-100_reasons_S5.csv,CIFAR-100 失败原因,records.csv,否
+60,G15_MNIST_candidate_rescoring,05_汇总与分析\accept40\G15_阈值敏感性\G15_MNIST_candidate_rescoring.png,G15_MNIST_candidate_rescoring.csv,MNIST 候选重判,records.csv,否
+61,G15_CIFAR-10_candidate_rescoring,05_汇总与分析\accept40\G15_阈值敏感性\G15_CIFAR-10_candidate_rescoring.png,G15_CIFAR-10_candidate_rescoring.csv,CIFAR-10 候选重判,records.csv,否
+62,G15_CIFAR-100_candidate_rescoring,05_汇总与分析\accept40\G15_阈值敏感性\G15_CIFAR-100_candidate_rescoring.png,G15_CIFAR-100_candidate_rescoring.csv,CIFAR-100 候选重判,records.csv,否
+63,G18_MNIST_overlap,05_汇总与分析\accept40\G18_方法互补\G18_MNIST_overlap.png,G18_MNIST_overlap.csv,MNIST 方法互补,records.csv,否
+64,G18_CIFAR-10_overlap,05_汇总与分析\accept40\G18_方法互补\G18_CIFAR-10_overlap.png,G18_CIFAR-10_overlap.csv,CIFAR-10 方法互补,records.csv,否
+65,G18_CIFAR-100_overlap,05_汇总与分析\accept40\G18_方法互补\G18_CIFAR-100_overlap.png,G18_CIFAR-100_overlap.csv,CIFAR-100 方法互补,records.csv,否
+66,P1-03_MNIST_per_class,05_汇总与分析\accept40\P1-03_MNIST_per_class.png,,MNIST 逐类热力图,P1-03_per_class_S5.csv,否
+67,P1-03_CIFAR-10_per_class,05_汇总与分析\accept40\P1-03_CIFAR-10_per_class.png,,CIFAR-10 逐类热力图,P1-03_per_class_S5.csv,否
+68,G02_MNIST_coverage_asr,05_汇总与分析\main100\G02_覆盖矩阵\G02_MNIST_coverage_asr.png,G02_MNIST_coverage_asr.csv,MNIST 方法 × U/T/R × 5 档完成状态与 ASR,P0-06_config_ledger_405.csv,否
+69,G02_CIFAR-10_coverage_asr,05_汇总与分析\main100\G02_覆盖矩阵\G02_CIFAR-10_coverage_asr.png,G02_CIFAR-10_coverage_asr.csv,CIFAR-10 方法 × U/T/R × 5 档完成状态与 ASR,P0-06_config_ledger_405.csv,否
+70,G02_CIFAR-100_coverage_asr,05_汇总与分析\main100\G02_覆盖矩阵\G02_CIFAR-100_coverage_asr.png,G02_CIFAR-100_coverage_asr.csv,CIFAR-100 方法 × U/T/R × 5 档完成状态与 ASR,P0-06_config_ledger_405.csv,否
+71,G03_MNIST_strength,05_汇总与分析\main100\G03_强度曲线\G03_MNIST_strength.png,G03_MNIST_strength.csv,MNIST 各方法五档 ASR,summary_pooled_models.csv,否
+72,G03_CIFAR-10_strength,05_汇总与分析\main100\G03_强度曲线\G03_CIFAR-10_strength.png,G03_CIFAR-10_strength.csv,CIFAR-10 各方法五档 ASR,summary_pooled_models.csv,否
+73,G03_CIFAR-100_strength,05_汇总与分析\main100\G03_强度曲线\G03_CIFAR-100_strength.png,G03_CIFAR-100_strength.csv,CIFAR-100 各方法五档 ASR,summary_pooled_models.csv,否
+74,G04_MNIST_U_outcomes,05_汇总与分析\main100\G04_决策构成\G04_MNIST_U_outcomes.png,G04_MNIST_U_outcomes.csv,MNIST U 各档决策构成,records.csv,否
+75,G04_MNIST_T_outcomes,05_汇总与分析\main100\G04_决策构成\G04_MNIST_T_outcomes.png,G04_MNIST_T_outcomes.csv,MNIST T 各档决策构成,records.csv,否
+76,G04_MNIST_R_outcomes,05_汇总与分析\main100\G04_决策构成\G04_MNIST_R_outcomes.png,G04_MNIST_R_outcomes.csv,MNIST R 各档决策构成,records.csv,否
+77,G04_CIFAR-10_U_outcomes,05_汇总与分析\main100\G04_决策构成\G04_CIFAR-10_U_outcomes.png,G04_CIFAR-10_U_outcomes.csv,CIFAR-10 U 各档决策构成,records.csv,否
+78,G04_CIFAR-10_T_outcomes,05_汇总与分析\main100\G04_决策构成\G04_CIFAR-10_T_outcomes.png,G04_CIFAR-10_T_outcomes.csv,CIFAR-10 T 各档决策构成,records.csv,否
+79,G04_CIFAR-10_R_outcomes,05_汇总与分析\main100\G04_决策构成\G04_CIFAR-10_R_outcomes.png,G04_CIFAR-10_R_outcomes.csv,CIFAR-10 R 各档决策构成,records.csv,否
+80,G04_CIFAR-100_U_outcomes,05_汇总与分析\main100\G04_决策构成\G04_CIFAR-100_U_outcomes.png,G04_CIFAR-100_U_outcomes.csv,CIFAR-100 U 各档决策构成,records.csv,否
+81,G04_CIFAR-100_T_outcomes,05_汇总与分析\main100\G04_决策构成\G04_CIFAR-100_T_outcomes.png,G04_CIFAR-100_T_outcomes.csv,CIFAR-100 T 各档决策构成,records.csv,否
+82,G04_CIFAR-100_R_outcomes,05_汇总与分析\main100\G04_决策构成\G04_CIFAR-100_R_outcomes.png,G04_CIFAR-100_R_outcomes.csv,CIFAR-100 R 各档决策构成,records.csv,否
+83,G05_MNIST_methods_S5,05_汇总与分析\main100\G05_算法对比\G05_MNIST_methods_S5.png,G05_MNIST_methods_S5.csv,MNIST S5 各模型方法对比,summary.csv,否
+84,G05_CIFAR-10_methods_S5,05_汇总与分析\main100\G05_算法对比\G05_CIFAR-10_methods_S5.png,G05_CIFAR-10_methods_S5.csv,CIFAR-10 S5 各模型方法对比,summary.csv,否
+85,G05_CIFAR-100_methods_S5,05_汇总与分析\main100\G05_算法对比\G05_CIFAR-100_methods_S5.png,G05_CIFAR-100_methods_S5.csv,CIFAR-100 S5 各模型方法对比,summary.csv,否
+86,G06_goals_S5_heatmap,05_汇总与分析\main100\G06_目标对比\G06_goals_S5_heatmap.png,G06_goals_S5_heatmap.csv,三数据集 U/T/R S5 ASR 热力图,summary_pooled_models.csv,否
+87,G07_U_datasets,05_汇总与分析\main100\G07_数据集一致性\G07_U_datasets.png,G07_U_datasets.csv,U 三数据集对照,summary.csv,否
+88,G07_T_datasets,05_汇总与分析\main100\G07_数据集一致性\G07_T_datasets.png,G07_T_datasets.csv,T 三数据集对照,summary.csv,否
+89,G07_R_datasets,05_汇总与分析\main100\G07_数据集一致性\G07_R_datasets.png,G07_R_datasets.csv,R 三数据集对照,summary.csv,否
+90,G08_cost_vs_asr_U,05_汇总与分析\main100\G08_CPU成本\G08_cost_vs_asr_U.png,G08_cost_vs_asr_U.csv,U 目标耗时与 ASR,runs.csv,否
+91,G09_queries,05_汇总与分析\main100\G09_查询成本\G09_queries.png,G09_queries.csv,黑盒查询成本,runs.csv,否
+92,G10_MNIST_A02_U_S3,05_汇总与分析\main100\G10_混淆矩阵\G10_MNIST_A02_U_S3.png,,MNIST PGD 混淆矩阵,records.csv,否
+93,G10_MNIST_A05_U_S3,05_汇总与分析\main100\G10_混淆矩阵\G10_MNIST_A05_U_S3.png,,MNIST C&W-L2 混淆矩阵,records.csv,否
+94,G10_MNIST_A07_U_S3,05_汇总与分析\main100\G10_混淆矩阵\G10_MNIST_A07_U_S3.png,,MNIST Square Attack 混淆矩阵,records.csv,否
+95,G10_CIFAR-10_A02_U_S3,05_汇总与分析\main100\G10_混淆矩阵\G10_CIFAR-10_A02_U_S3.png,,CIFAR-10 PGD 混淆矩阵,records.csv,否
+96,G10_CIFAR-10_A05_U_S3,05_汇总与分析\main100\G10_混淆矩阵\G10_CIFAR-10_A05_U_S3.png,,CIFAR-10 C&W-L2 混淆矩阵,records.csv,否
+97,G10_CIFAR-10_A07_U_S3,05_汇总与分析\main100\G10_混淆矩阵\G10_CIFAR-10_A07_U_S3.png,,CIFAR-10 Square Attack 混淆矩阵,records.csv,否
+98,G10_CIFAR-100_A02_U_S3,05_汇总与分析\main100\G10_混淆矩阵\G10_CIFAR-100_A02_U_S3.png,,CIFAR-100 PGD 混淆矩阵,records.csv,否
+99,G10_CIFAR-100_A05_U_S3,05_汇总与分析\main100\G10_混淆矩阵\G10_CIFAR-100_A05_U_S3.png,,CIFAR-100 C&W-L2 混淆矩阵,records.csv,否
+100,G10_CIFAR-100_A07_U_S3,05_汇总与分析\main100\G10_混淆矩阵\G10_CIFAR-100_A07_U_S3.png,,CIFAR-100 Square Attack 混淆矩阵,records.csv,否
+101,G11_MNIST_targeted,05_汇总与分析\main100\G11_定向成功\G11_MNIST_targeted.png,G11_MNIST_targeted.csv,MNIST 定向成功,records.csv,否
+102,G11_CIFAR-10_targeted,05_汇总与分析\main100\G11_定向成功\G11_CIFAR-10_targeted.png,G11_CIFAR-10_targeted.csv,CIFAR-10 定向成功,records.csv,否
+103,G11_CIFAR-100_targeted,05_汇总与分析\main100\G11_定向成功\G11_CIFAR-100_targeted.png,G11_CIFAR-100_targeted.csv,CIFAR-100 定向成功,records.csv,否
+104,G12_MNIST_U_distortion,05_汇总与分析\main100\G12_实际改动\G12_MNIST_U_distortion.png,G12_MNIST_U_distortion.csv,MNIST 实际改动量,records.csv,否
+105,G12_CIFAR-10_U_distortion,05_汇总与分析\main100\G12_实际改动\G12_CIFAR-10_U_distortion.png,G12_CIFAR-10_U_distortion.csv,CIFAR-10 实际改动量,records.csv,否
+106,G12_CIFAR-100_U_distortion,05_汇总与分析\main100\G12_实际改动\G12_CIFAR-100_U_distortion.png,G12_CIFAR-100_U_distortion.csv,CIFAR-100 实际改动量,records.csv,否
+107,G13_MNIST_reasons_S5,05_汇总与分析\main100\G13_失败原因\G13_MNIST_reasons_S5.png,G13_MNIST_reasons_S5.csv,MNIST 失败原因,records.csv,否
+108,G13_CIFAR-10_reasons_S5,05_汇总与分析\main100\G13_失败原因\G13_CIFAR-10_reasons_S5.png,G13_CIFAR-10_reasons_S5.csv,CIFAR-10 失败原因,records.csv,否
+109,G13_CIFAR-100_reasons_S5,05_汇总与分析\main100\G13_失败原因\G13_CIFAR-100_reasons_S5.png,G13_CIFAR-100_reasons_S5.csv,CIFAR-100 失败原因,records.csv,否
+110,G15_MNIST_candidate_rescoring,05_汇总与分析\main100\G15_阈值敏感性\G15_MNIST_candidate_rescoring.png,G15_MNIST_candidate_rescoring.csv,MNIST 候选重判,records.csv,否
+111,G15_CIFAR-10_candidate_rescoring,05_汇总与分析\main100\G15_阈值敏感性\G15_CIFAR-10_candidate_rescoring.png,G15_CIFAR-10_candidate_rescoring.csv,CIFAR-10 候选重判,records.csv,否
+112,G15_CIFAR-100_candidate_rescoring,05_汇总与分析\main100\G15_阈值敏感性\G15_CIFAR-100_candidate_rescoring.png,G15_CIFAR-100_candidate_rescoring.csv,CIFAR-100 候选重判,records.csv,否
+113,G18_MNIST_overlap,05_汇总与分析\main100\G18_方法互补\G18_MNIST_overlap.png,G18_MNIST_overlap.csv,MNIST 方法互补,records.csv,否
+114,G18_CIFAR-10_overlap,05_汇总与分析\main100\G18_方法互补\G18_CIFAR-10_overlap.png,G18_CIFAR-10_overlap.csv,CIFAR-10 方法互补,records.csv,否
+115,G18_CIFAR-100_overlap,05_汇总与分析\main100\G18_方法互补\G18_CIFAR-100_overlap.png,G18_CIFAR-100_overlap.csv,CIFAR-100 方法互补,records.csv,否
+116,P1-03_MNIST_per_class,05_汇总与分析\main100\P1-03_MNIST_per_class.png,,MNIST 逐类热力图,P1-03_per_class_S5.csv,否
+117,P1-03_CIFAR-10_per_class,05_汇总与分析\main100\P1-03_CIFAR-10_per_class.png,,CIFAR-10 逐类热力图,P1-03_per_class_S5.csv,否
+118,MNIST_A02_U_S4_4956_R1_opening_question,06_案例图\main100\MNIST\MNIST_A02_U_S4_4956_R1_opening_question.png,,开场提问,mnist-resnet18_narrow-best-A02-U-S4-4956-r1,否
+119,MNIST_A02_U_S4_4956_R1_opening_reveal,06_案例图\main100\MNIST\MNIST_A02_U_S4_4956_R1_opening_reveal.png,,MNIST · 样本 4956 · 真值 8 · PGD U S4（预算 L∞ 8/255）· 实际 L∞ 8.00/255、L2 0.664、L0 574 像素 · 决策 4 · 耗时 5 ms · mnist-resnet18_narrow-best-A02-U-S4-4956-r1-S4,mnist-resnet18_narrow-best-A02-U-S4-4956-r1-S4,否
+120,MNIST_A02_U_S1-S5_4956_R1_five_levels,06_案例图\main100\MNIST\MNIST_A02_U_S1-S5_4956_R1_five_levels.png,MNIST_A02_U_S1-S5_4956_R1_five_levels.csv,MNIST 同图五档：PGD U，L∞ 1/2/4/8/16 /255（标注达成 / 未达成，失败结果保留）,mnist-resnet18_narrow-best-A02-U-S1-4956-r1-S1;mnist-resnet18_narrow-best-A02-U-S2-4956-r1-S2;mnist-resnet18_narrow-best-A02-U-S3-4956-r1-S3;mnist-resnet18_narrow-best-A02-U-S4-4956-r1-S4;mnist-resnet18_narrow-best-A02-U-S5-4956-r1-S5,否
+121,MNIST_ALL_U_S3_4956_R1_methods,06_案例图\main100\MNIST\MNIST_ALL_U_S3_4956_R1_methods.png,MNIST_ALL_U_S3_4956_R1_methods.csv,MNIST 同图八算法（+I-FGSM）：U 目标 S3，各用自身范数（L∞ 4/255、L2 1.0、L0 5 像素）,mnist-resnet18_narrow-best-A01-U-S3-4956-r1-S3;mnist-resnet18_narrow-best-A02-U-S3-4956-r1-S3;mnist-resnet18_narrow-best-IFGSM-U-S3-4956-r1-S3;mnist-resnet18_narrow-best-A03-U-S3-4956-r1-S3;mnist-resnet18_narrow-best-A04-U-4956-r1-S3;mnist-resnet18_narrow-best-A05-U-4956-r1-S3;mnist-resnet18_narrow-best-A06-U-4956-r1-S3;mnist-resnet18_narrow-best-A07-U-S3-4956-r1-S3;mnist-resnet18_narrow-best-A08-U-4956-r1-S3,否
+122,MNIST_A02_U_S4_4956_R1_case,06_案例图\main100\MNIST\MNIST_A02_U_S4_4956_R1_case.png,,MNIST · 样本 4956 · 真值 8 · PGD U S4（预算 L∞ 8/255）· 实际 L∞ 8.00/255、L2 0.664、L0 574 像素 · 决策 4 · 耗时 5 ms · mnist-resnet18_narrow-best-A02-U-S4-4956-r1-S4,mnist-resnet18_narrow-best-A02-U-S4-4956-r1-S4,否
+123,MNIST_A02_T_S4_1965_R1_case,06_案例图\main100\MNIST\MNIST_A02_T_S4_1965_R1_case.png,,MNIST · 样本 1965 · 真值 2 · 目标 3 · PGD T S4（预算 L∞ 8/255）· 实际 L∞ 8.00/255、L2 0.574、L0 466 像素 · 决策 3 · 耗时 4 ms · mnist-resnet18_narrow-best-A02-T-S4-1965-r1-S4,mnist-resnet18_narrow-best-A02-T-S4-1965-r1-S4,否
+124,MNIST_A05_R_S3_0184_R1_case,06_案例图\main100\MNIST\MNIST_A05_R_S3_0184_R1_case.png,,MNIST · 样本 184 · 真值 8 · C&W-L2 R S3（预算 L2 1.0）· 实际 L∞ 11.42/255、L2 0.145、L0 336 像素 · 决策 拒识 · 耗时 nan ms · mnist-resnet18_narrow-best-A05-R-184-r1-S3,mnist-resnet18_narrow-best-A05-R-184-r1-S3,否
+125,MNIST_A02_T_S5_0001_R1_failure1,06_案例图\main100\MNIST\MNIST_A02_T_S5_0001_R1_failure1.png,,MNIST · 样本 1 · 真值 2 · 目标 3 · PGD T S5（预算 L∞ 16/255）· 实际 L∞ 16.00/255、L2 1.151、L0 546 像素 · 决策 拒识 · 耗时 5 ms · mnist-resnet18_narrow-best-A02-T-S5-1-r1-S5,mnist-resnet18_narrow-best-A02-T-S5-1-r1-S5,否
+126,MNIST_A02_U_S2_0184_R1_failure2,06_案例图\main100\MNIST\MNIST_A02_U_S2_0184_R1_failure2.png,,MNIST · 样本 184 · 真值 8 · PGD U S2（预算 L∞ 2/255）· 实际 L∞ 2.00/255、L2 0.165、L0 468 像素 · 决策 拒识 · 耗时 6 ms · mnist-resnet18_narrow-best-A02-U-S2-184-r1-S2,mnist-resnet18_narrow-best-A02-U-S2-184-r1-S2,否
+127,MNIST_A08_U_S5_1067_R1_易混数字,06_案例图\main100\MNIST\MNIST_A08_U_S5_1067_R1_易混数字.png,,MNIST · 样本 1067 · 真值 3 · HopSkipJump U S5（预算 L2 2.0）· 实际 L∞ 27.97/255、L2 0.874、L0 745 像素 · 决策 8 · 耗时 nan ms · mnist-resnet18_narrow-best-A08-U-1067-r1-S5,mnist-resnet18_narrow-best-A08-U-1067-r1-S5,否
+128,MNIST_A08_U_S5_8287_R1_不易混数字,06_案例图\main100\MNIST\MNIST_A08_U_S5_8287_R1_不易混数字.png,,MNIST · 样本 8287 · 真值 6 · HopSkipJump U S5（预算 L2 2.0）· 实际 L∞ 19.21/255、L2 0.564、L0 753 像素 · 决策 4 · 耗时 nan ms · mnist-resnet18_narrow-best-A08-U-8287-r1-S5,mnist-resnet18_narrow-best-A08-U-8287-r1-S5,否
+129,G17_MNIST_success_4956,05_汇总与分析\main100\G17_解释图\G17_MNIST_success_4956.png,,MNIST 成功案例解释图,mnist-resnet18_narrow-best-A02-U-S4-4956-r1-S4,否
+130,G17_MNIST_failure_0001,05_汇总与分析\main100\G17_解释图\G17_MNIST_failure_0001.png,,MNIST 失败案例解释图（T 最高类为目标但被拒识）,mnist-resnet18_narrow-best-A02-T-S5-1-r1-S5,否
+131,G20_MNIST_blind_sheet,09_来源与复核\G20_盲评\G20_MNIST_blind_sheet.png,,盲评表（待人工填写）,records.csv,否
+132,CIFAR-10_A02_U_S1_0663_R1_opening_question,06_案例图\main100\CIFAR-10\CIFAR-10_A02_U_S1_0663_R1_opening_question.png,,开场提问,cifar10-resnet18_narrow-best-A02-U-S1-663-r1,否
+133,CIFAR-10_A02_U_S1_0663_R1_opening_reveal,06_案例图\main100\CIFAR-10\CIFAR-10_A02_U_S1_0663_R1_opening_reveal.png,,CIFAR-10 · 样本 663 · 真值 frog · PGD U S1（预算 L∞ 1/255）· 实际 L∞ 1.00/255、L2 0.182、L0 1024 像素 · 决策 bird · 耗时 5 ms · cifar10-resnet18_narrow-best-A02-U-S1-663-r1-S1,cifar10-resnet18_narrow-best-A02-U-S1-663-r1-S1,否
+134,CIFAR-10_A02_U_S1-S5_0663_R1_five_levels,06_案例图\main100\CIFAR-10\CIFAR-10_A02_U_S1-S5_0663_R1_five_levels.png,CIFAR-10_A02_U_S1-S5_0663_R1_five_levels.csv,CIFAR-10 同图五档：PGD U，L∞ 1/2/4/8/16 /255（标注达成 / 未达成，失败结果保留）,cifar10-resnet18_narrow-best-A02-U-S1-663-r1-S1;cifar10-resnet18_narrow-best-A02-U-S2-663-r1-S2;cifar10-resnet18_narrow-best-A02-U-S3-663-r1-S3;cifar10-resnet18_narrow-best-A02-U-S4-663-r1-S4;cifar10-resnet18_narrow-best-A02-U-S5-663-r1-S5,否
+135,CIFAR-10_ALL_U_S3_0663_R1_methods,06_案例图\main100\CIFAR-10\CIFAR-10_ALL_U_S3_0663_R1_methods.png,CIFAR-10_ALL_U_S3_0663_R1_methods.csv,CIFAR-10 同图八算法（+I-FGSM）：U 目标 S3，各用自身范数（L∞ 4/255、L2 1.0、L0 5 像素）,cifar10-resnet18_narrow-best-A01-U-S3-663-r1-S3;cifar10-resnet18_narrow-best-A02-U-S3-663-r1-S3;cifar10-resnet18_narrow-best-IFGSM-U-S3-663-r1-S3;cifar10-resnet18_narrow-best-A03-U-S3-663-r1-S3;cifar10-resnet18_narrow-best-A04-U-663-r1-S3;cifar10-resnet18_narrow-best-A05-U-663-r1-S3;cifar10-resnet18_narrow-best-A06-U-663-r1-S3;cifar10-resnet18_narrow-best-A07-U-S3-663-r1-S3;cifar10-resnet18_narrow-best-A08-U-663-r1-S3,否
+136,CIFAR-10_A02_U_S3_0088_R1_case,06_案例图\main100\CIFAR-10\CIFAR-10_A02_U_S3_0088_R1_case.png,,CIFAR-10 · 样本 88 · 真值 ship · PGD U S3（预算 L∞ 4/255）· 实际 L∞ 4.00/255、L2 0.650、L0 1024 像素 · 决策 dog · 耗时 5 ms · cifar10-resnet18_narrow-best-A02-U-S3-88-r1-S3,cifar10-resnet18_narrow-best-A02-U-S3-88-r1-S3,否
+137,CIFAR-10_A02_T_S3_0126_R1_case,06_案例图\main100\CIFAR-10\CIFAR-10_A02_T_S3_0126_R1_case.png,,CIFAR-10 · 样本 126 · 真值 ship · 目标 truck · PGD T S3（预算 L∞ 4/255）· 实际 L∞ 4.00/255、L2 0.631、L0 1023 像素 · 决策 truck · 耗时 5 ms · cifar10-resnet18_narrow-best-A02-T-S3-126-r1-S3,cifar10-resnet18_narrow-best-A02-T-S3-126-r1-S3,否
+138,CIFAR-10_A05_R_S3_4457_R1_case,06_案例图\main100\CIFAR-10\CIFAR-10_A05_R_S3_4457_R1_case.png,,CIFAR-10 · 样本 4457 · 真值 cat · C&W-L2 R S3（预算 L2 1.0）· 实际 L∞ 0.52/255、L2 0.029、L0 1024 像素 · 决策 拒识 · 耗时 nan ms · cifar10-resnet18_narrow-best-A05-R-4457-r1-S3,cifar10-resnet18_narrow-best-A05-R-4457-r1-S3,否
+139,CIFAR-10_A02_T_S4_0107_R1_failure1,06_案例图\main100\CIFAR-10\CIFAR-10_A02_T_S4_0107_R1_failure1.png,,CIFAR-10 · 样本 107 · 真值 frog · 目标 horse · PGD T S4（预算 L∞ 8/255）· 实际 L∞ 8.00/255、L2 1.140、L0 1024 像素 · 决策 拒识 · 耗时 5 ms · cifar10-resnet18_narrow-best-A02-T-S4-107-r1-S4,cifar10-resnet18_narrow-best-A02-T-S4-107-r1-S4,否
+140,CIFAR-10_A02_U_S3_0126_R1_failure2,06_案例图\main100\CIFAR-10\CIFAR-10_A02_U_S3_0126_R1_failure2.png,,CIFAR-10 · 样本 126 · 真值 ship · PGD U S3（预算 L∞ 4/255）· 实际 L∞ 4.00/255、L2 0.639、L0 1024 像素 · 决策 拒识 · 耗时 5 ms · cifar10-resnet18_narrow-best-A02-U-S3-126-r1-S3,cifar10-resnet18_narrow-best-A02-U-S3-126-r1-S3,否
+141,CIFAR-10_A05_U_S5_4457_R1_易解释误分,06_案例图\main100\CIFAR-10\CIFAR-10_A05_U_S5_4457_R1_易解释误分.png,,CIFAR-10 · 样本 4457 · 真值 cat · C&W-L2 U S5（预算 L2 2.0）· 实际 L∞ 0.72/255、L2 0.027、L0 1024 像素 · 决策 dog · 耗时 nan ms · cifar10-resnet18_narrow-best-A05-U-4457-r1-S5,cifar10-resnet18_narrow-best-A05-U-4457-r1-S5,否
+142,G17_CIFAR-10_success_0663,05_汇总与分析\main100\G17_解释图\G17_CIFAR-10_success_0663.png,,CIFAR-10 成功案例解释图,cifar10-resnet18_narrow-best-A02-U-S1-663-r1-S1,否
+143,G17_CIFAR-10_failure_0107,05_汇总与分析\main100\G17_解释图\G17_CIFAR-10_failure_0107.png,,CIFAR-10 失败案例解释图（T 最高类为目标但被拒识）,cifar10-resnet18_narrow-best-A02-T-S4-107-r1-S4,否
+144,G20_CIFAR-10_blind_sheet,09_来源与复核\G20_盲评\G20_CIFAR-10_blind_sheet.png,,盲评表（待人工填写）,records.csv,否
+145,CIFAR-100_A02_U_S1_3557_R1_opening_question,06_案例图\main100\CIFAR-100\CIFAR-100_A02_U_S1_3557_R1_opening_question.png,,开场提问,cifar100-resnet18_narrow-best-A02-U-S1-3557-r1,否
+146,CIFAR-100_A02_U_S1_3557_R1_opening_reveal,06_案例图\main100\CIFAR-100\CIFAR-100_A02_U_S1_3557_R1_opening_reveal.png,,CIFAR-100 · 样本 3557 · 真值 boy · PGD U S1（预算 L∞ 1/255）· 实际 L∞ 1.00/255、L2 0.179、L0 985 像素 · 决策 orchid · 耗时 5 ms · cifar100-resnet18_narrow-best-A02-U-S1-3557-r1-S1,cifar100-resnet18_narrow-best-A02-U-S1-3557-r1-S1,否
+147,CIFAR-100_A02_U_S1-S5_3557_R1_five_levels,06_案例图\main100\CIFAR-100\CIFAR-100_A02_U_S1-S5_3557_R1_five_levels.png,CIFAR-100_A02_U_S1-S5_3557_R1_five_levels.csv,CIFAR-100 同图五档：PGD U，L∞ 1/2/4/8/16 /255（标注达成 / 未达成，失败结果保留）,cifar100-resnet18_narrow-best-A02-U-S1-3557-r1-S1;cifar100-resnet18_narrow-best-A02-U-S2-3557-r1-S2;cifar100-resnet18_narrow-best-A02-U-S3-3557-r1-S3;cifar100-resnet18_narrow-best-A02-U-S4-3557-r1-S4;cifar100-resnet18_narrow-best-A02-U-S5-3557-r1-S5,否
+148,CIFAR-100_ALL_U_S3_3557_R1_methods,06_案例图\main100\CIFAR-100\CIFAR-100_ALL_U_S3_3557_R1_methods.png,CIFAR-100_ALL_U_S3_3557_R1_methods.csv,CIFAR-100 同图八算法（+I-FGSM）：U 目标 S3，各用自身范数（L∞ 4/255、L2 1.0、L0 5 像素）,cifar100-resnet18_narrow-best-A01-U-S3-3557-r1-S3;cifar100-resnet18_narrow-best-A02-U-S3-3557-r1-S3;cifar100-resnet18_narrow-best-IFGSM-U-S3-3557-r1-S3;cifar100-resnet18_narrow-best-A03-U-S3-3557-r1-S3;cifar100-resnet18_narrow-best-A04-U-3557-r1-S3;cifar100-resnet18_narrow-best-A05-U-3557-r1-S3;cifar100-resnet18_narrow-best-A06-U-3557-r1-S3;cifar100-resnet18_narrow-best-A07-U-S3-3557-r1-S3;cifar100-resnet18_narrow-best-A08-U-3557-r1-S3,否
+149,CIFAR-100_A02_U_S3_7798_R1_case,06_案例图\main100\CIFAR-100\CIFAR-100_A02_U_S3_7798_R1_case.png,,CIFAR-100 · 样本 7798 · 真值 seal · PGD U S3（预算 L∞ 4/255）· 实际 L∞ 4.00/255、L2 0.674、L0 1024 像素 · 决策 couch · 耗时 4 ms · cifar100-resnet18_narrow-best-A02-U-S3-7798-r1-S3,cifar100-resnet18_narrow-best-A02-U-S3-7798-r1-S3,否
+150,CIFAR-100_A02_T_S3_7332_R1_case,06_案例图\main100\CIFAR-100\CIFAR-100_A02_T_S3_7332_R1_case.png,,CIFAR-100 · 样本 7332 · 真值 cloud · 目标 cockroach · PGD T S3（预算 L∞ 4/255）· 实际 L∞ 4.00/255、L2 0.668、L0 1024 像素 · 决策 cockroach · 耗时 4 ms · cifar100-resnet18_narrow-best-A02-T-S3-7332-r1-S3,cifar100-resnet18_narrow-best-A02-T-S3-7332-r1-S3,否
+151,CIFAR-100_A05_R_S3_5860_R1_case,06_案例图\main100\CIFAR-100\CIFAR-100_A05_R_S3_5860_R1_case.png,,CIFAR-100 · 样本 5860 · 真值 trout · C&W-L2 R S3（预算 L2 1.0）· 实际 L∞ 0.16/255、L2 0.006、L0 1024 像素 · 决策 拒识 · 耗时 nan ms · cifar100-resnet18_narrow-best-A05-R-5860-r1-S3,cifar100-resnet18_narrow-best-A05-R-5860-r1-S3,否
+152,CIFAR-100_A02_T_S4_0410_R1_failure1,06_案例图\main100\CIFAR-100\CIFAR-100_A02_T_S4_0410_R1_failure1.png,,CIFAR-100 · 样本 410 · 真值 lamp · 目标 lawn_mower · PGD T S4（预算 L∞ 8/255）· 实际 L∞ 8.00/255、L2 1.183、L0 1024 像素 · 决策 拒识 · 耗时 4 ms · cifar100-resnet18_narrow-best-A02-T-S4-410-r1-S4,cifar100-resnet18_narrow-best-A02-T-S4-410-r1-S4,否
+153,CIFAR-100_A02_U_S1_0487_R1_failure2,06_案例图\main100\CIFAR-100\CIFAR-100_A02_U_S1_0487_R1_failure2.png,,CIFAR-100 · 样本 487 · 真值 television · PGD U S1（预算 L∞ 1/255）· 实际 L∞ 1.00/255、L2 0.200、L0 1014 像素 · 决策 拒识 · 耗时 4 ms · cifar100-resnet18_narrow-best-A02-U-S1-487-r1-S1,cifar100-resnet18_narrow-best-A02-U-S1-487-r1-S1,否
+154,CIFAR-100_A04_U_S5_4836_R1_同粗类误分,06_案例图\main100\CIFAR-100\CIFAR-100_A04_U_S5_4836_R1_同粗类误分.png,,CIFAR-100 · 样本 4836 · 真值 man · DeepFool U S5（预算 L2 2.0）· 实际 L∞ 0.05/255、L2 0.002、L0 1023 像素 · 决策 girl · 耗时 nan ms · cifar100-resnet18_narrow-best-A04-U-4836-r1-S5,cifar100-resnet18_narrow-best-A04-U-4836-r1-S5,否
+155,CIFAR-100_A04_U_S5_3653_R1_跨粗类误分,06_案例图\main100\CIFAR-100\CIFAR-100_A04_U_S5_3653_R1_跨粗类误分.png,,CIFAR-100 · 样本 3653 · 真值 bear · DeepFool U S5（预算 L2 2.0）· 实际 L∞ 0.03/255、L2 0.001、L0 1023 像素 · 决策 aquarium_fish · 耗时 nan ms · cifar100-resnet18_narrow-best-A04-U-3653-r1-S5,cifar100-resnet18_narrow-best-A04-U-3653-r1-S5,否
+156,G17_CIFAR-100_success_3557,05_汇总与分析\main100\G17_解释图\G17_CIFAR-100_success_3557.png,,CIFAR-100 成功案例解释图,cifar100-resnet18_narrow-best-A02-U-S1-3557-r1-S1,否
+157,G17_CIFAR-100_failure_0410,05_汇总与分析\main100\G17_解释图\G17_CIFAR-100_failure_0410.png,,CIFAR-100 失败案例解释图（T 最高类为目标但被拒识）,cifar100-resnet18_narrow-best-A02-T-S4-410-r1-S4,否
+158,G20_CIFAR-100_blind_sheet,09_来源与复核\G20_盲评\G20_CIFAR-100_blind_sheet.png,,盲评表（待人工填写）,records.csv,否
+159,P2-01_seed_stability,05_汇总与分析\P2-01_随机种子稳定性\P2-01_seed_stability.png,P2-01_seed_stability.csv,随机种子稳定性,P2-01_asr_by_seed.csv,否

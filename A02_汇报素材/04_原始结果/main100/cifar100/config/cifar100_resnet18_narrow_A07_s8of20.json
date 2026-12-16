@@ -1,0 +1,89 @@
+{
+  "job_id": "cifar100/resnet18_narrow/A07/s8of20",
+  "dataset": "CIFAR-100",
+  "model": "resnet18_narrow",
+  "checkpoint": "best",
+  "epoch": 197,
+  "weight_sha256": "dc1767ed4404d73f8e7003263fd4e99f4479bf2bbf30bf4ea0a24420f0c9d67b",
+  "rejection": "on",
+  "threshold": 0.18891769647598267,
+  "checkpoint_threshold": 0.18891769647598267,
+  "sample_seed": 42,
+  "sample_ranks": [
+    0,
+    10
+  ],
+  "method_seed": 42,
+  "sample_source": "stratified class order, ranks 1-10, PCG64 seed 42",
+  "sample_count": 1000,
+  "eligible_count": 526,
+  "evaluated_ids": [
+    4682,
+    7695,
+    8415,
+    6163,
+    2544,
+    8405,
+    8109,
+    1645,
+    3481,
+    534,
+    8138,
+    6893,
+    1943,
+    6148,
+    2964,
+    2633,
+    7716,
+    3162,
+    6529,
+    3242,
+    3321,
+    1016,
+    3988,
+    1703,
+    1599,
+    1642
+  ],
+  "shard": "8/20",
+  "clean_correct": 531,
+  "clean_rejected": 59,
+  "methods": [
+    "A07"
+  ],
+  "goals": [
+    "U",
+    "T",
+    "R"
+  ],
+  "params": {
+    "A07": {
+      "p_init": 0.8,
+      "max_steps": 1000
+    }
+  },
+  "repeats": 2,
+  "device": "cpu",
+  "torch": "2.6.0+cpu",
+  "numpy": "1.26.4",
+  "threads": 4,
+  "python": "3.10.12",
+  "platform": "Linux-5.15.0-113-generic-x86_64-with-glibc2.35",
+  "code_sha256": {
+    "unified_eval/data.py": "0a945d7190ac92ff03e890670023fe1ef2473c89c8bea6bff7bf7f1a2a88f23a",
+    "unified_eval/methods.py": "c94344b1fbb7eb58c9aa214911230007b53dd12234953fd20e4d6ce645286c3f",
+    "unified_eval/__main__.py": "27f79116870e18422a171d3fa20701dfcab64499f2b09e7a46043a9de94c6097",
+    "cifar_models/whitebox/common.py": "c06cb1f4ec1212fb64ee2a413922c01f42ddd2a25b49faffdcfe8b01bba02a59",
+    "cifar_models/whitebox/gradient.py": "8c1ffaa0da6bb735a5dde000df95895c01ee2a5ab41b5bf5179564e10724996f",
+    "cifar_models/whitebox/deepfool.py": "d1d3ba3451021fd8771466e39db6fa3d0e742ab7ea8e232c54f95904bf0e4f01",
+    "cifar_models/whitebox/cw.py": "01468cba108f87f6f2040606dd9bfc12f18409affc0f21b81d41c5849c2938ae",
+    "cifar_models/whitebox/sparsefool.py": "3e983dd1c775c1338fe094b744dd730a549cb32f637fa01819cf5a76ea75d06a",
+    "cifar_models/blackbox/common.py": "da6295a15e77019f89c224454e131a1ef3b0c2332dbbc08cc4bcfeefa66f5f3f",
+    "cifar_models/blackbox/A07.py": "ce0ced3e646172441c24771767b826814ce380114dfe0c770efa74b1c29c4eeb",
+    "cifar_models/blackbox/A08.py": "058d3b6e3488b076f3eebe00730ca2b3397778284feac206b630b13ea091d7a3"
+  },
+  "records": 780,
+  "repeat_mismatches": 0,
+  "wall_seconds": 908.5969730317593,
+  "status": "complete"
+}

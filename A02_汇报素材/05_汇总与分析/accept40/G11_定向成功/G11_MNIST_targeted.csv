@@ -1,0 +1,41 @@
+﻿dataset,method,true,target,S,M
+MNIST,PGD,0,1,0,12
+MNIST,PGD,1,2,1,12
+MNIST,PGD,2,3,1,12
+MNIST,PGD,3,4,1,12
+MNIST,PGD,4,5,0,12
+MNIST,PGD,5,6,0,9
+MNIST,PGD,6,7,0,12
+MNIST,PGD,7,8,1,11
+MNIST,PGD,8,9,0,12
+MNIST,PGD,9,0,0,12
+MNIST,C&W-L2,0,1,0,12
+MNIST,C&W-L2,1,2,0,12
+MNIST,C&W-L2,2,3,0,12
+MNIST,C&W-L2,3,4,0,12
+MNIST,C&W-L2,4,5,0,12
+MNIST,C&W-L2,5,6,0,9
+MNIST,C&W-L2,6,7,0,12
+MNIST,C&W-L2,7,8,0,11
+MNIST,C&W-L2,8,9,1,12
+MNIST,C&W-L2,9,0,0,12
+MNIST,Square Attack,0,1,0,12
+MNIST,Square Attack,1,2,1,12
+MNIST,Square Attack,2,3,0,12
+MNIST,Square Attack,3,4,2,12
+MNIST,Square Attack,4,5,0,12
+MNIST,Square Attack,5,6,0,9
+MNIST,Square Attack,6,7,0,12
+MNIST,Square Attack,7,8,3,11
+MNIST,Square Attack,8,9,0,12
+MNIST,Square Attack,9,0,1,12
+MNIST,HopSkipJump,0,1,0,12
+MNIST,HopSkipJump,1,2,0,12
+MNIST,HopSkipJump,2,3,0,12
+MNIST,HopSkipJump,3,4,0,12
+MNIST,HopSkipJump,4,5,0,12
+MNIST,HopSkipJump,5,6,0,9
+MNIST,HopSkipJump,6,7,0,12
+MNIST,HopSkipJump,7,8,1,11
+MNIST,HopSkipJump,8,9,0,12
+MNIST,HopSkipJump,9,0,0,12

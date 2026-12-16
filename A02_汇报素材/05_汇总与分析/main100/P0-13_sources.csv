@@ -1,0 +1,16 @@
+﻿kind,source,use
+数据,MNIST（LeCun、Cortes、Burges）t10k 测试集,灰度数字测试
+数据,CIFAR-10 / CIFAR-100（Krizhevsky 2009）官方 python 版压缩包，MD5 校验,彩色图像测试
+论文,"Goodfellow et al., ICLR 2015（FGSM）",A01
+论文,"Madry et al., ICLR 2018（PGD）",A02
+论文,"Kurakin et al., ICLR Workshop 2017（I-FGSM / BIM）",额外基线
+论文,"Dong et al., CVPR 2018（MI-FGSM）",A03
+论文,"Moosavi-Dezfooli et al., CVPR 2016（DeepFool）",A04
+论文,"Carlini & Wagner, IEEE S&P 2017（C&W）",A05
+论文,"Modas et al., CVPR 2019（SparseFool）",A06
+论文,"Andriushchenko et al., ECCV 2020（Square Attack）",A07
+论文,"Chen, Jordan, Wainwright, IEEE S&P 2020（HopSkipJump）",A08
+论文,"Selvaraju et al., ICCV 2017（Grad-CAM）",G17 解释图
+代码,本组仓库 platform_image_recognise：cifar_models、mnist_models、unified_eval、materials,全部实验
+代码,组员分支 feat/zxh-mi-fgsm-deepfool,A03、A04 移植来源
+环境,fiveages 服务器：Python 3.10.12、torch 2.6.0+cpu、numpy 1.26.4,正式运行

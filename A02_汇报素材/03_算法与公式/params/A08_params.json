@@ -1,0 +1,67 @@
+{
+  "code": "A08",
+  "name": "HopSkipJump",
+  "norm": "l2",
+  "levels": [
+    0.25,
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "unit": "float [0,1] 像素域",
+  "defaults_min_max": {
+    "init_trials": [
+      64,
+      1,
+      1000
+    ],
+    "max_steps": [
+      20,
+      1,
+      1000
+    ],
+    "initial_evals": [
+      32,
+      2,
+      256
+    ],
+    "max_evals": [
+      128,
+      2,
+      512
+    ],
+    "binary_steps": [
+      16,
+      1,
+      30
+    ],
+    "gamma": [
+      1.0,
+      0.01,
+      10.0
+    ]
+  },
+  "used_at_S5": {
+    "init_trials": 64,
+    "max_steps": 20,
+    "initial_evals": 32,
+    "max_evals": 128,
+    "binary_steps": 16,
+    "gamma": 1.0
+  },
+  "seed": 42,
+  "repeats": 2,
+  "threads": 4,
+  "per_image_timeout_s": 60,
+  "max_queries": 1000,
+  "evaluation_mode": "threshold",
+  "environment": {
+    "torch": "2.6.0+cpu",
+    "numpy": "1.26.4",
+    "python": "3.10.12",
+    "platform": "Linux-5.15.0-113-generic-x86_64-with-glibc2.35",
+    "threads": 4,
+    "device": "cpu"
+  }
+}

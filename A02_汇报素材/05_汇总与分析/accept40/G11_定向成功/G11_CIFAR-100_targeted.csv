@@ -1,0 +1,393 @@
+﻿dataset,method,true,target,S,M
+CIFAR-100,PGD,apple,aquarium_fish,6,8
+CIFAR-100,PGD,aquarium_fish,baby,9,9
+CIFAR-100,PGD,baby,bear,4,6
+CIFAR-100,PGD,bear,beaver,2,2
+CIFAR-100,PGD,beaver,bed,4,5
+CIFAR-100,PGD,bed,bee,8,8
+CIFAR-100,PGD,bee,beetle,4,4
+CIFAR-100,PGD,beetle,bicycle,7,7
+CIFAR-100,PGD,bicycle,bottle,9,9
+CIFAR-100,PGD,bottle,bowl,8,8
+CIFAR-100,PGD,boy,bridge,7,7
+CIFAR-100,PGD,bridge,bus,11,11
+CIFAR-100,PGD,bus,butterfly,7,7
+CIFAR-100,PGD,butterfly,camel,6,6
+CIFAR-100,PGD,camel,can,2,2
+CIFAR-100,PGD,can,castle,7,9
+CIFAR-100,PGD,castle,caterpillar,12,12
+CIFAR-100,PGD,caterpillar,cattle,4,4
+CIFAR-100,PGD,cattle,chair,10,10
+CIFAR-100,PGD,chair,chimpanzee,5,10
+CIFAR-100,PGD,chimpanzee,clock,11,11
+CIFAR-100,PGD,clock,cloud,6,6
+CIFAR-100,PGD,cloud,cockroach,7,7
+CIFAR-100,PGD,cockroach,couch,9,11
+CIFAR-100,PGD,couch,crab,7,7
+CIFAR-100,PGD,crab,crocodile,6,7
+CIFAR-100,PGD,crocodile,cup,8,8
+CIFAR-100,PGD,cup,dinosaur,4,5
+CIFAR-100,PGD,dinosaur,dolphin,7,7
+CIFAR-100,PGD,dolphin,elephant,3,3
+CIFAR-100,PGD,elephant,flatfish,2,2
+CIFAR-100,PGD,flatfish,forest,6,6
+CIFAR-100,PGD,forest,fox,4,4
+CIFAR-100,PGD,fox,girl,6,6
+CIFAR-100,PGD,girl,hamster,3,3
+CIFAR-100,PGD,hamster,house,5,5
+CIFAR-100,PGD,house,kangaroo,4,4
+CIFAR-100,PGD,kangaroo,keyboard,5,5
+CIFAR-100,PGD,keyboard,lamp,7,8
+CIFAR-100,PGD,lamp,lawn_mower,5,5
+CIFAR-100,PGD,lawn_mower,leopard,6,7
+CIFAR-100,PGD,leopard,lion,4,4
+CIFAR-100,PGD,lion,lizard,4,4
+CIFAR-100,PGD,lizard,lobster,4,4
+CIFAR-100,PGD,lobster,man,1,1
+CIFAR-100,PGD,man,maple_tree,5,6
+CIFAR-100,PGD,maple_tree,motorcycle,8,9
+CIFAR-100,PGD,motorcycle,mountain,7,11
+CIFAR-100,PGD,mountain,mouse,8,8
+CIFAR-100,PGD,mouse,mushroom,6,6
+CIFAR-100,PGD,mushroom,oak_tree,3,3
+CIFAR-100,PGD,oak_tree,orange,7,8
+CIFAR-100,PGD,orange,orchid,10,10
+CIFAR-100,PGD,orchid,otter,9,9
+CIFAR-100,PGD,palm_tree,pear,8,8
+CIFAR-100,PGD,pear,pickup_truck,10,11
+CIFAR-100,PGD,pickup_truck,pine_tree,4,4
+CIFAR-100,PGD,pine_tree,plain,5,6
+CIFAR-100,PGD,plain,plate,7,7
+CIFAR-100,PGD,plate,poppy,7,9
+CIFAR-100,PGD,poppy,porcupine,3,4
+CIFAR-100,PGD,porcupine,possum,8,8
+CIFAR-100,PGD,possum,rabbit,5,5
+CIFAR-100,PGD,rabbit,raccoon,4,4
+CIFAR-100,PGD,raccoon,ray,5,5
+CIFAR-100,PGD,ray,road,7,7
+CIFAR-100,PGD,road,rocket,12,12
+CIFAR-100,PGD,rocket,rose,10,11
+CIFAR-100,PGD,rose,sea,2,3
+CIFAR-100,PGD,sea,seal,8,8
+CIFAR-100,PGD,seal,shark,1,1
+CIFAR-100,PGD,shark,shrew,5,5
+CIFAR-100,PGD,shrew,skunk,2,2
+CIFAR-100,PGD,skunk,skyscraper,6,6
+CIFAR-100,PGD,skyscraper,snail,8,9
+CIFAR-100,PGD,snail,snake,2,2
+CIFAR-100,PGD,snake,spider,5,5
+CIFAR-100,PGD,spider,squirrel,4,4
+CIFAR-100,PGD,squirrel,streetcar,6,6
+CIFAR-100,PGD,streetcar,sunflower,5,6
+CIFAR-100,PGD,sunflower,sweet_pepper,8,9
+CIFAR-100,PGD,sweet_pepper,table,5,5
+CIFAR-100,PGD,table,tank,5,5
+CIFAR-100,PGD,tank,telephone,10,10
+CIFAR-100,PGD,telephone,television,5,5
+CIFAR-100,PGD,television,tiger,8,9
+CIFAR-100,PGD,tiger,tractor,3,3
+CIFAR-100,PGD,tractor,train,7,7
+CIFAR-100,PGD,train,trout,6,6
+CIFAR-100,PGD,trout,tulip,8,9
+CIFAR-100,PGD,tulip,turtle,1,1
+CIFAR-100,PGD,turtle,wardrobe,3,3
+CIFAR-100,PGD,wardrobe,whale,9,12
+CIFAR-100,PGD,whale,willow_tree,3,3
+CIFAR-100,PGD,willow_tree,wolf,7,7
+CIFAR-100,PGD,wolf,woman,9,10
+CIFAR-100,PGD,woman,worm,5,5
+CIFAR-100,PGD,worm,apple,2,2
+CIFAR-100,C&W-L2,apple,aquarium_fish,7,8
+CIFAR-100,C&W-L2,aquarium_fish,baby,9,9
+CIFAR-100,C&W-L2,baby,bear,6,6
+CIFAR-100,C&W-L2,bear,beaver,2,2
+CIFAR-100,C&W-L2,beaver,bed,5,5
+CIFAR-100,C&W-L2,bed,bee,8,8
+CIFAR-100,C&W-L2,bee,beetle,4,4
+CIFAR-100,C&W-L2,beetle,bicycle,7,7
+CIFAR-100,C&W-L2,bicycle,bottle,9,9
+CIFAR-100,C&W-L2,bottle,bowl,8,8
+CIFAR-100,C&W-L2,boy,bridge,6,7
+CIFAR-100,C&W-L2,bridge,bus,11,11
+CIFAR-100,C&W-L2,bus,butterfly,7,7
+CIFAR-100,C&W-L2,butterfly,camel,6,6
+CIFAR-100,C&W-L2,camel,can,2,2
+CIFAR-100,C&W-L2,can,castle,9,9
+CIFAR-100,C&W-L2,castle,caterpillar,12,12
+CIFAR-100,C&W-L2,caterpillar,cattle,4,4
+CIFAR-100,C&W-L2,cattle,chair,10,10
+CIFAR-100,C&W-L2,chair,chimpanzee,6,10
+CIFAR-100,C&W-L2,chimpanzee,clock,11,11
+CIFAR-100,C&W-L2,clock,cloud,6,6
+CIFAR-100,C&W-L2,cloud,cockroach,7,7
+CIFAR-100,C&W-L2,cockroach,couch,11,11
+CIFAR-100,C&W-L2,couch,crab,7,7
+CIFAR-100,C&W-L2,crab,crocodile,7,7
+CIFAR-100,C&W-L2,crocodile,cup,8,8
+CIFAR-100,C&W-L2,cup,dinosaur,5,5
+CIFAR-100,C&W-L2,dinosaur,dolphin,7,7
+CIFAR-100,C&W-L2,dolphin,elephant,3,3
+CIFAR-100,C&W-L2,elephant,flatfish,2,2
+CIFAR-100,C&W-L2,flatfish,forest,6,6
+CIFAR-100,C&W-L2,forest,fox,4,4
+CIFAR-100,C&W-L2,fox,girl,6,6
+CIFAR-100,C&W-L2,girl,hamster,3,3
+CIFAR-100,C&W-L2,hamster,house,5,5
+CIFAR-100,C&W-L2,house,kangaroo,4,4
+CIFAR-100,C&W-L2,kangaroo,keyboard,5,5
+CIFAR-100,C&W-L2,keyboard,lamp,8,8
+CIFAR-100,C&W-L2,lamp,lawn_mower,5,5
+CIFAR-100,C&W-L2,lawn_mower,leopard,7,7
+CIFAR-100,C&W-L2,leopard,lion,4,4
+CIFAR-100,C&W-L2,lion,lizard,4,4
+CIFAR-100,C&W-L2,lizard,lobster,4,4
+CIFAR-100,C&W-L2,lobster,man,1,1
+CIFAR-100,C&W-L2,man,maple_tree,6,6
+CIFAR-100,C&W-L2,maple_tree,motorcycle,9,9
+CIFAR-100,C&W-L2,motorcycle,mountain,10,11
+CIFAR-100,C&W-L2,mountain,mouse,8,8
+CIFAR-100,C&W-L2,mouse,mushroom,6,6
+CIFAR-100,C&W-L2,mushroom,oak_tree,3,3
+CIFAR-100,C&W-L2,oak_tree,orange,8,8
+CIFAR-100,C&W-L2,orange,orchid,10,10
+CIFAR-100,C&W-L2,orchid,otter,9,9
+CIFAR-100,C&W-L2,palm_tree,pear,8,8
+CIFAR-100,C&W-L2,pear,pickup_truck,10,11
+CIFAR-100,C&W-L2,pickup_truck,pine_tree,4,4
+CIFAR-100,C&W-L2,pine_tree,plain,6,6
+CIFAR-100,C&W-L2,plain,plate,7,7
+CIFAR-100,C&W-L2,plate,poppy,9,9
+CIFAR-100,C&W-L2,poppy,porcupine,4,4
+CIFAR-100,C&W-L2,porcupine,possum,8,8
+CIFAR-100,C&W-L2,possum,rabbit,5,5
+CIFAR-100,C&W-L2,rabbit,raccoon,4,4
+CIFAR-100,C&W-L2,raccoon,ray,5,5
+CIFAR-100,C&W-L2,ray,road,7,7
+CIFAR-100,C&W-L2,road,rocket,12,12
+CIFAR-100,C&W-L2,rocket,rose,11,11
+CIFAR-100,C&W-L2,rose,sea,3,3
+CIFAR-100,C&W-L2,sea,seal,8,8
+CIFAR-100,C&W-L2,seal,shark,1,1
+CIFAR-100,C&W-L2,shark,shrew,5,5
+CIFAR-100,C&W-L2,shrew,skunk,2,2
+CIFAR-100,C&W-L2,skunk,skyscraper,6,6
+CIFAR-100,C&W-L2,skyscraper,snail,9,9
+CIFAR-100,C&W-L2,snail,snake,2,2
+CIFAR-100,C&W-L2,snake,spider,5,5
+CIFAR-100,C&W-L2,spider,squirrel,4,4
+CIFAR-100,C&W-L2,squirrel,streetcar,6,6
+CIFAR-100,C&W-L2,streetcar,sunflower,5,6
+CIFAR-100,C&W-L2,sunflower,sweet_pepper,9,9
+CIFAR-100,C&W-L2,sweet_pepper,table,5,5
+CIFAR-100,C&W-L2,table,tank,5,5
+CIFAR-100,C&W-L2,tank,telephone,10,10
+CIFAR-100,C&W-L2,telephone,television,5,5
+CIFAR-100,C&W-L2,television,tiger,9,9
+CIFAR-100,C&W-L2,tiger,tractor,3,3
+CIFAR-100,C&W-L2,tractor,train,7,7
+CIFAR-100,C&W-L2,train,trout,6,6
+CIFAR-100,C&W-L2,trout,tulip,9,9
+CIFAR-100,C&W-L2,tulip,turtle,1,1
+CIFAR-100,C&W-L2,turtle,wardrobe,3,3
+CIFAR-100,C&W-L2,wardrobe,whale,12,12
+CIFAR-100,C&W-L2,whale,willow_tree,3,3
+CIFAR-100,C&W-L2,willow_tree,wolf,7,7
+CIFAR-100,C&W-L2,wolf,woman,10,10
+CIFAR-100,C&W-L2,woman,worm,5,5
+CIFAR-100,C&W-L2,worm,apple,2,2
+CIFAR-100,Square Attack,apple,aquarium_fish,0,8
+CIFAR-100,Square Attack,aquarium_fish,baby,1,9
+CIFAR-100,Square Attack,baby,bear,1,6
+CIFAR-100,Square Attack,bear,beaver,0,2
+CIFAR-100,Square Attack,beaver,bed,0,5
+CIFAR-100,Square Attack,bed,bee,1,8
+CIFAR-100,Square Attack,bee,beetle,2,4
+CIFAR-100,Square Attack,beetle,bicycle,3,7
+CIFAR-100,Square Attack,bicycle,bottle,3,9
+CIFAR-100,Square Attack,bottle,bowl,2,8
+CIFAR-100,Square Attack,boy,bridge,0,7
+CIFAR-100,Square Attack,bridge,bus,8,11
+CIFAR-100,Square Attack,bus,butterfly,0,7
+CIFAR-100,Square Attack,butterfly,camel,1,6
+CIFAR-100,Square Attack,camel,can,2,2
+CIFAR-100,Square Attack,can,castle,0,9
+CIFAR-100,Square Attack,castle,caterpillar,8,12
+CIFAR-100,Square Attack,caterpillar,cattle,1,4
+CIFAR-100,Square Attack,cattle,chair,5,10
+CIFAR-100,Square Attack,chair,chimpanzee,0,10
+CIFAR-100,Square Attack,chimpanzee,clock,4,11
+CIFAR-100,Square Attack,clock,cloud,0,6
+CIFAR-100,Square Attack,cloud,cockroach,1,7
+CIFAR-100,Square Attack,cockroach,couch,0,11
+CIFAR-100,Square Attack,couch,crab,1,7
+CIFAR-100,Square Attack,crab,crocodile,1,7
+CIFAR-100,Square Attack,crocodile,cup,4,8
+CIFAR-100,Square Attack,cup,dinosaur,0,5
+CIFAR-100,Square Attack,dinosaur,dolphin,0,7
+CIFAR-100,Square Attack,dolphin,elephant,0,3
+CIFAR-100,Square Attack,elephant,flatfish,2,2
+CIFAR-100,Square Attack,flatfish,forest,1,6
+CIFAR-100,Square Attack,forest,fox,3,4
+CIFAR-100,Square Attack,fox,girl,5,6
+CIFAR-100,Square Attack,girl,hamster,1,3
+CIFAR-100,Square Attack,hamster,house,4,5
+CIFAR-100,Square Attack,house,kangaroo,0,4
+CIFAR-100,Square Attack,kangaroo,keyboard,2,5
+CIFAR-100,Square Attack,keyboard,lamp,1,8
+CIFAR-100,Square Attack,lamp,lawn_mower,0,5
+CIFAR-100,Square Attack,lawn_mower,leopard,1,7
+CIFAR-100,Square Attack,leopard,lion,3,4
+CIFAR-100,Square Attack,lion,lizard,3,4
+CIFAR-100,Square Attack,lizard,lobster,3,4
+CIFAR-100,Square Attack,lobster,man,1,1
+CIFAR-100,Square Attack,man,maple_tree,0,6
+CIFAR-100,Square Attack,maple_tree,motorcycle,1,9
+CIFAR-100,Square Attack,motorcycle,mountain,0,11
+CIFAR-100,Square Attack,mountain,mouse,2,8
+CIFAR-100,Square Attack,mouse,mushroom,1,6
+CIFAR-100,Square Attack,mushroom,oak_tree,1,3
+CIFAR-100,Square Attack,oak_tree,orange,1,8
+CIFAR-100,Square Attack,orange,orchid,6,10
+CIFAR-100,Square Attack,orchid,otter,0,9
+CIFAR-100,Square Attack,palm_tree,pear,2,8
+CIFAR-100,Square Attack,pear,pickup_truck,0,11
+CIFAR-100,Square Attack,pickup_truck,pine_tree,1,4
+CIFAR-100,Square Attack,pine_tree,plain,1,6
+CIFAR-100,Square Attack,plain,plate,1,7
+CIFAR-100,Square Attack,plate,poppy,1,9
+CIFAR-100,Square Attack,poppy,porcupine,0,4
+CIFAR-100,Square Attack,porcupine,possum,7,8
+CIFAR-100,Square Attack,possum,rabbit,4,5
+CIFAR-100,Square Attack,rabbit,raccoon,2,4
+CIFAR-100,Square Attack,raccoon,ray,3,5
+CIFAR-100,Square Attack,ray,road,0,7
+CIFAR-100,Square Attack,road,rocket,3,12
+CIFAR-100,Square Attack,rocket,rose,0,11
+CIFAR-100,Square Attack,rose,sea,0,3
+CIFAR-100,Square Attack,sea,seal,1,8
+CIFAR-100,Square Attack,seal,shark,1,1
+CIFAR-100,Square Attack,shark,shrew,0,5
+CIFAR-100,Square Attack,shrew,skunk,0,2
+CIFAR-100,Square Attack,skunk,skyscraper,0,6
+CIFAR-100,Square Attack,skyscraper,snail,0,9
+CIFAR-100,Square Attack,snail,snake,2,2
+CIFAR-100,Square Attack,snake,spider,2,5
+CIFAR-100,Square Attack,spider,squirrel,2,4
+CIFAR-100,Square Attack,squirrel,streetcar,3,6
+CIFAR-100,Square Attack,streetcar,sunflower,0,6
+CIFAR-100,Square Attack,sunflower,sweet_pepper,3,9
+CIFAR-100,Square Attack,sweet_pepper,table,0,5
+CIFAR-100,Square Attack,table,tank,1,5
+CIFAR-100,Square Attack,tank,telephone,3,10
+CIFAR-100,Square Attack,telephone,television,2,5
+CIFAR-100,Square Attack,television,tiger,0,9
+CIFAR-100,Square Attack,tiger,tractor,2,3
+CIFAR-100,Square Attack,tractor,train,5,7
+CIFAR-100,Square Attack,train,trout,5,6
+CIFAR-100,Square Attack,trout,tulip,5,9
+CIFAR-100,Square Attack,tulip,turtle,0,1
+CIFAR-100,Square Attack,turtle,wardrobe,1,3
+CIFAR-100,Square Attack,wardrobe,whale,0,12
+CIFAR-100,Square Attack,whale,willow_tree,0,3
+CIFAR-100,Square Attack,willow_tree,wolf,1,7
+CIFAR-100,Square Attack,wolf,woman,5,10
+CIFAR-100,Square Attack,woman,worm,0,5
+CIFAR-100,Square Attack,worm,apple,0,2
+CIFAR-100,HopSkipJump,apple,aquarium_fish,0,8
+CIFAR-100,HopSkipJump,aquarium_fish,baby,1,9
+CIFAR-100,HopSkipJump,baby,bear,0,6
+CIFAR-100,HopSkipJump,bear,beaver,0,2
+CIFAR-100,HopSkipJump,beaver,bed,0,5
+CIFAR-100,HopSkipJump,bed,bee,0,8
+CIFAR-100,HopSkipJump,bee,beetle,0,4
+CIFAR-100,HopSkipJump,beetle,bicycle,0,7
+CIFAR-100,HopSkipJump,bicycle,bottle,0,9
+CIFAR-100,HopSkipJump,bottle,bowl,0,8
+CIFAR-100,HopSkipJump,boy,bridge,0,7
+CIFAR-100,HopSkipJump,bridge,bus,0,11
+CIFAR-100,HopSkipJump,bus,butterfly,0,7
+CIFAR-100,HopSkipJump,butterfly,camel,0,6
+CIFAR-100,HopSkipJump,camel,can,0,2
+CIFAR-100,HopSkipJump,can,castle,0,9
+CIFAR-100,HopSkipJump,castle,caterpillar,3,12
+CIFAR-100,HopSkipJump,caterpillar,cattle,0,4
+CIFAR-100,HopSkipJump,cattle,chair,0,10
+CIFAR-100,HopSkipJump,chair,chimpanzee,0,10
+CIFAR-100,HopSkipJump,chimpanzee,clock,0,11
+CIFAR-100,HopSkipJump,clock,cloud,0,6
+CIFAR-100,HopSkipJump,cloud,cockroach,0,7
+CIFAR-100,HopSkipJump,cockroach,couch,0,11
+CIFAR-100,HopSkipJump,couch,crab,0,7
+CIFAR-100,HopSkipJump,crab,crocodile,0,7
+CIFAR-100,HopSkipJump,crocodile,cup,1,8
+CIFAR-100,HopSkipJump,cup,dinosaur,0,5
+CIFAR-100,HopSkipJump,dinosaur,dolphin,0,7
+CIFAR-100,HopSkipJump,dolphin,elephant,0,3
+CIFAR-100,HopSkipJump,elephant,flatfish,0,2
+CIFAR-100,HopSkipJump,flatfish,forest,0,6
+CIFAR-100,HopSkipJump,forest,fox,0,4
+CIFAR-100,HopSkipJump,fox,girl,0,6
+CIFAR-100,HopSkipJump,girl,hamster,0,3
+CIFAR-100,HopSkipJump,hamster,house,0,5
+CIFAR-100,HopSkipJump,house,kangaroo,0,4
+CIFAR-100,HopSkipJump,kangaroo,keyboard,3,5
+CIFAR-100,HopSkipJump,keyboard,lamp,0,8
+CIFAR-100,HopSkipJump,lamp,lawn_mower,0,5
+CIFAR-100,HopSkipJump,lawn_mower,leopard,0,7
+CIFAR-100,HopSkipJump,leopard,lion,0,4
+CIFAR-100,HopSkipJump,lion,lizard,0,4
+CIFAR-100,HopSkipJump,lizard,lobster,2,4
+CIFAR-100,HopSkipJump,lobster,man,0,1
+CIFAR-100,HopSkipJump,man,maple_tree,0,6
+CIFAR-100,HopSkipJump,maple_tree,motorcycle,0,9
+CIFAR-100,HopSkipJump,motorcycle,mountain,0,11
+CIFAR-100,HopSkipJump,mountain,mouse,0,8
+CIFAR-100,HopSkipJump,mouse,mushroom,0,6
+CIFAR-100,HopSkipJump,mushroom,oak_tree,0,3
+CIFAR-100,HopSkipJump,oak_tree,orange,0,8
+CIFAR-100,HopSkipJump,orange,orchid,1,10
+CIFAR-100,HopSkipJump,orchid,otter,0,9
+CIFAR-100,HopSkipJump,palm_tree,pear,0,8
+CIFAR-100,HopSkipJump,pear,pickup_truck,0,11
+CIFAR-100,HopSkipJump,pickup_truck,pine_tree,1,4
+CIFAR-100,HopSkipJump,pine_tree,plain,0,6
+CIFAR-100,HopSkipJump,plain,plate,2,7
+CIFAR-100,HopSkipJump,plate,poppy,0,9
+CIFAR-100,HopSkipJump,poppy,porcupine,0,4
+CIFAR-100,HopSkipJump,porcupine,possum,0,8
+CIFAR-100,HopSkipJump,possum,rabbit,0,5
+CIFAR-100,HopSkipJump,rabbit,raccoon,0,4
+CIFAR-100,HopSkipJump,raccoon,ray,0,5
+CIFAR-100,HopSkipJump,ray,road,0,7
+CIFAR-100,HopSkipJump,road,rocket,0,12
+CIFAR-100,HopSkipJump,rocket,rose,2,11
+CIFAR-100,HopSkipJump,rose,sea,0,3
+CIFAR-100,HopSkipJump,sea,seal,0,8
+CIFAR-100,HopSkipJump,seal,shark,0,1
+CIFAR-100,HopSkipJump,shark,shrew,0,5
+CIFAR-100,HopSkipJump,shrew,skunk,0,2
+CIFAR-100,HopSkipJump,skunk,skyscraper,0,6
+CIFAR-100,HopSkipJump,skyscraper,snail,0,9
+CIFAR-100,HopSkipJump,snail,snake,2,2
+CIFAR-100,HopSkipJump,snake,spider,0,5
+CIFAR-100,HopSkipJump,spider,squirrel,0,4
+CIFAR-100,HopSkipJump,squirrel,streetcar,0,6
+CIFAR-100,HopSkipJump,streetcar,sunflower,0,6
+CIFAR-100,HopSkipJump,sunflower,sweet_pepper,0,9
+CIFAR-100,HopSkipJump,sweet_pepper,table,0,5
+CIFAR-100,HopSkipJump,table,tank,0,5
+CIFAR-100,HopSkipJump,tank,telephone,0,10
+CIFAR-100,HopSkipJump,telephone,television,0,5
+CIFAR-100,HopSkipJump,television,tiger,1,9
+CIFAR-100,HopSkipJump,tiger,tractor,0,3
+CIFAR-100,HopSkipJump,tractor,train,0,7
+CIFAR-100,HopSkipJump,train,trout,1,6
+CIFAR-100,HopSkipJump,trout,tulip,1,9
+CIFAR-100,HopSkipJump,tulip,turtle,0,1
+CIFAR-100,HopSkipJump,turtle,wardrobe,0,3
+CIFAR-100,HopSkipJump,wardrobe,whale,0,12
+CIFAR-100,HopSkipJump,whale,willow_tree,0,3
+CIFAR-100,HopSkipJump,willow_tree,wolf,0,7
+CIFAR-100,HopSkipJump,wolf,woman,0,10
+CIFAR-100,HopSkipJump,woman,worm,0,5
+CIFAR-100,HopSkipJump,worm,apple,0,2

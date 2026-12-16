@@ -1,0 +1,31 @@
+\documentclass[UTF8,border=8pt,varwidth=24cm]{standalone}
+\usepackage{ctex}\usepackage{amsmath,amssymb,adjustbox}
+\begin{document}
+\begin{minipage}{24cm}
+{\small 共用：}\[d(x)=\begin{cases}\arg\max_k p_k(x) & \max_k p_k(x)\ge\tau\\ -1\ (\text{拒识}) & \text{否则}\end{cases},\qquad
+m_k(x)=z_k-\log\!\sum_{j\ne k}e^{z_j}-\operatorname{logit}(\tau)\]
+\hrule\medskip
+\begin{minipage}[t]{0.48\textwidth}
+{\large\bfseries A03 MI-FGSM}\par\smallskip
+{\footnotesize 约束：L∞；每档独立运行（fixed）}\par
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle g^{(0)}=0,\quad g^{(i+1)}=\mu\,g^{(i)}+\frac{\nabla_x\ell_g(x^{(i)})}{\lVert\nabla_x\ell_g(x^{(i)})\rVert_1}$}}
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle x^{(i+1)}=\Pi_{\mathcal B_\infty(x,\varepsilon)\cap[0,1]^d}\big(x^{(i)}+\alpha\,\operatorname{sign}(g^{(i+1)})\big),\quad \alpha=\varepsilon/K$}}
+\footnotesize
+\textbf{符号}：$\mu$=1.0 动量系数；K=10；L1 范数按单张图计算。\par
+\textbf{终止}：固定 10 步；R 目标一旦被拒识即冻结该图；梯度 L1 $\le$1e$-$8 时冻结（zero\_gradient）。\par
+\textbf{目标}：U、T 基础；R 扩展。\par
+\textbf{出处}：Dong et al. Boosting Adversarial Attacks with Momentum. CVPR 2018（算法 1，动量累积与符号更新两式）\par
+\end{minipage}\hfill\begin{minipage}[t]{0.48\textwidth}
+{\large\bfseries A04 DeepFool}\par\smallskip
+{\footnotesize 约束：L2；一次搜索，五档判分（threshold）}\par
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle \hat l=\arg\min_{k\ne y}\frac{|f'_k|}{\lVert w'_k\rVert_2},\quad f'_k=z_k-z_y,\ w'_k=\nabla_x f'_k$}}
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle x^{(i+1)}=\operatorname{clip}_{[0,1]}\Big(x^{(i)}+(1+\eta)\frac{|f'_{\hat l}|+10^{-5}}{\lVert w'_{\hat l}\rVert_2}\cdot\frac{w'_{\hat l}}{\lVert w'_{\hat l}\rVert_2}\Big)$}}
+\par\medskip\centerline{\adjustbox{max width=\linewidth}{$\displaystyle T:\ f'=z_t-z_{\text{top}}\ (\text{top}\ne t)\ \text{或}\ m_t;\qquad R:\ f'=-m_{\text{top}}$}}
+\footnotesize
+\textbf{符号}：$\eta$=0.02 越界系数；最多 50 步；60 秒限时。\par
+\textbf{终止}：U：top-1 改变；T：目标类被接受；R：被拒识；或达到步数/超时。\par
+\textbf{目标}：U 基础；T、R 扩展（DeepFool-T-margin、DeepFool-R-msp）。\par
+\textbf{出处}：Moosavi-Dezfooli, Fawzi, Frossard. DeepFool: a simple and accurate method to fool deep neural networks. CVPR 2016（算法 2，多分类）\par
+\end{minipage}
+\end{minipage}
+\end{document}
